@@ -1,7 +1,5 @@
-import Head from "next/head";
-import React from "react";
-import Heading from "./common/Heading";
 import Cta from "./common/Cta";
+import Heading from "./common/Heading";
 import Paragraph from "./common/Paragraph";
 
 const Hero = () => {

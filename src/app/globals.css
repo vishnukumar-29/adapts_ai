@@ -15,3 +15,13 @@ body {
 .common-heading span:not(.absolute) {
   @apply bg-main-linear bg-clip-text text-transparent;
 }
+
+.border-gradient-white:after {
+  content: "";
+  border: 1.5px solid transparent;
+  -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+  z-index: -1;
+}
