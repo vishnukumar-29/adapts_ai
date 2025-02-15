@@ -6,7 +6,7 @@ const Hero = () => {
   return (
     <div className="text-white">
       <Heading>
-        Built for Teams That <span>Lead</span> the Market
+        Built for Teams That <span>Lead the</span> Market
       </Heading>
     </div>
   );
