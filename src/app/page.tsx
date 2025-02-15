@@ -11,12 +11,12 @@ import React from "react";
 export default function Home() {
   return (
     <div>
-      <Navbar />
+      {/* <Navbar />
       <Hero />
       <Teams />
       <TransformingSecure />
       <FastTrack />
-      <Faq />
+      <Faq /> */}
       <Footer/>
     </div>
   );
