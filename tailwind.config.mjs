@@ -1,6 +1,7 @@
 /** @type {import('tailwindcss').Config} */
 export default {
   content: [
+    "./src/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
     "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
@@ -37,8 +38,8 @@ export default {
         center: true,
       },
       fontFamily: {
-        Poppins: ["Poppins", "serif"],
-        Consolas: ["Consolas", "sans-serif"],
+        Poppins: ["Poppins", "sans-serif"],
+        Consolas: ["Consolas", "monospace"], // Fixed the incorrect fallback font
       },
       backgroundImage: {
         "price-rated": "linear-gradient(180deg, #0D0D0D 0%, #030403 100%)",
