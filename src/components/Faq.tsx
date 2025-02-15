@@ -1,7 +1,14 @@
-import React from 'react'
+import  Heading  from "./common/Heading";
+import React from "react";
 
 const Faq = () => {
-  return <div className="text-white">Faq</div>;
-}
+  return (
+    <div className="text-white py-36">
+      <Heading>
+        Frequently Asked <span>Questions</span>
+      </Heading>
+    </div>
+  );
+};
 
-export default Faq
+export default Faq;

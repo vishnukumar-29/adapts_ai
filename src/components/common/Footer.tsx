@@ -8,6 +8,13 @@ import Icons from "./Icons";
 const Footer = () => {
   return (
     <footer className="bg-footer bg-no-repeat bg-cover bg-10 text-white xl:px-0 pt-10 md:pt-16 lg:pt-[80px] relative">
+      <Image
+        className="absolute right-0 bottom-0"
+        src={"/assets/images/png/footer-right-ellipse.png"}
+        alt="footer-right-ellipse"
+        height={42}
+        width={228}
+      />
       <div className="container max-w-[1140px]">
         <div className="flex flex-col md:flex-row gap-6 justify-between pb-24">
           <div className="mb-0">
@@ -26,7 +33,7 @@ const Footer = () => {
               Privacy Policy | Terms of Service.
             </p>
 
-            <p className="mt-8">Follow Us</p>
+            <p className="mt-6 sm:mt-8">Follow Us</p>
 
             <div className="pt-[14px] flex gap-[8px] sm:gap-[15px]">
               {SOCIAL_MEDIA_LIST.map((obj, i) => (
@@ -42,9 +49,12 @@ const Footer = () => {
               ))}
             </div>
           </div>
-          <div className="flex justify-between pt-6 md:pt-0 flex-wrap gap-x-3 gap-y-6 sm:gap-6 md:gap-8 lg:gap-12 xl:gap-[113px]">
+          <div className="flex justify-between pt-4 md:pt-0 flex-wrap gap-x-3 gap-y-6 sm:gap-6 md:gap-8 lg:gap-12 xl:gap-[113px]">
             {FOOTER_LINKS_LIST.map((obj, i) => (
-              <div key={i} className="flex flex-col max-sm:w-[45%] gap-2 sm:gap-3">
+              <div
+                key={i}
+                className="flex flex-col max-sm:w-[45%] gap-[5px] sm:gap-3"
+              >
                 <h3 className="montserrat text-white font-semibold">
                   {obj.title}
                 </h3>
