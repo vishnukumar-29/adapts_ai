@@ -1,0 +1,17 @@
+import React, { ReactNode } from "react";
+
+interface HeadingProps {
+  children: ReactNode;
+  className?: String;
+}
+
+const Heading: React.FC<HeadingProps> = ({ children, className = "" }) => {
+  return (
+    <h2
+      className={`font-bold text-custom-3xl !leading-121 text-center ${className}`}>
+      {children}
+    </h2>
+  );
+};
+
+export default Heading;
