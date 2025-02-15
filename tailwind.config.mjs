@@ -39,7 +39,6 @@ export default {
       },
       fontFamily: {
         Poppins: ["Poppins", "sans-serif"],
-        Consolas: ["Consolas", "monospace"], // Fixed the incorrect fallback font
       },
       backgroundImage: {
         "price-rated": "linear-gradient(180deg, #0D0D0D 0%, #030403 100%)",
