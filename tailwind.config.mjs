@@ -17,6 +17,8 @@ export default {
       fontSize: {
         "custom-xl": "64px",
         "custom-2xl": "32px",
+        "custom-3xl": "40px",
+        "custom-4xl": "48px",
       },
       lineHeight: {
         121: "121%",
