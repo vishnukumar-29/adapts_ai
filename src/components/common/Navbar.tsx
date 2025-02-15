@@ -1,41 +1,113 @@
+"use client";
 import Image from "next/image";
 import Link from "next/link";
-import React from "react";
+import React, { useState } from "react";
+import Cta from "./Cta";
+import Icons from "./Icons";
 
 const Navbar = () => {
+  const [mobileNavigation, setMobileNavigation] = useState(false);
+  const [dropDown, setDropDown] = useState(false);
   const NAV_LINKS = ["Enterprise", "Pricing", "Company", "Blog", "Contact"];
   return (
-    <div className="py-7 px-6 border-gradient-white relative after:bg-main-linear max-w-[1188px] mx-auto text-alabaster flex justify-between w-full">
-      <Link href="/">
-        <Image
-          width={228}
-          height={42}
-          sizes="100vh"
-          quality={100}
-          src="/assets/images/svg/page-logo.svg"
-          alt="page logo"
-        />
-      </Link>
-      <div className="flex items-center gap-4">
-        <button className="flex items-center gap-x-1 font-normal leading-normal text-base">
-          The Platform{" "}
+    <div className="pt-5 relative z-50 px-5">
+      {(mobileNavigation || dropDown) && (
+        <div
+          className="fixed top-0 left-0 h-full w-full opacity-0"
+          onClick={() => {
+            setMobileNavigation(false);
+            setDropDown(false);
+          }}></div>
+      )}
+      <div className="p-3.5 sm:p-5 md:py-7 md:px-6 relative max-w-[1188px] mx-auto text-alabaster flex justify-between w-full border border-solid border-transparent rounded-lg sm:rounded-xl border-gradient-white after:absolute after:inset-0 after:bg-nav-linear after:bg-origin-border after:rounded-sm sm:after:rounded-xl after:z-10 backdrop-blur-[50px]">
+        <Link href="/">
           <Image
-            width={8.3}
-            height={3}
+            width={228}
+            height={42}
             sizes="100vh"
             quality={100}
-            src="/assets/images/svg/arrow-drop.svg"
+            src="/assets/images/svg/page-logo.svg"
             alt="page logo"
+            className="max-md:w-[109px]"
           />
-        </button>
-        {NAV_LINKS.map((obj, index) => (
-          <Link
-            key={index}
-            href="/"
-            className=" font-normal leading-normal text-base">
-            {obj}
-          </Link>
-        ))}
+        </Link>
+        <div className="flex items-center gap-4">
+          <div
+            className="relative xl:hidden inline-block"
+            onClick={() => setMobileNavigation(!mobileNavigation)}>
+            <Icons
+              icon="hamburger"
+              className={`scale-110 sm:scale-150 transition-all duration-300 ease-linear ${
+                mobileNavigation && "opacity-0 rotate-45"
+              }`}
+            />
+            <Icons
+              icon="hamburgerClose"
+              className={`scale-110 sm:scale-150 transition-all duration-300 ease-linear absolute top-0 left-0 rotate-0 ${
+                !mobileNavigation && "opacity-0 !-rotate-45"
+              }`}
+            />
+          </div>
+          <div
+            className={`flex items-center gap-3 xl:gap-4 max-xl:absolute max-xl:top-full max-xl:translate-y-3 max-xl:rounded-md max-xl:min-w-[300px] max-xl:py-6 max-xl:right-0 max-xl:flex-col max-xl:bg-main-linear max-xl:p-5 max-xl:z-10 transition-all duration-300 ease-linear ${
+              mobileNavigation
+                ? "max-xl:translate-x-0"
+                : "max-xl:translate-x-[200%]"
+            }`}>
+            <div className="relative">
+              <button
+                onClick={() => setDropDown(!dropDown)}
+                className="flex items-center gap-x-1 font-normal leading-normal text-xl xl:text-base relative after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-[1px] after:bg-button-linear hover:after:w-full after:transition-all after:ease-linear after:duration-300">
+                The Platform
+                <Image
+                  width={8.3}
+                  height={3}
+                  sizes="100vh"
+                  quality={100}
+                  src="/assets/images/svg/arrow-drop.svg"
+                  alt="page logo"
+                  className={`max-xl:scale-150 ${dropDown && "rotate-180"}`}
+                />
+              </button>
+              <div
+                className={`bg-button-linear absolute w-full p-3 rounded-xl top-full  flex flex-col gap-y-1 text-center transition-all ease-linear duration-300 z-10 ${
+                  !dropDown
+                    ? "-translate-y-3 opacity-0 pointer-events-none"
+                    : "translate-y-2 opacity-100"
+                }`}>
+                <Link
+                  href="/"
+                  className="font-normal leading-normal text-xl xl:text-base relative border-b border-b-white border-solid pb-1 inline-block">
+                  Link 1
+                </Link>
+                <Link
+                  href="/"
+                  className="font-normal leading-normal text-xl xl:text-base relative border-b border-b-white border-solid mt-2">
+                  Link 1
+                </Link>
+              </div>
+            </div>
+            {NAV_LINKS.map((obj, index) => (
+              <Link
+                key={index}
+                href={`/${obj.toLowerCase().replace(/ /g, "-")}`}
+                className="font-normal leading-normal text-xl xl:text-base relative after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-[1px] after:bg-button-linear hover:after:w-full after:transition-all after:ease-linear after:duration-300">
+                {obj}
+              </Link>
+            ))}
+            <Cta className="mt-5 md:hidden w-full">Sign Up</Cta>
+            <Cta variant="outline" className="md:hidden w-full">
+              Log In
+            </Cta>
+          </div>
+
+          <Cta className=" ml-4 min-[1100px]:ml-6 xl:ml-[46px] max-md:hidden">
+            Sign Up
+          </Cta>
+          <Cta variant="outline" className="max-md:hidden">
+            Log In
+          </Cta>
+        </div>
       </div>
     </div>
   );

@@ -49,6 +49,8 @@ export default {
           "linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
         "button-linear":
           "linear-gradient(298.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
+        "nav-linear":
+          "linear-gradient(90deg, rgba(250, 250, 250, 0.16) 0%, rgba(250, 250, 250, 0.02) 51.5%, rgba(250, 250, 250, 0.16) 100%)",
       },
       borderRadius: {
         32: "32px",
