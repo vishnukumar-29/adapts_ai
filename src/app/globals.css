@@ -13,5 +13,5 @@ body {
   font-family: "Montserrat", serif;
 }
 .common-heading span:not(.absolute) {
-  @apply bg-main-text bg-clip-text text-transparent;
+  @apply bg-main-linear bg-clip-text text-transparent;
 }

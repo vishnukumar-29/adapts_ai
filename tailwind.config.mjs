@@ -11,9 +11,9 @@ export default {
       colors: {
         "dark-black": "#010101",
         "lavender-pinocchio": "#e1e1e1",
-        Alabaster: "#fafafa",
+        alabaster: "#fafafa",
         "grey-goose": "#cfced1",
-        Gravel: "#484350",
+        gravel: "#484350",
       },
       fontSize: {
         "custom-xl": "64px",
@@ -43,8 +43,12 @@ export default {
       backgroundImage: {
         "price-rated": "linear-gradient(180deg, #0D0D0D 0%, #030403 100%)",
         footer: "url(/assets/images/webp/footer-bg.webp)",
-        "main-text":
+        "main-linear":
           "linear-gradient(269.91deg, #DF2BFF -20.64%, #00B7FF 99.74%)",
+        "button-linear-revert":
+          "linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
+        "button-linear":
+          "linear-gradient(298.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
       },
       borderRadius: {
         32: "32px",
