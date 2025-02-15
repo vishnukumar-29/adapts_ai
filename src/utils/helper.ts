@@ -1,71 +1,69 @@
 import { title } from "process";
 import {
-  ABOUT_US_PATH_LINK,
-  BOOK_DEMO_PATH_LINK,
-  EXPLORE_PATH_LINK,
-  GITHUB_PATH_LINK,
+  FACEBOOK_PATH_LINK,
   LINKEDIN_PATH_LINK,
-  LLM_PATH_LINK,
-  COMMUNITY_PATH_LINK,
-  PRICING_PATH_LINK,
-  TERM_AND_CONDITION_PATH_LINK,
-  SMART_ROUNTING_PATH_LINK,
   TWITTER_PATH_LINK,
+  INSTAGRAM_PATH_LINK,
+  SOFTWARE_PATH_LINK,
+  MODERNIZATION_PATH_LINK,
+  MAINTENANCE_PATH_LINK,
+  DRIVING_PATH_LINK,
+  ENTERPRISE_PATH_LINK,
+  PRICING_PATH_LINK,
+  ABOUT_ADAPTSAI_PATH_LINK,
   BLOG_PATH_LINK,
-  AI_PATH_LINK,
+  CONTACT_US_PATH_LINK,
   PRIVACY_POLICY_PATH_LINK,
-  CAREER_PATH_LINK,
-  UNIVERSAL_API_PATH_LINK,
-  YOUTUBE_PATH_LINK,
+  TERMS_OF_USE_PATH_LINK,
 } from "./const";
 import { headers } from "next/headers";
 
 //===================SOCIAL MEDIA LISTS===================//
 export const SOCIAL_MEDIA_LIST = [
   {
-    icon: "github",
-    link: GITHUB_PATH_LINK,
-  },
-  {
-    icon: "twitter",
-    link: TWITTER_PATH_LINK,
-  },
-  {
     icon: "linkedin",
     link: LINKEDIN_PATH_LINK,
   },
   {
-    icon: "youtube",
-    link: YOUTUBE_PATH_LINK,
+    icon: "instagram",
+    link: INSTAGRAM_PATH_LINK,
+  },
+  {
+    icon: "facebook",
+    link: FACEBOOK_PATH_LINK,
+  },
+  {
+    icon: "twitter",
+    link: TWITTER_PATH_LINK,
   },
 ];
 // ================================FOOTER DATA================================//
 
 export const FOOTER_LINKS_LIST = [
   {
-    title: "Product",
+    title: "Use cases",
     linkList: [
-      { subtitle: "Software Bootstrapping", links: AI_PATH_LINK },
-      { subtitle: "App Modernization", links: SMART_ROUNTING_PATH_LINK },
-      { subtitle: "App Maintenance", links: UNIVERSAL_API_PATH_LINK },
-      { subtitle: "Driving Quality", links: LLM_PATH_LINK },
+      { subtitle: "Software Bootstrapping", SOFTWARE_PATH_LINK },
+      { subtitle: "App Modernization", links: MODERNIZATION_PATH_LINK },
+      { subtitle: "App Maintenance", links: MAINTENANCE_PATH_LINK },
+      { subtitle: "Driving Quality", links: DRIVING_PATH_LINK },
     ],
   },
   {
-    title: "Company",
+    title: "Explore",
     linkList: [
-      { subtitle: "Enterprise", links: PRICING_PATH_LINK },
-      { subtitle: "Pricing", links: ABOUT_US_PATH_LINK },
-      { subtitle: "About AdaptsAI", links: BLOG_PATH_LINK },
+      { subtitle: "Enterprise", links: ENTERPRISE_PATH_LINK },
+      { subtitle: "Pricing", links: PRICING_PATH_LINK },
+      { subtitle: "About AdaptsAI", links: ABOUT_ADAPTSAI_PATH_LINK },
     ],
   },
   {
     title: "Resources",
     linkList: [
-      { subtitle: "Blog", links: CAREER_PATH_LINK },
-      { subtitle: "Contact Us", links: COMMUNITY_PATH_LINK },
-      { subtitle: "Privacy Policy", links: TERM_AND_CONDITION_PATH_LINK },
-      { subtitle: "Terms of Use", links: PRIVACY_POLICY_PATH_LINK },
+      { subtitle: "Blog", links: BLOG_PATH_LINK },
+      { subtitle: "Contact Us", links: CONTACT_US_PATH_LINK },
+      { subtitle: "Privacy Policy", links: PRIVACY_POLICY_PATH_LINK },
+      { subtitle: "Terms of Use", links: TERMS_OF_USE_PATH_LINK },
     ],
   },
 ];
