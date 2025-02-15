@@ -19,7 +19,7 @@ const Footer = () => {
             />
           </Link>
 
-          <p className="max-w-[365px] mt-5 leading-160">
+          <p className="max-w-[365px] mt-5 leading-160 text-lavender-pinocchio">
             Empowering businesses with intelligent AI solutions. Contact us |
             Privacy Policy | Terms of Service.
           </p>

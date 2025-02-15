@@ -35,7 +35,7 @@ export default {
         center: true,
       },
       fontFamily: {
-        space: ["Space Grotesk", "sans-serif"],
+        Poppins: ["Poppins", "serif"],
         Consolas: ["Consolas", "sans-serif"],
       },
       backgroundImage: {

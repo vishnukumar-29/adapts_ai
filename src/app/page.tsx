@@ -17,7 +17,7 @@ export default function Home() {
       <TransformingSecure />
       <FastTrack />
       <Faq /> */}
-      <Footer/>
+      <Footer />
     </div>
   );
 }
