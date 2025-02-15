@@ -1,11 +1,14 @@
+import { Poppins } from "next/font/google";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ReactNode } from "react"; // ✅ ReactNode import karein
 import React from "react";
 
 const geistSans = Geist({
-  variable: "--font-geist-sans",
   subsets: ["latin"],
+  weight: ["300", "400", "500", "600", "700"], // Add required weights
+  variable: "--font-poppins",
+ 
 });
 
 const geistMono = Geist_Mono({

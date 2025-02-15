@@ -39,12 +39,16 @@ export default {
       },
       fontFamily: {
         Poppins: ["Poppins", "sans-serif"],
-        Consolas: ["Consolas", "monospace"], // Fixed the incorrect fallback font
       },
       backgroundImage: {
         "price-rated": "linear-gradient(180deg, #0D0D0D 0%, #030403 100%)",
-        "main-text":
+        footer: "url(/assets/images/webp/footer-bg.webp)",
+        "main-linear":
           "linear-gradient(269.91deg, #DF2BFF -20.64%, #00B7FF 99.74%)",
+        "button-linear-revert":
+          "linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
+        "button-linear":
+          "linear-gradient(298.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
       },
       borderRadius: {
         32: "32px",
