@@ -7,7 +7,7 @@ import Icons from "./Icons";
 
 const Footer = () => {
   return (
-    <footer className="bg-footer bg-no-repeat bg-cover bg-10 text-white xl:px-0 pt-10 md:pt-16 lg:pt-[80px] relative">
+    <footer className="bg-footer bg-no-repeat bg-cover bg-10 text-white xl:px-0 pt-10 md:pt-16 lg:pt-[80px] relative ">
       <Image
         className="absolute right-0 bottom-0"
         src={"/assets/images/png/footer-right-ellipse.png"}
@@ -16,9 +16,9 @@ const Footer = () => {
         width={228}
       />
       <div className="container max-w-[1140px]">
-        <div className="flex flex-col md:flex-row gap-6 justify-between pb-24">
-          <div className="mb-0">
-            <Link href="/">
+        <div className="flex flex-col md:flex-row gap-6 justify-between pb-6 sm:pb-24">
+          <div className="mb-0 max-md:text-center max-md:m-auto">
+            <Link href="/" className="max-md:flex max-md:justify-center">
               <Image
                 className="max-md:w-48"
                 src={"/assets/images/png/logo.png"}
@@ -33,9 +33,9 @@ const Footer = () => {
               Privacy Policy | Terms of Service.
             </p>
 
-            <p className="mt-6 sm:mt-8">Follow Us</p>
+            <p className="mt-6 sm:mt-8 text-sm sm:text-base">Follow Us</p>
 
-            <div className="pt-[14px] flex gap-[8px] sm:gap-[15px]">
+            <div className="pt-[14px] flex gap-[8px] sm:gap-[15px] max-md:flex max-md:justify-center">
               {SOCIAL_MEDIA_LIST.map((obj, i) => (
                 <Link
                   key={i}
@@ -55,7 +55,7 @@ const Footer = () => {
                 key={i}
                 className="flex flex-col max-sm:w-[45%] gap-[5px] sm:gap-3"
               >
-                <h3 className="montserrat text-white font-semibold">
+                <h3 className="montserrat text-white font-semibold text-sm sm:text-base">
                   {obj.title}
                 </h3>
                 {obj.linkList.map((data, index) => (
@@ -80,7 +80,7 @@ const Footer = () => {
       </div>
 
       <div className="py-4 text-center border-t-[1px] border-Gravel">
-        <p className="leading-160 text-grey-goose">
+        <p className="leading-160 text-grey-goose text-sm sm:text-base">
           © 2025 Adapts.ai. All Rights Reserved
         </p>
       </div>

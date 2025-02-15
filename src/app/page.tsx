@@ -14,9 +14,9 @@ export default function Home() {
       {/* <Navbar />
       <Hero />
       <Teams />
-      <TransformingSecure />
-      <FastTrack /> */}
-      <Faq /> 
+      <TransformingSecure /> */}
+      <FastTrack />
+      <Faq />
       <Footer />
     </div>
   );
