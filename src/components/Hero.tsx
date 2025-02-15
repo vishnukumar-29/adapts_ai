@@ -1,6 +1,7 @@
 import Head from "next/head";
 import React from "react";
 import Heading from "./common/Heading";
+import Cta from "./common/Cta";
 
 const Hero = () => {
   return (
@@ -8,6 +9,7 @@ const Hero = () => {
       <Heading>
         Built for Teams That <span>Lead the</span> Market
       </Heading>
+      <Cta>Sign Up</Cta>
     </div>
   );
 };

@@ -11,9 +11,9 @@ export default {
       colors: {
         "dark-black": "#010101",
         "lavender-pinocchio": "#e1e1e1",
-        Alabaster: "#fafafa",
+        alabaster: "#fafafa",
         "grey-goose": "#cfced1",
-        Gravel: "#484350",
+        gravel: "#484350",
       },
       fontSize: {
         "custom-xl": "64px",
