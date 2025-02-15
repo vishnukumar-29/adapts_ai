@@ -43,6 +43,8 @@ export default {
       },
       backgroundImage: {
         "price-rated": "linear-gradient(180deg, #0D0D0D 0%, #030403 100%)",
+        "main-text":
+          "linear-gradient(269.91deg, #DF2BFF -20.64%, #00B7FF 99.74%)",
       },
       borderRadius: {
         32: "32px",

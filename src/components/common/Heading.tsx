@@ -8,7 +8,7 @@ interface HeadingProps {
 const Heading: React.FC<HeadingProps> = ({ children, className = "" }) => {
   return (
     <h2
-      className={`font-bold text-custom-3xl !leading-121 text-center ${className}`}>
+      className={`common-heading font-bold text-custom-3xl !leading-121 text-center ${className}`}>
       {children}
     </h2>
   );
