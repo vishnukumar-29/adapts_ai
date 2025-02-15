@@ -8,16 +8,15 @@ export default {
   theme: {
     extend: {
       colors: {
-        "light-black": "#0c0c0c",
-        "wild-grey": "#868483",
+        "dark-black": "#010101",
+        "lavender-pinocchio": "#e1e1e1",
+        Alabaster: "#fafafa",
+        "grey-goose": "#cfced1",
+        Gravel: "#484350",
       },
       fontSize: {
-        "custom-xl": "22px",
-        "custom-2xl": "28px",
-        "custom-3xl": "32px",
-        "custom-4xl": "40px",
-        "custom-5xl": "54px",
-        "custom-7xl": "70px",
+        "custom-xl": "64px",
+        "custom-2xl": "32px",
       },
       lineHeight: {
         120: "120%",
