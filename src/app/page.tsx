@@ -13,10 +13,10 @@ export default function Home() {
     <div className="overflow-hidden">
       <Navbar />
       <Hero />
-      {/*<Teams />
+      <Teams />
       <TransformingSecure />
       <FastTrack />
-      <Faq /> */}
+      <Faq />
       <Footer />
     </div>
   );

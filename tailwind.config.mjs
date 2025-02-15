@@ -14,9 +14,11 @@ export default {
         alabaster: "#fafafa",
         "grey-goose": "#cfced1",
         gravel: "#484350",
+        "baltic-sea": "#242430",
       },
       fontSize: {
         "custom-xl": "64px",
+        "custom-1xl": "28px",
         "custom-2xl": "32px",
         "custom-3xl": "40px",
         "custom-4xl": "48px",
@@ -43,6 +45,7 @@ export default {
       backgroundImage: {
         "price-rated": "linear-gradient(180deg, #0D0D0D 0%, #030403 100%)",
         footer: "url(/assets/images/webp/footer-bg.webp)",
+        "track": "url(/assets/images/webp/track-bg.webp)",
         "main-linear":
           "linear-gradient(269.91deg, #DF2BFF -20.64%, #00B7FF 99.74%)",
         "button-linear-revert":
