@@ -11,8 +11,8 @@ import React from "react";
 export default function Home() {
   return (
     <div>
-      {/* <Navbar />
-      <Hero /> */}
+      <Navbar />
+      <Hero />
       {/*<Teams />
       <TransformingSecure />
       <FastTrack />
