@@ -45,28 +45,27 @@ export const FOOTER_LINKS_LIST = [
   {
     title: "Product",
     linkList: [
-      { subtitle: "AI Compliance", links: AI_PATH_LINK },
-      { subtitle: "Smart Routing", links: SMART_ROUNTING_PATH_LINK },
-      { subtitle: "Universal API", links: UNIVERSAL_API_PATH_LINK },
-      { subtitle: "LLM Observability", links: LLM_PATH_LINK },
+      { subtitle: "Software Bootstrapping", links: AI_PATH_LINK },
+      { subtitle: "App Modernization", links: SMART_ROUNTING_PATH_LINK },
+      { subtitle: "App Maintenance", links: UNIVERSAL_API_PATH_LINK },
+      { subtitle: "Driving Quality", links: LLM_PATH_LINK },
     ],
   },
   {
     title: "Company",
     linkList: [
-      { subtitle: "Pricing", links: PRICING_PATH_LINK },
-      { subtitle: "About Us", links: ABOUT_US_PATH_LINK },
-      { subtitle: "Blogs", links: BLOG_PATH_LINK },
-      { subtitle: "Book A Demo", links: BOOK_DEMO_PATH_LINK },
+      { subtitle: "Enterprise", links: PRICING_PATH_LINK },
+      { subtitle: "Pricing", links: ABOUT_US_PATH_LINK },
+      { subtitle: "About AdaptsAI", links: BLOG_PATH_LINK },
     ],
   },
   {
     title: "Resources",
     linkList: [
-      { subtitle: "Careers", links: CAREER_PATH_LINK },
-      { subtitle: "Community", links: COMMUNITY_PATH_LINK },
-      { subtitle: "Terms & Conditions", links: TERM_AND_CONDITION_PATH_LINK },
-      { subtitle: "Privacy Policy", links: PRIVACY_POLICY_PATH_LINK },
+      { subtitle: "Blog", links: CAREER_PATH_LINK },
+      { subtitle: "Contact Us", links: COMMUNITY_PATH_LINK },
+      { subtitle: "Privacy Policy", links: TERM_AND_CONDITION_PATH_LINK },
+      { subtitle: "Terms of Use", links: PRIVACY_POLICY_PATH_LINK },
     ],
   },
 ];

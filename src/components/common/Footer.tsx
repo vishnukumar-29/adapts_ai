@@ -7,7 +7,7 @@ import Icons from "./Icons";
 
 const Footer = () => {
   return (
-    <footer className="footer container max-w-[1140px] text-white xl:px-0 pt-10 md:pt-16 lg:pt-[80px] relative">
+    <footer className="bg-footer container max-w-[1140px] text-white xl:px-0 pt-10 md:pt-16 lg:pt-[80px] relative">
       <div className="flex flex-col md:flex-row gap-6 justify-between">
         <div className="mb-0">
           <Link href="/">

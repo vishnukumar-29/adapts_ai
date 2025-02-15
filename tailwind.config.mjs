@@ -42,6 +42,7 @@ export default {
       },
       backgroundImage: {
         "price-rated": "linear-gradient(180deg, #0D0D0D 0%, #030403 100%)",
+        footer: "url(/assets/images/webp/footer-bg.webp)",
       },
       borderRadius: {
         32: "32px",
