@@ -8,7 +8,7 @@ interface ParagraphProps {
 const Paragraph: React.FC<ParagraphProps> = ({ children, className = "" }) => {
   return (
     <h2
-      className={`text-base font-normal leading-normal text-alabaster text-opacity-90 ${className}`}>
+      className={`text-sm sm:text-base font-normal leading-normal text-alabaster text-opacity-90 ${className}`}>
       {children}
     </h2>
   );

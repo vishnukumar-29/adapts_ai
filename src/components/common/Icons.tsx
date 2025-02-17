@@ -115,6 +115,41 @@ const Icons = ({ icon, className, active, ...props }: ICONS_PROPS) => {
         />
       </svg>
     ),
+    videoPlay: (
+      <svg
+        className={className}
+        width="21"
+        height="20"
+        viewBox="0 0 21 20"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg">
+        <g clipPath="url(#clip0_587_4375)">
+          <path
+            d="M10.5001 3.05176e-05C8.52225 3.05176e-05 6.58885 0.58652 4.94436 1.68533C3.29987 2.78415 2.01815 4.34593 1.26127 6.17319C0.504394 8.00045 0.306361 10.0111 0.692213 11.9509C1.07806 13.8907 2.03047 15.6726 3.429 17.0711C4.82752 18.4696 6.60935 19.422 8.54916 19.8079C10.489 20.1937 12.4996 19.9957 14.3269 19.2388C16.1542 18.4819 17.7159 17.2002 18.8148 15.5557C19.9136 13.9112 20.5001 11.9778 20.5001 10C20.5001 8.68681 20.2414 7.38645 19.7389 6.17319C19.2363 4.95994 18.4997 3.85755 17.5711 2.92896C16.6425 2.00038 15.5402 1.26378 14.3269 0.761235C13.1136 0.258688 11.8133 3.05176e-05 10.5001 3.05176e-05ZM8.50006 14.5V5.50003L14.5001 10L8.50006 14.5Z"
+            fill="white"
+          />
+        </g>
+        <defs>
+          <clipPath id="clip0_587_4375">
+            <rect x="0.5" width="20" height="20" rx="10" fill="white" />
+          </clipPath>
+        </defs>
+      </svg>
+    ),
+    headingBoxElapses: (
+      <svg
+        className={className}
+        width="10"
+        height="10"
+        viewBox="0 0 10 10"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg">
+        <g opacity="0.3">
+          <rect width="10" height="10" rx="5" fill="#407BFF" />
+        </g>
+        <rect x="2" y="2" width="6" height="6" rx="3" fill="#407BFF" />
+      </svg>
+    ),
   };
 
   return icon && iconsList[icon];

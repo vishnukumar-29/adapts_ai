@@ -5,7 +5,7 @@ import Image from "next/image";
 
 const Teams = () => {
   return (
-    <div className="overflow-hidden text-white max-w-[1920px] mx-auto py-8 md:pb-10 pt-14 xl:pt-0 xl:pb-[120px] px-5">
+    <div className="overflow-hidden text-white max-w-[1920px] mx-auto pb-8 md:pb-10 xl:pb-[120px] px-5">
       <Heading>
         Built for Teams That <span>Lead the</span> Market
       </Heading>
@@ -14,8 +14,7 @@ const Teams = () => {
           {[...TEAMS_DATA_LISTS, ...TEAMS_DATA_LISTS].map((image, i) => (
             <div
               key={i}
-              className="mx-3.5 md:mx-[27px] flex items-center shrink-0"
-            >
+              className="mx-3.5 md:mx-[27px] flex items-center shrink-0">
               <Image
                 loading="lazy"
                 width={200}
