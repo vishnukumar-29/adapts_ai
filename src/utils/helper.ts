@@ -67,3 +67,44 @@ export const FOOTER_LINKS_LIST = [
     ],
   },
 ];
+
+// ================================TABS DATA================================//
+
+export const TAB_DATA_LIST = [
+  {
+    icon: "robot",
+    title: "AI Chatbots don’t create enterprise-grade ",
+    description:
+      "Bootstrap end to end application package including architecture, tests, infrastructure, and deployment code leveraging AdaptsAI’s patented engine. Your apps are secure by design and by default.",
+    imgSmall: "/assets/images/webp/tab-1.webp",
+    imgLarge: "/assets/images/webp/empty.webp",
+  },
+  {
+    icon: "window",
+    title: "Streamline Development with AI-powered Tools",
+    description:
+      "Traditional app modernization often falls short because teams are forced to navigate poorly documented legacy code — an outdated maze that slows progress and drives up costs. It’s time to change the narrative.",
+    imgSmall: "/assets/images/webp/tab-2.webp",
+    imgLarge: "/assets/images/webp/tab-code.webp",
+    descriptionSecond:
+      "The execution can neither compromise on business and technical requirements nor lose sight of modern architecture and security.",
+  },
+  {
+    icon: "folder",
+    title: "Protected from Legal Risks and IP liability ",
+    description:
+      "AdaptsAI ensures IP protection by generating custom, original code with no direct replication of copyrighted material. Our LLM engine delivers unique, optimized solutions while maintaining high quality. Users can trust their codebases are free from IP risks, enabling secure, responsible AI innovation.",
+    imgSmall: "/assets/images/webp/tab-3.webp",
+    imgLarge: "/assets/images/webp/hand-tab.webp",
+  },
+  {
+    icon: "ai",
+    title: "AI generated apps need maintenance too!",
+    description:
+      "Business applications demand ongoing maintenance to address new vulnerabilities, ensure reliability, and deliver updates or bug fixes.",
+    imgSmall: "/assets/images/webp/tab-4.webp",
+    imgLarge: "/assets/images/webp/laptop.webp",
+    descriptionSecond:
+      "With AdaptsAI's advanced context awareness, maintenance becomes effortless—minimizing code ramp-up time, streamlining troubleshooting, and simplifying enhancements for maximum efficiency.",
+  },
+];
