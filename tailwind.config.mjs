@@ -15,6 +15,8 @@ export default {
         "grey-goose": "#cfced1",
         gravel: "#484350",
         "baltic-sea": "#242430",
+        "night-black": "#0b0b0b",
+        "nobel-grey": "#b2b3b3",
         "off-blue": "#182646",
         "off-black": "#060606",
         "off-blue-100": "#407bff",
