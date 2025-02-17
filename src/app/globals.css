@@ -52,3 +52,123 @@ body {
   pointer-events: none;
   @apply border-gradient-white absolute inset-0 bg-heading-box-linear bg-origin-border z-10;
 }
+
+.slide_container {
+  width: calc(
+    98px + 278px + 88px + 128px + 88px + 138px + 208px + 98px + 278px + 88px +
+      128px + 88px + 138px + 208px
+  );
+  -webkit-animation: scroll 30s linear infinite;
+  animation: scroll 30s linear infinite;
+  display: flex;
+  width: max-content;
+  animation: scroll 30s linear infinite;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@-webkit-keyframes scroll {
+  0% {
+    -webkit-transform: translateX(0);
+    transform: translateX(0);
+  }
+
+  100% {
+    -webkit-transform: translateX(
+      calc(
+        -98px - 278px - 88px - 128px - 88px - 138px - 208px - 98px - 278px - 88px -
+          128px - 88px - 138px - 208px
+      )
+    );
+    transform: translateX(
+      calc(
+        -98px - 278px - 88px - 128px - 88px - 138px - 208px - 98px - 278px - 88px -
+          128px - 88px - 138px - 208px
+      )
+    );
+  }
+}
+
+@keyframes scroll {
+  0% {
+    -webkit-transform: translateX(0);
+    transform: translateX(0);
+  }
+
+  100% {
+    -webkit-transform: translateX(
+      calc(
+        -98px - 278px - 88px - 128px - 88px - 138px - 208px - 98px - 278px - 88px -
+          128px - 88px - 138px - 208px
+      )
+    );
+    transform: translateX(
+      calc(
+        -98px - 278px - 88px - 128px - 88px - 138px - 208px - 98px - 278px - 88px -
+          128px - 88px - 138px - 208px
+      )
+    );
+  }
+}
+
+@media (min-width: 768px) {
+  .slide_container {
+    width: calc(
+      164px + 395px + 127px + 188px + 127px + 199px + 265px + 164px + 395px +
+        127px + 188px + 127px + 199px + 265px
+    );
+    -webkit-animation: scroll 25s linear infinite;
+    animation: scroll 25s linear infinite;
+  }
+
+  @-webkit-keyframes scroll {
+    0% {
+      -webkit-transform: translateX(0);
+      transform: translateX(0);
+    }
+
+    100% {
+      -webkit-transform: translateX(
+        calc(
+          -164px - 395px - 127px - 188px - 127px - 199px - 265px - 164px - 395px -
+            127px - 188px - 127px - 199px - 265px
+        )
+      );
+      transform: translateX(
+        calc(
+          -164px - 395px - 127px - 188px - 127px - 199px - 265px - 164px - 395px -
+            127px - 188px - 127px - 199px - 265px
+        )
+      );
+    }
+  }
+
+  @keyframes scroll {
+    0% {
+      -webkit-transform: translateX(0);
+      transform: translateX(0);
+    }
+
+    100% {
+      -webkit-transform: translateX(
+        calc(
+          -164px - 395px - 127px - 188px - 127px - 199px - 265px - 164px - 395px -
+            127px - 188px - 127px - 199px - 265px
+        )
+      );
+      transform: translateX(
+        calc(
+          -164px - 395px - 127px - 188px - 127px - 199px - 265px - 164px - 395px -
+            127px - 188px - 127px - 199px - 265px
+        )
+      );
+    }
+  }
+}

@@ -1,24 +1,36 @@
 "use client";
 import Image from "next/image";
 import Link from "next/link";
-import React, { useState } from "react";
+import React, { useEffect, useState } from "react";
 import Cta from "./Cta";
 import Icons from "./Icons";
 
 const Navbar = () => {
   const [mobileNavigation, setMobileNavigation] = useState(false);
   const [dropDown, setDropDown] = useState(false);
+  useEffect(() => {
+    if (dropDown || mobileNavigation) {
+      document.documentElement.classList.add("overflow-hidden");
+    } else {
+      document.documentElement.classList.remove("overflow-hidden");
+    }
+  }, [dropDown, mobileNavigation]);
+
   const NAV_LINKS = ["Enterprise", "Pricing", "Company", "Blog", "Contact"];
   return (
-    <div className="pt-5 relative z-50 px-5">
-      {(mobileNavigation || dropDown) && (
+    <div className="pt-5 relative z-[99] px-5">
+      {
         <div
-          className="fixed top-0 left-0 h-full w-full opacity-0"
+          className={`fixed top-0 left-0 h-full w-full bg-black/10 backdrop-blur-sm transition-all duration-300 ease-linear xl:hidden ${
+            !mobileNavigation
+              ? "!pointer-events-none !opacity-0"
+              : !mobileNavigation && " !pointer-events-none !opacity-0"
+          } `}
           onClick={() => {
             setMobileNavigation(false);
             setDropDown(false);
           }}></div>
-      )}
+      }
       <div className="p-3.5 sm:p-5 md:py-7 md:px-6 relative max-w-[1188px] mx-auto text-alabaster flex justify-between w-full border border-solid border-transparent rounded-lg sm:rounded-xl border-gradient-white after:absolute after:inset-0 after:bg-nav-linear after:bg-origin-border after:rounded-sm sm:after:rounded-xl after:z-10 backdrop-blur-[50px]">
         <Link href="/">
           <Image
@@ -33,23 +45,7 @@ const Navbar = () => {
         </Link>
         <div className="flex items-center gap-4">
           <div
-            className="relative xl:hidden inline-block"
-            onClick={() => setMobileNavigation(!mobileNavigation)}>
-            <Icons
-              icon="hamburger"
-              className={`scale-110 sm:scale-150 transition-all duration-300 ease-linear ${
-                mobileNavigation && "opacity-0 rotate-45"
-              }`}
-            />
-            <Icons
-              icon="hamburgerClose"
-              className={`scale-110 sm:scale-150 transition-all duration-300 ease-linear absolute top-0 left-0 rotate-0 ${
-                !mobileNavigation && "opacity-0 !-rotate-45"
-              }`}
-            />
-          </div>
-          <div
-            className={`flex items-center gap-3 xl:gap-4 max-xl:absolute max-xl:top-full max-xl:translate-y-3 max-xl:rounded-md max-xl:min-w-[300px] max-xl:py-6 max-xl:right-0 max-xl:flex-col max-xl:bg-main-linear max-xl:p-5 max-xl:z-10 transition-all duration-300 ease-linear ${
+            className={`flex items-center gap-3 xl:gap-4 max-xl:absolute max-xl:top-full max-xl:translate-y-3 max-xl:rounded-md max-xl:min-w-[300px] max-sm:w-full max-xl:py-6 max-xl:right-0 max-xl:flex-col max-xl:bg-main-linear max-xl:p-5 max-xl:z-10 max-xl:transition-all max-xl:duration-300 max-xl:ease-linear ${
               mobileNavigation
                 ? "max-xl:translate-x-0"
                 : "max-xl:translate-x-[200%]"
@@ -107,6 +103,22 @@ const Navbar = () => {
           <Cta variant="outline" className="max-md:hidden">
             Log In
           </Cta>
+          <div
+            className="relative xl:hidden inline-block"
+            onClick={() => setMobileNavigation(!mobileNavigation)}>
+            <Icons
+              icon="hamburger"
+              className={`scale-110 sm:scale-150 transition-all duration-300 ease-linear ${
+                mobileNavigation && "opacity-0 rotate-45"
+              }`}
+            />
+            <Icons
+              icon="hamburgerClose"
+              className={`scale-110 sm:scale-150 transition-all duration-300 ease-linear absolute top-0 left-0 rotate-0 ${
+                !mobileNavigation && "opacity-0 !-rotate-45"
+              }`}
+            />
+          </div>
         </div>
       </div>
     </div>
