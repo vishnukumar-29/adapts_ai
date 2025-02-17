@@ -10,6 +10,7 @@ import AccordionSummary from "@mui/material/AccordionSummary";
 import AccordionDetails from "@mui/material/AccordionDetails";
 import Typography from "@mui/material/Typography";
 import FaqIcon from "./common/Icons";
+import { Add, Remove } from "@mui/icons-material";
 
 const Faq = () => {
   // State to track expanded accordion
@@ -36,7 +37,17 @@ const Faq = () => {
                 className="mt-4 sm:mt-6 bg-night-black !rounded-[12px] min-h-[56px]"
               >
                 <AccordionSummary
-                  expandIcon={<FaqIcon />}
+                  expandIcon={
+                    expanded === index ? (
+                      <span className="text-transparent bg-gradient-to-r from-[#DF2BFF] to-[#00B7FF] bg-clip-text">
+                        <Remove />
+                      </span>
+                    ) : (
+                      <span className="text-transparent bg-gradient-to-r from-[#DF2BFF] to-[#00B7FF] bg-clip-text">
+                        <Add />
+                      </span>
+                    )
+                  }
                   aria-controls={`panel${index}-content`}
                   id={`panel${index}-header`}
                   className="my-1 items-baseline"
