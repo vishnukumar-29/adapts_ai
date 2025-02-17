@@ -12,7 +12,8 @@ body {
 .montserrat {
   font-family: "Montserrat", serif;
 }
-.common-heading span:not(.absolute) {
+.common-heading span:not(.absolute),
+.text-gradient {
   @apply bg-main-linear bg-clip-text text-transparent;
 }
 
@@ -38,4 +39,16 @@ body {
   z-index: -1;
   pointer-events: none;
   @apply border-gradient-white absolute inset-0 bg-button-linear bg-origin-border z-10;
+}
+.border-gradient-heading:after {
+  content: "";
+  position: absolute;
+  border: 1.5px solid transparent;
+  -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+  z-index: -1;
+  pointer-events: none;
+  @apply border-gradient-white absolute inset-0 bg-heading-box-linear bg-origin-border z-10;
 }

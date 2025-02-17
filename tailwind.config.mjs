@@ -45,7 +45,7 @@ export default {
       backgroundImage: {
         "price-rated": "linear-gradient(180deg, #0D0D0D 0%, #030403 100%)",
         footer: "url(/assets/images/webp/footer-bg.webp)",
-        "track": "url(/assets/images/webp/track-bg.webp)",
+        track: "url(/assets/images/webp/track-bg.webp)",
         "main-linear":
           "linear-gradient(269.91deg, #DF2BFF -20.64%, #00B7FF 99.74%)",
         "button-linear-revert":
@@ -54,6 +54,8 @@ export default {
           "linear-gradient(298.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
         "nav-linear":
           "linear-gradient(90deg, rgba(250, 250, 250, 0.16) 0%, rgba(250, 250, 250, 0.02) 51.5%, rgba(250, 250, 250, 0.16) 100%)",
+        "heading-box-linear":
+          " linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%), linear-gradient(269.91deg, #DF2BFF -20.64%, #00B7FF 99.74%)",
       },
       borderRadius: {
         32: "32px",
