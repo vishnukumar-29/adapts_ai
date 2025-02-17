@@ -2,9 +2,18 @@ import React from "react";
 type ICONS_PROPS = {
   icon?: any;
   className?: any;
+  fill?: any;
+  pathName?: any;
   active?: boolean;
 };
-const Icons = ({ icon, className, active, ...props }: ICONS_PROPS) => {
+const Icons = ({
+  icon,
+  fill,
+  className,
+  pathName,
+  active,
+  ...props
+}: ICONS_PROPS) => {
   const iconsList: any = {
     linkedin: (
       <svg

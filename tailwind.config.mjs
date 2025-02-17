@@ -17,6 +17,8 @@ export default {
         "baltic-sea": "#242430",
         "night-black": "#0b0b0b",
         "nobel-grey": "#b2b3b3",
+        "off-blue": "#182646",
+        "off-black": "#060606",
       },
       fontSize: {
         "custom-xl": "64px",
