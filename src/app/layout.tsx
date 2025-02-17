@@ -1,20 +1,7 @@
 import { Poppins } from "next/font/google";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import { ReactNode } from "react"; // ✅ ReactNode import karein
 import React from "react";
-
-const geistSans = Geist({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"], // Add required weights
-  variable: "--font-poppins",
- 
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
 
 // ✅ Metadata ka type define karna optional hai
 export const metadata = {
@@ -30,11 +17,7 @@ interface RootLayoutProps {
 export default function RootLayout({ children }: RootLayoutProps) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        {children}
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
