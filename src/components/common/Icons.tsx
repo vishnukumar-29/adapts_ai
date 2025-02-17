@@ -2,9 +2,18 @@ import React from "react";
 type ICONS_PROPS = {
   icon?: any;
   className?: any;
+  fill?: any;
+  pathName?: any;
   active?: boolean;
 };
-const Icons = ({ icon, className, active, ...props }: ICONS_PROPS) => {
+const Icons = ({
+  icon,
+  fill,
+  className,
+  pathName,
+  active,
+  ...props
+}: ICONS_PROPS) => {
   const iconsList: any = {
     linkedin: (
       <svg
@@ -98,6 +107,33 @@ const Icons = ({ icon, className, active, ...props }: ICONS_PROPS) => {
         />
       </svg>
     ),
+    FaqIcon: (
+      <svg
+        width="14"
+        height="15"
+        viewBox="0 0 14 15"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M6 8.5H0V6.5H6V0.5H8V6.5H14V8.5H8V14.5H6V8.5Z"
+          fill="url(#paint0_linear_520_385)"
+        />
+        <defs>
+          <linearGradient
+            id="paint0_linear_520_385"
+            x1="0.0240213"
+            y1="14.4757"
+            x2="11.7951"
+            y2="5.70501"
+            gradientUnits="userSpaceOnUse"
+          >
+            <stop stop-color="#DF2BFF" />
+            <stop offset="1" stop-color="#00B7FF" />
+          </linearGradient>
+        </defs>
+      </svg>
+    ),
     videoPlay: (
       <svg
         className={className}
@@ -105,7 +141,8 @@ const Icons = ({ icon, className, active, ...props }: ICONS_PROPS) => {
         height="20"
         viewBox="0 0 21 20"
         fill="none"
-        xmlns="http://www.w3.org/2000/svg">
+        xmlns="http://www.w3.org/2000/svg"
+      >
         <g clipPath="url(#clip0_587_4375)">
           <path
             d="M10.5001 3.05176e-05C8.52225 3.05176e-05 6.58885 0.58652 4.94436 1.68533C3.29987 2.78415 2.01815 4.34593 1.26127 6.17319C0.504394 8.00045 0.306361 10.0111 0.692213 11.9509C1.07806 13.8907 2.03047 15.6726 3.429 17.0711C4.82752 18.4696 6.60935 19.422 8.54916 19.8079C10.489 20.1937 12.4996 19.9957 14.3269 19.2388C16.1542 18.4819 17.7159 17.2002 18.8148 15.5557C19.9136 13.9112 20.5001 11.9778 20.5001 10C20.5001 8.68681 20.2414 7.38645 19.7389 6.17319C19.2363 4.95994 18.4997 3.85755 17.5711 2.92896C16.6425 2.00038 15.5402 1.26378 14.3269 0.761235C13.1136 0.258688 11.8133 3.05176e-05 10.5001 3.05176e-05ZM8.50006 14.5V5.50003L14.5001 10L8.50006 14.5Z"
@@ -126,11 +163,69 @@ const Icons = ({ icon, className, active, ...props }: ICONS_PROPS) => {
         height="10"
         viewBox="0 0 10 10"
         fill="none"
-        xmlns="http://www.w3.org/2000/svg">
+        xmlns="http://www.w3.org/2000/svg"
+      >
         <g opacity="0.3">
           <rect width="10" height="10" rx="5" fill="#407BFF" />
         </g>
         <rect x="2" y="2" width="6" height="6" rx="3" fill="#407BFF" />
+      </svg>
+    ),
+    fastTrackLeftVector: (
+      <svg
+        width="160"
+        height="121"
+        viewBox="0 0 160 121"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M0 72.4299C13.6667 99.7633 46.6 143.03 69 97.4299M69 97.4299C74.3469 58.2673 77.4885 -7.1084 54.5012 3.05982C44.6218 7.4299 39.2943 18.5563 38.8647 29.3506C38.1865 46.3929 44.0844 71.655 69 97.4299ZM69 97.4299C75.6667 107.097 93.3 121.33 110.5 100.93M110.5 100.93C115.442 91.5664 122.17 73.8606 118.426 63.3024C116.453 57.7397 108.822 57.5386 105.589 62.4764C101.11 69.3164 99.4794 81.6442 110.5 100.93ZM110.5 100.93C115 109.43 131 124.63 159 117.43"
+          stroke="url(#paint0_linear_520_305)"
+          strokeWidth="3"
+        />
+        <defs>
+          <linearGradient
+            id="paint0_linear_520_305"
+            x1="0.272813"
+            y1="119.107"
+            x2="103.202"
+            y2="15.1595"
+            gradientUnits="userSpaceOnUse"
+          >
+            <stop stopColor="#DF2BFF" />
+            <stop offset="1" stopColor="#00B7FF" />
+          </linearGradient>
+        </defs>
+      </svg>
+    ),
+    fastTrackRighttVector: (
+      <svg
+        width="173"
+        height="121"
+        viewBox="0 0 173 121"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M2 72.2433C16.6981 99.5042 52.117 142.656 76.2075 97.177M76.2075 97.177C81.9742 58.0082 85.3557 -7.45159 60.405 3.14446C50.1594 7.49557 44.166 18.6321 43.7793 29.7566C43.1888 46.7461 49.6619 71.7106 76.2075 97.177ZM76.2075 97.177C83.3774 106.818 102.342 121.014 120.84 100.668M120.84 100.668C126.309 91.0586 133.811 72.6405 128.985 62.2434C126.665 57.2454 119.631 57.1545 116.197 61.4641C110.918 68.0907 108.476 80.6038 120.84 100.668ZM120.84 100.668C125.679 109.145 142.887 124.305 173 117.124"
+          stroke="url(#paint0_linear_520_377)"
+          strokeWidth="3"
+          strokeDasharray="2 2"
+        />
+        <defs>
+          <linearGradient
+            id="paint0_linear_520_377"
+            x1="2.2934"
+            y1="118.797"
+            x2="104.583"
+            y2="7.40369"
+            gradientUnits="userSpaceOnUse"
+          >
+            <stop stopColor="#DF2BFF" />
+            <stop offset="1" stopColor="#00B7FF" />
+          </linearGradient>
+        </defs>
       </svg>
     ),
   };

@@ -62,7 +62,7 @@ body {
   animation: scroll 30s linear infinite;
   display: flex;
   width: max-content;
-  animation: scroll 30s linear infinite;
+  animation: scroll 15s linear infinite;
 }
 
 @keyframes scroll {
@@ -124,8 +124,8 @@ body {
       164px + 395px + 127px + 188px + 127px + 199px + 265px + 164px + 395px +
         127px + 188px + 127px + 199px + 265px
     );
-    -webkit-animation: scroll 25s linear infinite;
-    animation: scroll 25s linear infinite;
+    -webkit-animation: scroll 30s linear infinite;
+    animation: scroll 30s linear infinite;
   }
 
   @-webkit-keyframes scroll {
