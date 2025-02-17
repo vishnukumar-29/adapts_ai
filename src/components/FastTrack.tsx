@@ -5,6 +5,7 @@ import Heading from "./common/Heading";
 import Paragraph from "./common/Paragraph";
 import Cta from "./common/Cta";
 import Image from "next/image";
+import Icons from "./common/Icons";
 
 const FastTrack = () => {
   const [email, setEmail] = useState<string>("");
@@ -39,7 +40,13 @@ const FastTrack = () => {
         height={42}
         width={228}
       />
-      <div className="container max-w-[1140px] bg-[length:100%_100%] bg-track bg-no-repeat flex items-center py-[30px] sm:py-[72px] justify-center">
+      <div className="container max-w-[1140px] bg-[length:100%_100%] bg-track bg-no-repeat flex items-center py-[30px] sm:py-[72px] justify-center relative">
+        <div className="absolute left-0 top-[34px] max-lg:hidden">
+          <Icons icon="fastTrackLeftVector" />
+        </div>
+        <div className="absolute right-0 bottom-[44px] max-lg:hidden">
+          <Icons icon="fastTrackRighttVector" />
+        </div>
         <div className="text-center">
           <Heading className="font-semibold text-white">
             Fast-track Your <br />

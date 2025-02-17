@@ -171,6 +171,63 @@ const Icons = ({
         <rect x="2" y="2" width="6" height="6" rx="3" fill="#407BFF" />
       </svg>
     ),
+    fastTrackLeftVector: (
+      <svg
+        width="160"
+        height="121"
+        viewBox="0 0 160 121"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M0 72.4299C13.6667 99.7633 46.6 143.03 69 97.4299M69 97.4299C74.3469 58.2673 77.4885 -7.1084 54.5012 3.05982C44.6218 7.4299 39.2943 18.5563 38.8647 29.3506C38.1865 46.3929 44.0844 71.655 69 97.4299ZM69 97.4299C75.6667 107.097 93.3 121.33 110.5 100.93M110.5 100.93C115.442 91.5664 122.17 73.8606 118.426 63.3024C116.453 57.7397 108.822 57.5386 105.589 62.4764C101.11 69.3164 99.4794 81.6442 110.5 100.93ZM110.5 100.93C115 109.43 131 124.63 159 117.43"
+          stroke="url(#paint0_linear_520_305)"
+          strokeWidth="3"
+        />
+        <defs>
+          <linearGradient
+            id="paint0_linear_520_305"
+            x1="0.272813"
+            y1="119.107"
+            x2="103.202"
+            y2="15.1595"
+            gradientUnits="userSpaceOnUse"
+          >
+            <stop stopColor="#DF2BFF" />
+            <stop offset="1" stopColor="#00B7FF" />
+          </linearGradient>
+        </defs>
+      </svg>
+    ),
+    fastTrackRighttVector: (
+      <svg
+        width="173"
+        height="121"
+        viewBox="0 0 173 121"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          d="M2 72.2433C16.6981 99.5042 52.117 142.656 76.2075 97.177M76.2075 97.177C81.9742 58.0082 85.3557 -7.45159 60.405 3.14446C50.1594 7.49557 44.166 18.6321 43.7793 29.7566C43.1888 46.7461 49.6619 71.7106 76.2075 97.177ZM76.2075 97.177C83.3774 106.818 102.342 121.014 120.84 100.668M120.84 100.668C126.309 91.0586 133.811 72.6405 128.985 62.2434C126.665 57.2454 119.631 57.1545 116.197 61.4641C110.918 68.0907 108.476 80.6038 120.84 100.668ZM120.84 100.668C125.679 109.145 142.887 124.305 173 117.124"
+          stroke="url(#paint0_linear_520_377)"
+          strokeWidth="3"
+          strokeDasharray="2 2"
+        />
+        <defs>
+          <linearGradient
+            id="paint0_linear_520_377"
+            x1="2.2934"
+            y1="118.797"
+            x2="104.583"
+            y2="7.40369"
+            gradientUnits="userSpaceOnUse"
+          >
+            <stop stopColor="#DF2BFF" />
+            <stop offset="1" stopColor="#00B7FF" />
+          </linearGradient>
+        </defs>
+      </svg>
+    ),
   };
 
   return icon && iconsList[icon];
