@@ -37,8 +37,22 @@ export const SOCIAL_MEDIA_LIST = [
     link: TWITTER_PATH_LINK,
   },
 ];
-// ================================FOOTER DATA================================//
 
+//===================TEAMS DATA LISTS===================//
+export const TEAMS_DATA_LISTS = [
+  "/assets/images/svg/alliant-group.svg",
+  "/assets/images/svg/demandbase.svg",
+  "/assets/images/svg/cushman.svg",
+  "/assets/images/svg/wayfair.svg",
+  "/assets/images/svg/gitlab.svg",
+  "/assets/images/svg/ulta-beauty.svg",
+  "/assets/images/svg/cox-automotive.svg",
+  "/assets/images/svg/prudential.svg",
+  "/assets/images/svg/anthropologie.svg",
+  "/assets/images/svg/morning-star.svg",
+];
+
+// ================================FOOTER DATA================================//
 export const FOOTER_LINKS_LIST = [
   {
     title: "Use cases",
@@ -67,7 +81,6 @@ export const FOOTER_LINKS_LIST = [
     ],
   },
 ];
-
 // ================================TABS DATA================================//
 
 export const TAB_DATA_LIST = [

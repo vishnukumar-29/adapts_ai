@@ -12,7 +12,8 @@ body {
 .montserrat {
   font-family: "Montserrat", serif;
 }
-.common-heading span:not(.absolute) {
+.common-heading span:not(.absolute),
+.text-gradient {
   @apply bg-main-linear bg-clip-text text-transparent;
 }
 
@@ -39,35 +40,135 @@ body {
   pointer-events: none;
   @apply border-gradient-white absolute inset-0 bg-button-linear bg-origin-border z-10;
 }
-  .gradient-border-text {
-    color: transparent;
-    position: relative;
+.border-gradient-heading:after {
+  content: "";
+  position: absolute;
+  border: 1.5px solid transparent;
+  -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+  z-index: -1;
+  pointer-events: none;
+  @apply border-gradient-white absolute inset-0 bg-heading-box-linear bg-origin-border z-10;
+}
+
+.slide_container {
+  width: calc(
+    98px + 278px + 88px + 128px + 88px + 138px + 208px + 98px + 278px + 88px +
+      128px + 88px + 138px + 208px
+  );
+  -webkit-animation: scroll 30s linear infinite;
+  animation: scroll 30s linear infinite;
+  display: flex;
+  width: max-content;
+  animation: scroll 30s linear infinite;
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@-webkit-keyframes scroll {
+  0% {
+    -webkit-transform: translateX(0);
+    transform: translateX(0);
   }
 
-  .gradient-border-text::before {
-    content: attr(data-text);
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    color: transparent;
-    -webkit-text-stroke: 2px transparent;
-    background-clip: text;
-    -webkit-background-clip: text;
-    background-image: linear-gradient(340.6deg, rgba(223, 43, 255, 1) 13.02%, #00B7FF 80.22%);
-    z-index: -1;
+  100% {
+    -webkit-transform: translateX(
+      calc(
+        -98px - 278px - 88px - 128px - 88px - 138px - 208px - 98px - 278px - 88px -
+          128px - 88px - 138px - 208px
+      )
+    );
+    transform: translateX(
+      calc(
+        -98px - 278px - 88px - 128px - 88px - 138px - 208px - 98px - 278px - 88px -
+          128px - 88px - 138px - 208px
+      )
+    );
+  }
+}
+
+@keyframes scroll {
+  0% {
+    -webkit-transform: translateX(0);
+    transform: translateX(0);
   }
 
-  .gradient-border-text::after {
-    content: attr(data-text);
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    color: transparent;
-    -webkit-text-stroke: 2px rgba(0, 183, 255, 0.7);
-    z-index: -2;
-    filter: blur(4px);
+  100% {
+    -webkit-transform: translateX(
+      calc(
+        -98px - 278px - 88px - 128px - 88px - 138px - 208px - 98px - 278px - 88px -
+          128px - 88px - 138px - 208px
+      )
+    );
+    transform: translateX(
+      calc(
+        -98px - 278px - 88px - 128px - 88px - 138px - 208px - 98px - 278px - 88px -
+          128px - 88px - 138px - 208px
+      )
+    );
   }
+}
+
+@media (min-width: 768px) {
+  .slide_container {
+    width: calc(
+      164px + 395px + 127px + 188px + 127px + 199px + 265px + 164px + 395px +
+        127px + 188px + 127px + 199px + 265px
+    );
+    -webkit-animation: scroll 25s linear infinite;
+    animation: scroll 25s linear infinite;
+  }
+
+  @-webkit-keyframes scroll {
+    0% {
+      -webkit-transform: translateX(0);
+      transform: translateX(0);
+    }
+
+    100% {
+      -webkit-transform: translateX(
+        calc(
+          -164px - 395px - 127px - 188px - 127px - 199px - 265px - 164px - 395px -
+            127px - 188px - 127px - 199px - 265px
+        )
+      );
+      transform: translateX(
+        calc(
+          -164px - 395px - 127px - 188px - 127px - 199px - 265px - 164px - 395px -
+            127px - 188px - 127px - 199px - 265px
+        )
+      );
+    }
+  }
+
+  @keyframes scroll {
+    0% {
+      -webkit-transform: translateX(0);
+      transform: translateX(0);
+    }
+
+    100% {
+      -webkit-transform: translateX(
+        calc(
+          -164px - 395px - 127px - 188px - 127px - 199px - 265px - 164px - 395px -
+            127px - 188px - 127px - 199px - 265px
+        )
+      );
+      transform: translateX(
+        calc(
+          -164px - 395px - 127px - 188px - 127px - 199px - 265px - 164px - 395px -
+            127px - 188px - 127px - 199px - 265px
+        )
+      );
+    }
+  }
+}

@@ -14,7 +14,7 @@ export default function Home() {
       <Navbar />
       <Hero />
       <Teams />
-      <TransformingSecure />
+      <TransformingSecure /> 
       <FastTrack />
       <Faq />
       <Footer />
