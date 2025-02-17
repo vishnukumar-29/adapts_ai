@@ -52,6 +52,26 @@ export const TEAMS_DATA_LISTS = [
   "/assets/images/svg/morning-star.svg",
 ];
 
+// FAQ SECTION DATA
+export const FaqData = [
+  {
+    question:
+      "Why don’t I just ask ChatGPT to write my tests? How is AdaptsAI different? ",
+    faqanswer:
+      "While AdaptsAI generates production-ready code, we highly recommend having a developer review the application before going to production, particularly to address any company specific policy guidelines or functional requirements. This helps ensure your application is properly secured and can handle production workloads.",
+  },
+  {
+    question: "Can I deploy and go to production without any developer? ",
+    faqanswer:
+      "While AdaptsAI generates production-ready code, we highly recommend having a developer review the application before going to production, particularly to address any company specific policy guidelines or functional requirements. This helps ensure your application is properly secured and can handle production workloads.",
+  },
+  {
+    question: "What technologies does AdaptsAI use? ",
+    faqanswer:
+      "While AdaptsAI generates production-ready code, we highly recommend having a developer review the application before going to production, particularly to address any company specific policy guidelines or functional requirements. This helps ensure your application is properly secured and can handle production workloads.",
+  },
+];
+
 // ================================FOOTER DATA================================//
 export const FOOTER_LINKS_LIST = [
   {
