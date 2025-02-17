@@ -94,7 +94,7 @@ export const TAB_DATA_LIST = [
   },
   {
     icon: "window",
-    title: "Streamline Development with AI-powered Tools",
+    title: "Modernization Doesn’t Have to Mean Failure",
     description:
       "Traditional app modernization often falls short because teams are forced to navigate poorly documented legacy code — an outdated maze that slows progress and drives up costs. It’s time to change the narrative.",
     imgSmall: "/assets/images/webp/tab-2.webp",
