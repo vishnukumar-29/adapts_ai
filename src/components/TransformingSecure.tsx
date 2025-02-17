@@ -1,19 +1,49 @@
 "use client";
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import Heading from "./common/Heading";
 import Paragraph from "./common/Paragraph";
 import Image from "next/image";
 import Icons from "./common/Icons";
 import { TAB_DATA_LIST } from "@/utils/helper";
 
-
 const TransformingSecure = () => {
   const [activeIndex, setActiveIndex] = useState(0);
-  const percentages = [13, 38, 63, 88]; 
-  const width = percentages[activeIndex] || 0; 
-  
+  const [percentages, setPercentages] = useState([13, 38, 63, 78]);
+
+  useEffect(() => {
+    const updatePercentages = () => {
+      if (window.innerWidth < 576) {
+        setPercentages([9, 37, 68, 70]);
+      } else if (window.innerWidth < 768) {
+        setPercentages([11, 38, 63, 88]);
+      } else if (window.innerWidth < 1025) {
+        setPercentages([4, 35, 66, 95]);
+      } else if (window.innerWidth < 1440) {
+        setPercentages([13, 40, 70, 90]);
+      } else if (window.innerWidth < 1560) {
+        setPercentages([13, 38, 62, 88]);
+      } else {
+        setPercentages([13, 38, 63, 88]);
+      }
+    };
+
+    updatePercentages();
+
+    window.addEventListener("resize", updatePercentages);
+    return () => window.removeEventListener("resize", updatePercentages);
+  }, []);
+
+  const width = percentages[activeIndex] || 0;
+
   return (
-    <div className="text-white">
+    <div className="text-white pt-16 xl:pt-5 relative">
+      <Image
+        width={199}
+        height={199}
+        alt="number img"
+        className="absolute end-0 top-[-17%] pointer-events-none"
+        src={"/assets/images/webp/tab-vactor.png"}
+      />
       <Heading className="max-w-[830px] px-5 text-center mx-auto mb-8 md:mb-12 lg:mb-[60px]">
         Transforming Secure, Modern <span>Development</span> with AdaptsAI
       </Heading>
@@ -26,10 +56,8 @@ const TransformingSecure = () => {
                 index !== TAB_DATA_LIST.length - 1 ? "mr-4" : ""
               }`}
             >
-
               <div
-                key={index}
-                className={`p-4 rounded-md border border-off-blue size-[58px] flex justify-between items-center relative cursor-pointer transition-all ${
+                className={`p-4 rounded-md border  border-off-blue size-[58px] flex justify-between items-center relative cursor-pointer transition-all duration-300 ease-in-out transform ${
                   activeIndex === index
                     ? "after:absolute before:absolute before:bg-button-linear-revert before:rounded-md"
                     : "border-off-blue"
@@ -46,10 +74,10 @@ const TransformingSecure = () => {
                 />
               </div>
               <div
-                className={`size-3 start-[40%] rounded-full absolute bottom-[-40%] flex items-center justify-center transition-all ${
+                className={`size-3 start-[40%] rounded-full  absolute bottom-[-40%] flex items-center justify-center transition-all duration-300 ease-in-out ${
                   activeIndex === index
-                    ? " before:absolute before:top-0 before:left-0 before:w-full before:h-full before:bg-button-linear-revert before:rounded-full before:z-20 before:transition-all before:duration-300 before:ease-linear "
-                    : "border-gray-300 border text-gray-600 bg-off-black z-20"
+                    ? "before:absolute before:top-0 before:left-0 before:w-full before:h-full before:bg-button-linear-revert before:rounded-full before:z-20 before:transition-all before:duration-300 before:ease-linear"
+                    : "border-gray-300 border text-gray-600 bg-off-black z-20 opacity-50"
                 }`}
                 onClick={() => setActiveIndex(index)}
               ></div>
@@ -57,9 +85,10 @@ const TransformingSecure = () => {
           ))}
         </div>
 
+        {/* Progress Line */}
         <div className="w-full h-[2px] bg-gray-400 rounded-full mt-4 relative">
           <div
-            className="h-[2px] bg-blue-500 rounded-full transition-all duration-300"
+            className="h-[2px] bg-blue-500 rounded-full transition-all duration-300 ease-in-out"
             style={{
               width: `${width}%`,
             }}
@@ -73,10 +102,16 @@ const TransformingSecure = () => {
             <Image
               width={297}
               height={182}
+              sizes="100vw"
               alt="number img"
-              className="max-lg:mx-auto max-w-[145px] md:max-w-[217px] lg:max-w-[297px] w-full max-md:max-h-[110px] max-lg:max-h-[160px] flex justify-center items-center"
+              className={`${
+                activeIndex === 0
+                  ? "max-lg:mx-auto max-w-[145px] md:max-w-[217px] -mb-2 lg:max-w-[281px] lg:h-[199px] w-full max-md:max-h-[110px] max-lg:max-h-[160px]"
+                  : "max-lg:mx-auto max-w-[145px] md:max-w-[217px] -mb-2 lg:max-w-[297px] w-full max-md:max-h-[110px] max-lg:max-h-[160px]"
+              } flex justify-center items-center`}
               src={TAB_DATA_LIST[activeIndex].imgSmall}
             />
+
             <Heading className="max-w-[330px] md:max-w-[460px] mb-2.5 !font-bold md:mb-4 !text-xl max-lg:mx-auto lg:text-start md:!text-custom-2xl">
               {TAB_DATA_LIST[activeIndex].title}
               {activeIndex === 0 && <span>apps</span>}
@@ -92,12 +127,13 @@ const TransformingSecure = () => {
                 </Paragraph>
               )}
           </div>
-          <div className="w-full lg:w-1/2 mt-8 md:mt-10 lg:mt-0">
+          <div className="w-full lg:w-1/2 mt-8 md:mt-10 lg:mt-0  ">
             <Image
               width={614}
               height={396}
               alt="code img"
-              className="max-lg:mx-auto flex max-sm:max-w-[327px] w-full max-w-[617px] max-sm:h-[227px] max-lg:h-[330px] justify-center items-center"
+              sizes="100vw"
+              className="max-lg:mx-auto flex shadow-tab max-sm:max-w-[327px] w-full max-w-[617px] max-sm:h-[227px] max-lg:h-[330px] justify-center items-center"
               src={TAB_DATA_LIST[activeIndex].imgLarge}
             />
           </div>
