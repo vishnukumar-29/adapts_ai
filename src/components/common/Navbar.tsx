@@ -79,7 +79,7 @@ const Navbar = () => {
                 <Link
                   href="/"
                   className="font-normal leading-normal text-xl xl:text-base relative border-b border-b-white border-solid mt-2">
-                  Link 1
+                  Link 2
                 </Link>
               </div>
             </div>

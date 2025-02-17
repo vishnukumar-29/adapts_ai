@@ -1,10 +1,35 @@
-import React from "react";
+"use client";
+
+import React, { useState } from "react";
 import Heading from "./common/Heading";
 import Paragraph from "./common/Paragraph";
 import Cta from "./common/Cta";
 import Image from "next/image";
 
 const FastTrack = () => {
+  const [email, setEmail] = useState<string>("");
+  const [error, setError] = useState<string>("");
+
+  const handleEmailChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    setEmail(e.target.value);
+  };
+
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!email) {
+      setError("Email is required");
+    } else if (!emailRegex.test(email)) {
+      setError("Please enter a valid email address");
+    } else {
+      setError("");
+      alert("Form submitted!");
+      setEmail("");
+    }
+  };
+
   return (
     <div className="mt-24 sm:mt-36 px-6 relative">
       <Image
@@ -16,7 +41,7 @@ const FastTrack = () => {
       />
       <div className="container max-w-[1140px] bg-[length:100%_100%] bg-track bg-no-repeat flex items-center py-[30px] sm:py-[72px] justify-center">
         <div className="text-center">
-          <Heading className=" font-semibold text-white">
+          <Heading className="font-semibold text-white">
             Fast-track Your <br />
             Modernization Plans
           </Heading>
@@ -25,14 +50,26 @@ const FastTrack = () => {
             apps at blazing fast turnaround times.
           </Paragraph>
 
-          <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-6">
+          <form
+            onSubmit={handleSubmit}
+            className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6"
+          >
             <input
               type="email"
               placeholder="you@example.com"
+              value={email}
+              onChange={handleEmailChange}
               className="px-4 py-[13px] w-full sm:w-2/3 bg-baltic-sea placeholder-white border-white border text-white rounded-md focus:outline-none"
             />
-            <Cta className="w-full sm:w-[194px]">Book A Demo!</Cta>
-          </div>
+            <Cta type="submit" className="w-full sm:w-[194px]">
+              Book A Demo!
+            </Cta>
+          </form>
+
+          {/* Move the error message outside of the flex layout */}
+          {error && (
+            <p className="text-red-500 text-sm mt-4 text-left">{error}</p>
+          )}
         </div>
       </div>
     </div>
