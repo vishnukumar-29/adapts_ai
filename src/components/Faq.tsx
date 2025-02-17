@@ -21,27 +21,19 @@ const Faq = () => {
     };
 
   return (
-    <section className="pt-[93px] pb-[257px] bg-[url('/images/webp/faq-bg-img.webp')] bg-fixed bg-no-repeat bg-cover bg-center relative">
-      <Image
-        className="absolute 2xl:-bottom-[40px] -bottom-[80px] left-0 w-full h-[167px] object-cover object-top"
-        width={1453}
-        height={100}
-        src="/images/svg/faq_grass.svg"
-        alt="footer-grass"
-      />
-      <div className="custom_container xl:max-w-[1140px] 3xl:max-w-[1320px] mx-auto px-3 xl:px-0">
-        <h2 className="ff_AktivGrotesk_bold font-normal sm:text-[36px] text-[32px] text-white capitalize text-center mb-0">
-          What to know <span className="text-[#44B902]">more in detail?</span>{" "}
-          FAQ
-        </h2>
-        <div className="flex flex-col lg:flex-row justify-center flex-wrap mt-[31px]">
-          <div className="lg:w-7/12">
+    <section className="py-24 md:py-36 text-white">
+      <div className="xl:max-w-[1140px] mx-auto px-3 xl:px-0">
+        <Heading>
+          Frequently Asked <span>Questions</span>
+        </Heading>
+        <div className="flex flex-col lg:flex-row justify-center flex-wrap mt-8 md:mt-10">
+          <div className="max-w-[843px] mx-auto">
             {FaqData.map((data, index) => (
               <Accordion
                 key={index}
                 expanded={expanded === index}
                 onChange={handleChange(index)}
-                className="mt-[7px] sm:mt-4 border border-[#FFFFFF4D] faq_bg_color !rounded-[5px] min-h-[80px]"
+                className="mt-4 sm:mt-6 bg-night-black !rounded-[12px] min-h-[56px]"
               >
                 <AccordionSummary
                   expandIcon={<FaqIcon />}
@@ -49,12 +41,12 @@ const Faq = () => {
                   id={`panel${index}-header`}
                   className="my-1 items-baseline"
                 >
-                  <Typography className="ff_AktivGrotesk_bold font-bold text-[18px] mb-0 text-white text-start max-w-[93%]">
+                  <Typography className="montserrat font-medium text-sm sm:text-base md:text-lg mb-0 text-alabaster text-start max-w-[93%]">
                     {data.question}
                   </Typography>
                 </AccordionSummary>
                 <AccordionDetails>
-                  <Typography className="ff_AktivGrotesk font-normal text-[14px] text-white">
+                  <Typography className="font-Poppins text-xs sm:text-sm md:text-base leading-160 max-w-[770px] text-nobel-grey">
                     {data.faqanswer}
                   </Typography>
                 </AccordionDetails>

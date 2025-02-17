@@ -15,6 +15,8 @@ export default {
         "grey-goose": "#cfced1",
         gravel: "#484350",
         "baltic-sea": "#242430",
+        "night-black": "#0b0b0b",
+        "nobel-grey": "#b2b3b3",
       },
       fontSize: {
         "custom-xl": "64px",
