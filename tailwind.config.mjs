@@ -20,6 +20,10 @@ export default {
         "off-blue": "#182646",
         "off-black": "#060606",
         "off-blue-100": "#407bff",
+        // add colors
+        "off-sky-blue": "#22A2FF",
+        "light-sky-blue": "#09101F",
+        "dark-purple":"#B446FF"
       },
       fontSize: {
         "custom-xl": "64px",
@@ -61,6 +65,9 @@ export default {
           "linear-gradient(90deg, rgba(250, 250, 250, 0.16) 0%, rgba(250, 250, 250, 0.02) 51.5%, rgba(250, 250, 250, 0.16) 100%)",
         "heading-box-linear":
           " linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%), linear-gradient(269.91deg, #DF2BFF -20.64%, #00B7FF 99.74%)",
+        "architecture": "linear-gradient(90deg, #00B7FF 35.79%, #DF2BFF 64.82%)",
+        "hero-ellipse-top": "linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
+        "hero-ellipse-bottom": "linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)"
       },
       borderRadius: {
         32: "32px",

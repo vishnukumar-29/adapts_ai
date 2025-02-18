@@ -15,6 +15,10 @@ import {
   CONTACT_US_PATH_LINK,
   PRIVACY_POLICY_PATH_LINK,
   TERMS_OF_USE_PATH_LINK,
+  AWS_PATH_LINK,
+  AZURE_PATH_LINK,
+  GOOGLE_CLOUD_PATH_LINK,
+  dOCKER_PATH_LINK,
 } from "./const";
 import { headers } from "next/headers";
 
@@ -141,3 +145,45 @@ export const TAB_DATA_LIST = [
       "With AdaptsAI's advanced context awareness, maintenance becomes effortless—minimizing code ramp-up time, streamlining troubleshooting, and simplifying enhancements for maximum efficiency.",
   },
 ];
+
+
+// ================ BOOTSTRAPPER HERO DESIGN DATA =========================
+export const HERO_ARCHITECTURE_DATA_LIST = [
+  {
+    title: "Business Requirements",
+    description:"Features, Business Flow"
+  },
+   {
+    title: "Domain Specific Logic",
+    description:"Calculations, Protocols"
+  },
+    {
+    title: "Technical Needs",
+    description:"Cloud, Language, etc."
+  },
+]
+
+// ==================== BOOTSTRAPPER HERO GIT DATA =========================
+export const HERO_GIT_DATA_LIST = [
+  "Infrastructure as Code ","Implementation","Test Suite"
+]
+
+// ==================== BOOTSTRAPPER SOCIAL DATA =========================
+export const HERO_SOCIAL_DATA_LIST=[
+  {
+    icon: "/assets/images/bootstrapper/svg/aws-icon.svg",
+    url:AWS_PATH_LINK
+  },
+   {
+    icon: "/assets/images/bootstrapper/svg/azure-icon.svg",
+    url:AZURE_PATH_LINK
+  },
+    {
+    icon: "/assets/images/bootstrapper/svg/google-cloud.svg",
+    url:GOOGLE_CLOUD_PATH_LINK
+  },
+     {
+    icon: "/assets/images/bootstrapper/svg/docker-icon.svg",
+    url:dOCKER_PATH_LINK
+  },
+]
