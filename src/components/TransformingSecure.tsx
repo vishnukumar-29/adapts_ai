@@ -103,16 +103,16 @@ const TransformingSecure = () => {
               src={TAB_DATA_LIST[activeIndex].imgSmall}
             />
 
-            <Heading className="max-w-[330px] md:max-w-[460px] mb-2.5 !font-bold md:mb-4 !text-xl max-lg:mx-auto lg:text-start md:!text-custom-2xl">
+            <Heading className="max-w-[330px] md:max-w-[460px] mb-2.5 max-sm:max-w-[290px] !font-bold md:mb-4 !text-xl max-lg:mx-auto lg:text-start md:!text-custom-2xl">
               {TAB_DATA_LIST[activeIndex].title}
               {activeIndex === 0 && <span>apps</span>}
             </Heading>
-            <Paragraph className="max-w-[580px] max-md:!text-sm max-sm:mx-1 lg:max-w-[461px] max-lg:text-center max-lg:mx-auto">
+            <Paragraph className="max-w-[580px] max-md:text-sm max-sm:mx-1 !leading-160 lg:max-w-[461px] max-lg:text-center max-lg:mx-auto">
               {TAB_DATA_LIST[activeIndex].description}
             </Paragraph>
             {[1, 3].includes(activeIndex) &&
               TAB_DATA_LIST[activeIndex].descriptionSecond && (
-                <Paragraph className="max-w-[580px] max-md:!text-sm max-sm:mx-1 mt-4 lg:max-w-[461px] max-lg:text-center max-lg:mx-auto">
+                <Paragraph className="max-w-[580px] max-md:text-sm max-sm:mx-1 mt-4 !leading-160 lg:max-w-[461px] max-lg:text-center max-lg:mx-auto">
                   {TAB_DATA_LIST[activeIndex].descriptionSecond}
                 </Paragraph>
               )}
