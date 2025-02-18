@@ -13,7 +13,7 @@ export default {
         "lavender-pinocchio": "#e1e1e1",
         alabaster: "#fafafa",
         "grey-goose": "#cfced1",
-        gravel: "#484350",
+        gravel: "#474450",
         "baltic-sea": "#242430",
         "night-black": "#0b0b0b",
         "nobel-grey": "#b2b3b3",

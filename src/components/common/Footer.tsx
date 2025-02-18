@@ -42,9 +42,13 @@ const Footer = () => {
                   href={obj.link}
                   target="_blank"
                   aria-label="open-links"
-                  className="w-8 h-8 duration-300 border-[0.5px] border-light-black hover:border-orange bg-light-black hover:bg-black flex justify-center items-center rounded-full"
+                  className="w-8 h-8 duration-300 border-[0.5px] border-light-black hover:border-orange bg-light-black flex justify-center items-center rounded-full
+      transition-all ease-in-out transform hover:scale-110"
                 >
-                  <Icons icon={obj.icon} />
+                  <Icons
+                    icon={obj.icon}
+                    className="duration-300 ease-in-out group-hover:text-white"
+                  />
                 </Link>
               ))}
             </div>
@@ -60,7 +64,7 @@ const Footer = () => {
                 </h3>
                 {obj.linkList.map((data, index) => (
                   <Link
-                    className="mt-2 text-sm md:text-base text-grey font-normal !leading-150 duration-300 hover:text-orange"
+                    className="mt-2 text-sm md:text-base text-mercury hover:text-off-blue-100 font-normal !leading-150 duration-300"
                     key={index}
                     href={data.links || "#"}
                     {...(data.links &&
@@ -79,7 +83,7 @@ const Footer = () => {
         </div>
       </div>
 
-      <div className="py-4 text-center border-t-[1px] border-Gravel">
+      <div className="py-4 text-center border-t-[1px] !border-gravel">
         <p className="leading-160 text-grey-goose text-sm sm:text-base">
           © 2025 Adapts.ai. All Rights Reserved
         </p>
