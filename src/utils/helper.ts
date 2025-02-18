@@ -141,3 +141,24 @@ export const TAB_DATA_LIST = [
       "With AdaptsAI's advanced context awareness, maintenance becomes effortless—minimizing code ramp-up time, streamlining troubleshooting, and simplifying enhancements for maximum efficiency.",
   },
 ];
+
+export const BOOTSTRAPPER_CARD_DATA = [
+  {
+    title: "AI Agents transforming business spec to",
+    gradientTitle : "architecture",
+    about : "From business requirements to detailed architecture diagrams, our AI agents save several hours of your senior engineers and architects’ effort. Getting a massive head start for a new app or a new service development was never this easy.",
+    image : "/assets/images/bootstrapper/webp/architecture.webp",
+  },
+  {
+    title: "Streamline infrastructure creation with modular, ",
+    gradientTitle : "reusable components",
+    about: "The AdaptsAI engine, generates detailed infrastructure-as-code (IaC) that is easy to provision and deploy . You no longer need to build expertise at authoring IaC, in fact the generated IaC is based on industry best practices.",
+    image : "/assets/images/bootstrapper/webp/infrastructure.webp",
+  },
+  {
+    title: "Secure, High-quality software - ",
+    gradientTitle : "fully documented",
+    about : "AdaptsAI’s agentic platform supercharges the entire process of generating detailed implementation per the requirements provided powered with robust foundational code structures, significantly reducing time to market. AdaptsAI incorporates best practices for security and quality, including automated tests that ensures generated code meets high standards, enhancing product integrity.",
+    image : "/assets/images/bootstrapper/webp/software.webp",
+  }
+]
