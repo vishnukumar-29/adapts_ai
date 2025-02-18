@@ -13,17 +13,18 @@ export default {
         "lavender-pinocchio": "#e1e1e1",
         alabaster: "#fafafa",
         "grey-goose": "#cfced1",
-        gravel: "#484350",
+        gravel: "#474450",
         "baltic-sea": "#242430",
         "night-black": "#0b0b0b",
         "nobel-grey": "#b2b3b3",
         "off-blue": "#182646",
         "off-black": "#060606",
         "off-blue-100": "#407bff",
-        "off-blue-200": "#407BFF1A",
-        "off-blue-300":"#407BFF3D",
+        "off-blue-200": "#00B6FF",
+        "off-blue-300": "#407BFF1A",
+        "off-blue-400": "#407BFF3D",
         skyblue: "#00B6FF",
-        "off-white":"#FAFAFA0A"
+        "off-white": "#FAFAFA0A",
       },
       fontSize: {
         "custom-xl": "64px",
@@ -53,6 +54,7 @@ export default {
       },
       backgroundImage: {
         "price-rated": "linear-gradient(180deg, #0D0D0D 0%, #030403 100%)",
+        ellipse: " linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
         footer: "url(/assets/images/webp/footer-bg.webp)",
         track: "url(/assets/images/webp/track-bg.webp)",
         "main-linear":
@@ -63,6 +65,8 @@ export default {
           "linear-gradient(298.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
         "nav-linear":
           "linear-gradient(90deg, rgba(250, 250, 250, 0.16) 0%, rgba(250, 250, 250, 0.02) 51.5%, rgba(250, 250, 250, 0.16) 100%)",
+        "nav-linear-rotated":
+          "linear-gradient(0deg, rgba(250, 250, 250, 0.16) 0%, rgba(250, 250, 250, 0.02) 51.5%, rgba(250, 250, 250, 0.16) 100%)",
         "heading-box-linear":
           " linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%), linear-gradient(269.91deg, #DF2BFF -20.64%, #00B7FF 99.74%)",
       },
