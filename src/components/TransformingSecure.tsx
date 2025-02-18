@@ -11,17 +11,13 @@ const TransformingSecure = () => {
   useEffect(() => {
     const updatePercentages = () => {
       if (window.innerWidth < 576) {
-        setPercentages([12, 37, 63, 90]);
-      } else if (window.innerWidth < 768) {
-        setPercentages([11, 38, 63, 88]);
-      } else if (window.innerWidth < 1025) {
-        setPercentages([6, 35, 64, 93]);
-      } else if (window.innerWidth < 1440) {
-        setPercentages([13, 40, 70, 90]);
-      } else if (window.innerWidth < 1560) {
-        setPercentages([13, 38, 62, 88]);
+        setPercentages([0, 36, 64, 88]);
+      } else if (window.innerWidth < 769) {
+        setPercentages([0, 38, 67, 97]);
+      } else if (window.innerWidth < 1280) {
+        setPercentages([0, 37, 67, 98]);
       } else {
-        setPercentages([21, 40, 59, 78]);
+        setPercentages([0, 36, 68, 100]);
       }
     };
     updatePercentages();
@@ -30,7 +26,7 @@ const TransformingSecure = () => {
   }, []);
   const width = percentages[activeIndex] || 0;
   return (
-    <div className="text-white pt-16 xl:pt-5 overflow-hidden relative">
+    <div className="text-white pt-16 xl:pt-5 overflow-hidden relative ">
       <Image
         width={199}
         height={199}
@@ -42,7 +38,13 @@ const TransformingSecure = () => {
         Transforming Secure, Modern <span>Development</span> with AdaptsAI
       </Heading>
       <div className="flex flex-col items-center justify-between">
-        <div className="flex w-full justify-between max-md:ps-5 px-5 xl:px-0 items-center max-w-[1140px] mx-auto">
+        <div className="flex w-full justify-between max-md:ps-5 px-5 xl:px-0 items-center max-w-[1140px] mx-auto relative">
+          <div
+            className="h-[2px] bg-[#407bff] rounded-full transition-all duration-300 ease-in-out  absolute bottom-[calc(0%_-_18px)] z-50 left-12 md:left-6"
+            style={{
+              width: `calc(${width}% - 46px)`,
+            }}
+          />
           {TAB_DATA_LIST.map((tab, index) => (
             <div key={index} className="flex items-center relative">
               <div
@@ -68,8 +70,8 @@ const TransformingSecure = () => {
                 />
               </div>
               <div
-                className={`size-3 start-[40%] rounded-full absolute bottom-[-47%] md:bottom-[-40%]  transition-all duration-500 ease-linear ${
-                  activeIndex > index && " !opacity-0 "
+                className={`size-3 start-[40%] rounded-full absolute bottom-[-47%] md:bottom-[-40%]  transition-all duration-300 ease-linear z-50 ${
+                  activeIndex > index && " !scale-0 !opacity-0 "
                 } ${
                   activeIndex === index
                     ? "before:absolute before:top-0 before:left-0 before:w-full before:h-full before:bg-button-linear-revert before:rounded-full before:z-20 before:transition-all before:duration-300 before:ease-linear"
@@ -81,18 +83,19 @@ const TransformingSecure = () => {
         </div>
         {/* Progress Line */}
         <div className="w-full h-[2px] bg-[#343434] rounded-full mt-4 relative">
-          <div
+          {/* <div
             className="h-[2px] bg-[#407bff] rounded-full transition-all duration-300 ease-in-out"
             style={{
               width: `${width}%`,
             }}
-          />
+          /> */}
+          <div className="h-[2px] bg-[#407bff] rounded-full transition-all duration-300 ease-in-out z-50 left-12 md:left-6 w-[49px] min-[1200px]:w-20 xl:w-[calc((100vw_-_1099px)/2)] 2xl:w-[calc((100vw_-_1090px)/2)] min-[1920px]:w-[calc((100vw_-_1140px)/2)]" />
         </div>
       </div>
 
       <div className="container !max-w-[1140px] mt-8 md:mt-10 lg:mt-[60px]">
         <div className="flex flex-row items-center justify-between flex-wrap">
-          <div className="w-full lg:w-[45%] xl:w-1/2">
+          <div className="w-full lg:w-[45%] xl:w-1/2 min-h-[305px] sm:min-h-[470px]">
             <Image
               width={297}
               height={182}
@@ -119,13 +122,15 @@ const TransformingSecure = () => {
                 </Paragraph>
               )}
           </div>
-          <div className="w-full lg:w-1/2 mt-8 md:mt-10 lg:mt-0">
+          <div
+            className="w-full lg:w-1/2 mt-8 md:mt-10 lg:mt-0 max-w-[614px] border-tab-content relative overflow-hidden rounded-xl"
+            style={{ aspectRatio: "16/10" }}>
             <Image
               width={614}
               height={396}
               alt="code img"
               sizes="100vw"
-              className="max-lg:mx-auto flex shadow-tab max-sm:max-w-[327px] w-full max-w-[617px] max-sm:h-[227px] max-lg:h-[330px] justify-center items-center"
+              className="max-lg:mx-auto flex shadow-tab max-sm:max-w-[327px] max-w-[617px] max-sm:h-[227px] max-lg:h-[330px] justify-center items-center absolute top-0 left-0 object-cover h-full w-full"
               src={TAB_DATA_LIST[activeIndex].imgLarge}
             />
           </div>

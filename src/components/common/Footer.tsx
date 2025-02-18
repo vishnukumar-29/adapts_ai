@@ -9,7 +9,7 @@ const Footer = () => {
   return (
     <footer className="bg-footer bg-no-repeat bg-cover bg-10 text-white xl:px-0 pt-10 md:pt-16 lg:pt-[80px] relative ">
       <Image
-        className="absolute right-0 bottom-0"
+        className="absolute right-0 bottom-[58px]"
         src={"/assets/images/png/footer-right-ellipse.png"}
         alt="footer-right-ellipse"
         height={42}
@@ -53,7 +53,7 @@ const Footer = () => {
               ))}
             </div>
           </div>
-          <div className="flex justify-between pt-4 md:pt-0 flex-wrap gap-x-3 gap-y-6 sm:gap-6 md:gap-8 lg:gap-12 xl:gap-[113px]">
+          <div className="flex justify-between pt-4 md:pt-0 flex-wrap gap-x-3 gap-y-6 sm:gap-6 md:gap-8 lg:gap-12 xl:gap-[92px]">
             {FOOTER_LINKS_LIST.map((obj, i) => (
               <div
                 key={i}
