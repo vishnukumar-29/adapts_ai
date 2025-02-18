@@ -1,11 +1,15 @@
-import React from 'react'
+import React from "react";
+import CustomCards from "../common/CustomCards";
+import { BOOTSTRAPPER_CARD_DATA } from "@/utils/helper";
 
 const Cards = () => {
   return (
-    <div>
-      Card section
+    <div className="relative z-30">
+      <CustomCards data={BOOTSTRAPPER_CARD_DATA} />
+      <div className="w-[199px] blur-[130px] h-[199px] bg-button-linear-revert absolute -top-20 z-10 -left-4 pointer-events-none"></div>
+      <div className="w-[199px] blur-[145px] h-[199px] bg-button-linear-revert absolute bottom-24 z-10 -left-[100px] pointer-events-none"></div>
     </div>
-  )
-}
+  );
+};
 
-export default Cards
+export default Cards;

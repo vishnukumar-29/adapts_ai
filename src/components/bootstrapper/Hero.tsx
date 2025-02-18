@@ -17,9 +17,9 @@ const Hero = () => {
       <Image src="/assets/images/bootstrapper/webp/hero-top-right-ellipse.webp" alt="hero-top-right" className="pointer-events-none lg:top-[-20%] bottom-1/4 right-0 absolute" width={624} height={177}/>
       <div className="container max-w-[1140px] md:px-5 sm:px-3 xl:px-0">
         <div className="md:pt-20 pt-10 pb-24 md:pb-[121px]">
-          <h1 className="montserrat text-white font-semibold max-md:text-[clamp(32px,8.33333333333vw,64px)] text-custom-xl text-center leading-121 my-4">
+          <h1 className="montserrat text-white font-semibold max-md:text-[clamp(32px,8.33333333333vw,64px)] text-custom-xl text-center !leading-125 my-4">
             The AI App&nbsp;
-            <span className="text-gradient inline-block pl-2 pe-2 max-sm:my-1 sm:pe-1 border-gradient-heading mx-0.5 relative">
+            <span className="text-gradient inline-block px-2 max-sm:my-1 sm:pe-2 border-gradient-heading relative">
               <Icons
                 className="absolute  z-50 top-0 left-0 -translate-y-1/2 -translate-x-1/2"
                 icon="headingBoxElapses"
@@ -39,7 +39,7 @@ const Hero = () => {
               Bootstrapper
             </span>
           </h1>
-          <Paragraph className="text-center lg:mb-[107px] mt-4 mb-12 lg:!text-xl">
+          <Paragraph className="text-center lg:mb-[107px] lg:!leading-150 mt-4 mb-12 lg:!text-xl">
             Requirements to Application in minutes!
           </Paragraph>
           <div className="flex lg:flex-row flex-col gap-24 items-center justify-between">
@@ -56,14 +56,14 @@ const Hero = () => {
                 alt="circle"
                 width={106}
                 height={106}
-                className="mx-auto size-10 absolute sm:top-[80%] top-[96%] left-1/2 -translate-x-1/2 translate-y-full lg:hidden z-10"
+                className="mx-auto size-10 pointer-events-none absolute sm:top-[80%] top-[96%] left-1/2 -translate-x-1/2 translate-y-full lg:hidden z-10"
               />
               <Image
                 src="/assets/images/svg/hero-border-line-straight.svg"
                 alt="circle"
                 width={2}
                 height={50}
-                className="absolute sm:top-0 top-[72%] left-1/2 -translate-x-1/2 translate-y-full block lg:hidden"
+                className="absolute sm:top-0 top-[72%] left-1/2 pointer-events-none -translate-x-1/2 translate-y-full block lg:hidden"
               />
               {HERO_ARCHITECTURE_DATA_LIST.map((data, index) => (
                 <div
@@ -81,14 +81,14 @@ const Hero = () => {
                 alt="circle"
                 width={106}
                 height={106}
-                className="mx-auto size-10 absolute top-[80%] left-1/2 -translate-x-1/2 translate-y-full lg:hidden z-10"
+                className="mx-auto size-10 absolute top-[80%] left-1/2 pointer-events-none -translate-x-1/2 translate-y-full lg:hidden z-10"
               />
               <Image
                 src="/assets/images/svg/hero-border-line-straight.svg"
                 alt="circle"
                 width={2}
                 height={20}
-                className="absolute top-[-18%] left-1/2 -translate-x-1/2 translate-y-full block lg:hidden"
+                className="absolute top-[-18%] left-1/2 -translate-x-1/2 pointer-events-none translate-y-full block lg:hidden"
               />
               <Paragraph className="!text-sm font-semibold">
                 Architecture Design
@@ -100,14 +100,14 @@ const Hero = () => {
                 alt="circle"
                 width={106}
                 height={106}
-                className="mx-auto size-10 absolute sm:top-[80%] top-[96%] left-1/2 -translate-x-1/2 translate-y-full lg:hidden z-10"
+                className="mx-auto size-10 absolute sm:top-[80%] top-[96%] pointer-events-none left-1/2 -translate-x-1/2 translate-y-full lg:hidden z-10"
               />
               <Image
                 src="/assets/images/svg/hero-border-line-straight.svg"
                 alt="circle"
                 width={2}
                 height={20}
-                className="absolute sm:top-0 top-[72%] left-1/2 -translate-x-1/2 translate-y-full block lg:hidden"
+                className="absolute sm:top-0 top-[72%] left-1/2 -translate-x-1/2 pointer-events-none translate-y-full block lg:hidden"
               />
               <Image
                 src="/assets/images/bootstrapper/webp/architecture-right-arrow.webp"
