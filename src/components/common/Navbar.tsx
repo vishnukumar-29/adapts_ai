@@ -17,15 +17,18 @@ const Navbar = () => {
   }, [dropDown, mobileNavigation]);
 
   const NAV_LINKS = ["Enterprise", "Pricing", "Company", "Blog", "Contact"];
+  const NAV_LINKS_LIST = ["Link 1", "Link 2", "Link 3", "Link 4"];
   return (
     <div className="pt-5 relative z-[99] px-5">
       {
         <div
-          className={`fixed top-0 left-0 h-full w-full bg-black/10 backdrop-blur-sm transition-all duration-300 ease-linear xl:hidden ${
-            !mobileNavigation
-              ? "!pointer-events-none !opacity-0"
-              : !mobileNavigation && " !pointer-events-none !opacity-0"
-          } `}
+          className={`fixed top-0 left-0 h-full w-full bg-black/10 backdrop-blur-sm transition-all duration-300 ease-linear
+             ${
+               !mobileNavigation
+                 ? "!pointer-events-none !opacity-0"
+                 : !mobileNavigation && " !pointer-events-none !opacity-0"
+             }
+           `}
           onClick={() => {
             setMobileNavigation(false);
             setDropDown(false);
@@ -62,7 +65,9 @@ const Navbar = () => {
                   quality={100}
                   src="/assets/images/svg/arrow-drop.svg"
                   alt="page logo"
-                  className={`max-xl:scale-150 mt-1.5 ${dropDown && "rotate-180"}`}
+                  className={`max-xl:scale-150 mt-1.5 ${
+                    dropDown && "rotate-180"
+                  }`}
                 />
               </button>
               <div
@@ -71,16 +76,14 @@ const Navbar = () => {
                     ? "-translate-y-3 opacity-0 pointer-events-none"
                     : "translate-y-2 opacity-100"
                 }`}>
-                <Link
-                  href="/"
-                  className="font-normal leading-normal text-xl xl:text-base relative border-b border-b-white border-solid pb-1 inline-block">
-                  Link 1
-                </Link>
-                <Link
-                  href="/"
-                  className="font-normal leading-normal text-xl xl:text-base relative border-b border-b-white border-solid mt-2">
-                  Link 1
-                </Link>
+                {NAV_LINKS_LIST.map((obj, index) => (
+                  <Link
+                    key={`${index}`}
+                    href="/"
+                    className="font-normal leading-normal text-xl xl:text-base border-b border-b-white border-solid pb-1 inline-block relative after:absolute after:top-0 after:left-0 after:w-full after:h-full after:bg-button-linear-revert after:z-0 after:opacity-0 hover:after:opacity-50 after:transition-all after:duration-300 after:ease-linear">
+                    <span className="relative z-10"> {obj}</span>
+                  </Link>
+                ))}
               </div>
             </div>
             {NAV_LINKS.map((obj, index) => (
