@@ -20,7 +20,7 @@ export default {
         "off-blue": "#182646",
         "off-black": "#060606",
         "off-blue-100": "#407bff",
-        mercury: "#e6e7e8",
+        "off-blue-200": "#00B6FF",
       },
       fontSize: {
         "custom-xl": "64px",
@@ -50,6 +50,7 @@ export default {
       },
       backgroundImage: {
         "price-rated": "linear-gradient(180deg, #0D0D0D 0%, #030403 100%)",
+        "ellipse": " linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
         footer: "url(/assets/images/webp/footer-bg.webp)",
         track: "url(/assets/images/webp/track-bg.webp)",
         "main-linear":
@@ -69,7 +70,8 @@ export default {
       boxShadow: {
         "shadow-scroll":
           "4px 0px 4px 0px #FFFFFF40 inset, -4px 0px 4px 0px #FFFFFF40 inset",
-        tab: "0px 4px 58.7px 0px #00DDFF26",
+          tab: "0px 4px 58.7px 0px #00DDFF26",
+
       },
     },
   },

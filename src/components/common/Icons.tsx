@@ -3,14 +3,16 @@ type ICONS_PROPS = {
   icon?: any;
   className?: any;
   fill?: any;
-  pathName?: any;
+  pathClassStroke?: any;
+  pathClass?: any;
   active?: boolean;
 };
 const Icons = ({
   icon,
   fill,
   className,
-  pathName,
+  pathClassStroke,
+  pathClass,
   active,
   ...props
 }: ICONS_PROPS) => {
@@ -128,8 +130,8 @@ const Icons = ({
             y2="5.70501"
             gradientUnits="userSpaceOnUse"
           >
-            <stop stop-color="#DF2BFF" />
-            <stop offset="1" stop-color="#00B7FF" />
+            <stop stopColor="#DF2BFF" />
+            <stop offset="1" stopColor="#00B7FF" />
           </linearGradient>
         </defs>
       </svg>
@@ -171,6 +173,180 @@ const Icons = ({
         <rect x="2" y="2" width="6" height="6" rx="3" fill="#407BFF" />
       </svg>
     ),
+    linkdinMeet: (
+      <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <g clip-path="url(#clip0_546_201)">
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M3.33333 30H26.6667C28.5076 30 30 28.5076 30 26.6667V3.33333C30 1.49238 28.5076 0 26.6667 0H3.33333C1.49238 0 0 1.49238 0 3.33333V26.6667C0 28.5076 1.49238 30 3.33333 30Z" fill="#007EBB"/>
+      <path fill-rule="evenodd" clip-rule="evenodd" d="M25.8327 25.8333H21.3809V18.2508C21.3809 16.1719 20.5909 15.0102 18.9455 15.0102C17.1554 15.0102 16.2202 16.2192 16.2202 18.2508V25.8333H11.9299V11.3888H16.2202V13.3345C16.2202 13.3345 17.5102 10.9475 20.5754 10.9475C23.6392 10.9475 25.8327 12.8185 25.8327 16.688V25.8333ZM6.81158 9.49747C5.35021 9.49747 4.16602 8.30398 4.16602 6.83205C4.16602 5.36011 5.35021 4.16663 6.81158 4.16663C8.27295 4.16663 9.45643 5.36011 9.45643 6.83205C9.45643 8.30398 8.27295 9.49747 6.81158 9.49747ZM4.59625 25.8333H9.06993V11.3888H4.59625V25.8333Z" fill="white"/>
+      </g>
+      <defs>
+      <clipPath id="clip0_546_201">
+      <rect width="30" height="30" fill="white"/>
+      </clipPath>
+      </defs>
+      </svg>
+      
+    ),
+    window: (
+      <svg
+        className={className}
+        width="27"
+        height="26"
+        viewBox="0 0 27 26"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          className={pathClass}
+          d="M19.4583 3.79167C18.5964 3.79167 17.7697 4.13408 17.1602 4.74357C16.5507 5.35306 16.2083 6.17971 16.2083 7.04167C16.2083 7.90362 16.5507 8.73027 17.1602 9.33976C17.7697 9.94926 18.5964 10.2917 19.4583 10.2917C20.3203 10.2917 21.1469 9.94926 21.7564 9.33976C22.3659 8.73027 22.7083 7.90362 22.7083 7.04167C22.7083 6.17971 22.3659 5.35306 21.7564 4.74357C21.1469 4.13408 20.3203 3.79167 19.4583 3.79167ZM14.0417 7.04167C14.0417 5.60508 14.6123 4.22733 15.6282 3.2115C16.644 2.19568 18.0217 1.625 19.4583 1.625C20.8949 1.625 22.2727 2.19568 23.2885 3.2115C24.3043 4.22733 24.875 5.60508 24.875 7.04167C24.875 8.47826 24.3043 9.85601 23.2885 10.8718C22.2727 11.8877 20.8949 12.4583 19.4583 12.4583C18.0217 12.4583 16.644 11.8877 15.6282 10.8718C14.6123 9.85601 14.0417 8.47826 14.0417 7.04167ZM2.66666 2.16667H12.4167V11.9167H2.66666V2.16667ZM4.83332 4.33333V9.75H10.25V4.33333H4.83332ZM2.66666 14.0833H12.4167V23.8333H2.66666V14.0833ZM4.83332 16.25V21.6667H10.25V16.25H4.83332ZM14.5833 14.0833H24.3333V23.8333H14.5833V14.0833ZM22.1667 16.25H16.75V21.6667H22.1667V16.25Z"
+          fill="url(#paint0_linear_520_424)"
+        />
+        <defs>
+          <linearGradient
+            id="paint0_linear_520_424"
+            x1="3"
+            y1="24"
+            x2="24.1867"
+            y2="3.57183"
+            gradientUnits="userSpaceOnUse"
+          >
+            <stop stopColor="#DF2BFF" />
+            <stop offset="1" stopColor="#00B7FF" />
+          </linearGradient>
+        </defs>
+      </svg>
+    ),
+    robot: (
+      <svg
+        className={className}
+        width="27"
+        height="26"
+        viewBox="0 0 27 26"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <g className={pathClass} clipPath="url(#clip0_520_415)">
+          <path
+            className={pathClass}
+            d="M25.4971 13.0474C25.2439 12.4863 24.701 12.3517 24.3337 12.3195V8.89962C24.3337 7.63124 23.2091 6.59974 21.8262 6.59974H14.3037V5.00133C14.6861 4.68625 14.9306 4.23318 14.9306 3.7249C14.9306 3.26743 14.7325 2.82869 14.3798 2.50521C14.0271 2.18173 13.5487 2 13.05 2C12.5512 2 12.0729 2.18173 11.7202 2.50521C11.3675 2.82869 11.1694 3.26743 11.1694 3.7249C11.1694 4.23318 11.4138 4.68625 11.7962 5.00133V6.59974H4.27377C2.89089 6.59974 1.76628 7.63124 1.76628 8.89962V12.346L1.66347 12.3529C1.3475 12.3738 1.05187 12.5037 0.836025 12.7163C0.620182 12.929 0.500128 13.2088 0.5 13.4994V15.7992C0.5 16.1042 0.63209 16.3967 0.867213 16.6124C1.10234 16.828 1.42123 16.9492 1.75374 16.9492H1.76628V22.6988C1.76628 23.9672 2.89089 24.9987 4.27377 24.9987H21.8262C23.2091 24.9987 24.3337 23.9672 24.3337 22.6988V16.9492C24.6662 16.9492 24.9851 16.828 25.2202 16.6124C25.4553 16.3967 25.5874 16.1042 25.5874 15.7992V13.5707C25.6021 13.3922 25.5712 13.213 25.4971 13.0474ZM4.27377 22.6988V8.89962H21.8262L21.8274 13.4948L21.8262 13.4994V15.7992L21.8274 15.805L21.8287 22.6988H4.27377Z"
+            fill="url(#paint0_linear_520_424)"
+          />
+          <path
+            className={pathClass}
+            d="M8.66187 15.7991C9.70051 15.7991 10.5425 14.7694 10.5425 13.4992C10.5425 12.229 9.70051 11.1993 8.66187 11.1993C7.62324 11.1993 6.78126 12.229 6.78126 13.4992C6.78126 14.7694 7.62324 15.7991 8.66187 15.7991Z"
+            fill="url(#paint0_linear_520_424)"
+          />
+          <path
+            className={pathClass}
+            d="M17.438 15.7991C18.4767 15.7991 19.3187 14.7694 19.3187 13.4992C19.3187 12.229 18.4767 11.1993 17.438 11.1993C16.3994 11.1993 15.5574 12.229 15.5574 13.4992C15.5574 14.7694 16.3994 15.7991 17.438 15.7991Z"
+            fill="url(#paint0_linear_520_424)"
+          />
+          <path
+            className={pathClass}
+            d="M8.03502 18.099H18.065V20.3989H8.03502V18.099Z"
+            fill="url(#paint0_linear_520_424)"
+          />
+        </g>
+        <defs>
+          <linearGradient
+            id="paint0_linear_520_424"
+            x1="3"
+            y1="24"
+            x2="24.1867"
+            y2="3.57183"
+            gradientUnits="userSpaceOnUse"
+          >
+            <stop stopColor="#DF2BFF" />
+            <stop offset="1" stopColor="#00B7FF" />
+          </linearGradient>
+        </defs>
+      </svg>
+    ),
+
+    folder: (
+      <svg
+        className={className}
+        width="23"
+        height="22"
+        viewBox="0 0 23 22"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          className={pathClassStroke}
+          d="M1.20831 2.33333C1.20831 2.04602 1.32245 1.77047 1.52561 1.5673C1.72878 1.36414 2.00433 1.25 2.29165 1.25H8.79165L11.5 4.5H20.7083C20.9956 4.5 21.2712 4.61414 21.4743 4.8173C21.6775 5.02047 21.7916 5.29602 21.7916 5.58333V19.6667C21.7916 19.954 21.6775 20.2295 21.4743 20.4327C21.2712 20.6359 20.9956 20.75 20.7083 20.75H2.29165C2.00433 20.75 1.72878 20.6359 1.52561 20.4327C1.32245 20.2295 1.20831 19.954 1.20831 19.6667V2.33333Z"
+          stroke="url(#paint0_linear)"
+          strokeWidth="2"
+          strokeLinejoin="round"
+        />
+        <path
+          className={pathClassStroke}
+          d="M8.25 10.35C8.25 9.84467 11.5 8.83337 11.5 8.83337C11.5 8.83337 14.75 9.84467 14.75 10.35C14.75 14.3947 11.5 16.4167 11.5 16.4167C11.5 16.4167 8.25 14.3947 8.25 10.35Z"
+          stroke="url(#paint1_linear)"
+          strokeWidth="2"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+        <defs>
+          <linearGradient
+            id="paint0_linear"
+            x1="1"
+            y1="21"
+            x2="23.6817"
+            y2="7.07797"
+            gradientUnits="userSpaceOnUse"
+          >
+            <stop stopColor="#DF2BFF" />
+            <stop offset="1" stopColor="#00B7FF" />
+          </linearGradient>
+          <linearGradient
+            id="paint1_linear"
+            x1="8"
+            y1="16"
+            x2="15.8867"
+            y2="12.6286"
+            gradientUnits="userSpaceOnUse"
+          >
+            <stop stopColor="#DF2BFF" />
+            <stop offset="1" stopColor="#00B7FF" />
+          </linearGradient>
+        </defs>
+      </svg>
+    ),
+
+    ai: (
+      <svg
+        className={className}
+        width="19"
+        height="23"
+        viewBox="0 0 19 23"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <path
+          className={pathClassStroke}
+          d="M1.5 21V6.75C1.5 5.49022 2.00045 4.28204 2.89124 3.39124C3.78204 2.50045 4.99022 2 6.25 2C7.50978 2 8.71796 2.50045 9.60876 3.39124C10.4996 4.28204 11 5.49022 11 6.75V21M1.5 13.875H11M17.5 2V21"
+          stroke="url(#paint0_linear)"
+          strokeWidth="2.5"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+        <defs>
+          <linearGradient
+            id="paint0_linear"
+            x1="1"
+            y1="19.5"
+            x2="20.2585"
+            y2="11.675"
+            gradientUnits="userSpaceOnUse"
+          >
+            <stop stopColor="#DF2BFF" />
+            <stop offset="1" stopColor="#00B7FF" />
+          </linearGradient>
+        </defs>
+      </svg>
+    ),
+
     fastTrackLeftVector: (
       <svg
         width="160"

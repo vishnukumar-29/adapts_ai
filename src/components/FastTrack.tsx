@@ -34,12 +34,15 @@ const FastTrack = () => {
   return (
     <div className="mt-24 sm:mt-36 px-6 relative">
       <Image
-        className="absolute left-0 bottom-0"
+        className="absolute left-0 hidden bottom-0"
         src={"/assets/images/png/fast-track-left-ellipse.png"}
         alt="footer-right-ellipse"
         height={42}
         width={228}
       />
+      <div className="bg-ellipse absolute bottom-[-4%] start-[-4%] z-30 rounded-full  blur-[140px] size-[200px]">
+
+      </div>
       <div className="container max-w-[1140px] bg-[length:100%_100%] bg-track bg-no-repeat flex items-center py-[30px] sm:py-[72px] justify-center relative">
         <div className="absolute left-0 top-[34px] max-lg:hidden">
           <Icons icon="fastTrackLeftVector" />

@@ -62,7 +62,7 @@ const Navbar = () => {
                   quality={100}
                   src="/assets/images/svg/arrow-drop.svg"
                   alt="page logo"
-                  className={`max-xl:scale-150 ${dropDown && "rotate-180"}`}
+                  className={`max-xl:scale-150 mt-1.5 ${dropDown && "rotate-180"}`}
                 />
               </button>
               <div
@@ -79,7 +79,7 @@ const Navbar = () => {
                 <Link
                   href="/"
                   className="font-normal leading-normal text-xl xl:text-base relative border-b border-b-white border-solid mt-2">
-                  Link 2
+                  Link 1
                 </Link>
               </div>
             </div>
