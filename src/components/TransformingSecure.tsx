@@ -27,14 +27,7 @@ const TransformingSecure = () => {
   const width = percentages[activeIndex] || 0;
   return (
     <div className="text-white pt-16 xl:pt-5 relative ">
-      {/* <Image
-        width={199}
-        height={199}
-        alt="number img"
-        className="absolute end-0 top-[-17%] pointer-events-none "
-        src={"/assets/images/webp/tab-vactor.png"}
-      /> */}
-      <div className="size-[150px] rounded-full bg-button-linear absolute end-0 top-0 translate-x-1/2 blur-[100px] pointer-events-none"></div>
+      <div className="size-[150px] rounded-full bg-button-linear absolute end-0 top-0 translate-x-1/2 blur-[120px] md:blur-[100px] pointer-events-none"></div>
       <Heading className="max-w-[830px] px-5 text-center mx-auto mb-8 md:mb-12 lg:mb-[60px]">
         Transforming Secure, Modern <span>Development</span> with AdaptsAI
       </Heading>
@@ -91,7 +84,7 @@ const TransformingSecure = () => {
       </div>
 
       <div className=" w-full mt-8 md:mt-10 lg:mt-[60px]">
-        <div className="flex overflow-x-auto max-w-[1140px] mx-auto gap-8">
+        <div className="flex overflow-x-auto max-w-[1140px] px-6 mx-auto gap-8">
           {TAB_DATA_LIST.map((tab, index) => (
            
               <div
@@ -118,7 +111,7 @@ const TransformingSecure = () => {
                   </Paragraph>
                 )}  </div>
                 <div
-                  className="w-full lg:w-[55%] mt-8 md:mt-10 lg:mt-0 max-h-[396px] max-w-[614px] border-tab-content relative overflow-hidden rounded-xl mx-auto"
+                  className="w-full lg:w-[55%] mt-8 md:mt-10 lg:mt-0 max-h-[396px] shadow-tab max-w-[614px] border-tab-content relative overflow-hidden rounded-xl mx-auto"
                   style={{ aspectRatio: "16/11.15" }}
                 >
                   <Image

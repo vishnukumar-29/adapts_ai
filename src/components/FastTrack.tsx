@@ -32,7 +32,7 @@ const FastTrack = () => {
   };
 
   return (
-    <div className="mt-[100px] lg:mt-36 px-6 relative">
+    <div className="mt-[100px] lg:mt-32 px-6 relative">
       <Image
         className="absolute left-0 hidden bottom-0"
         src={"/assets/images/png/fast-track-left-ellipse.png"}
@@ -47,7 +47,7 @@ const FastTrack = () => {
         className="absolute end-0 top-[-57%] pointer-events-none md:hidden "
         src={"/assets/images/webp/tab-vactor.png"}
       />
-      <div className="bg-ellipse absolute start-[-25%] bottom-[-70%] md:bottom-[-4%] md:start-[-4%] z-30 rounded-full  blur-[140px] size-[200px]"></div>
+      <div className="bg-ellipse absolute start-[-25%] bottom-[-70%] md:bottom-[-4%] md:start-[-8%] z-30 rounded-full  blur-[100px] max-md:blur-[150px] size-[200px]"></div>
       <div className="container max-w-[1140px] bg-[length:100%_100%] bg-track bg-no-repeat max-sm:!px-4 flex items-center py-[30px] sm:py-[72px] justify-center relative">
         <div className="absolute left-0 top-[4%] md:top-[34px]">
           <Icons
@@ -62,7 +62,7 @@ const FastTrack = () => {
           />
         </div>
         <div className="text-center">
-          <Heading className="md:font-semibold text-white">
+          <Heading className="text-white">
             Fast-track Your <br />
             Modernization Plans
           </Heading>
@@ -73,7 +73,7 @@ const FastTrack = () => {
 
           <form
             onSubmit={handleSubmit}
-            className="pt-8 md:mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6"
+            className="md:mt-10 mt-8 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6"
           >
             <input
               type="email"
