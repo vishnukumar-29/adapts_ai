@@ -79,6 +79,7 @@ const Hero = () => {
             alt="circle"
             width={106}
             height={106}
+            sizes="100vw"
             className="mx-auto max-sm:size-16 max-lg:size-24 size-[106px] relative z-10"
           />
           <div className="flex flex-wrap pt-8 sm:pt-12 md:pt-16 lg:pt-20 relative justify-center gap-y-4 md:gap-y-6 z-0">

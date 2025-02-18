@@ -70,7 +70,7 @@ svg path {
   mask-composite: exclude;
   z-index: -1;
   pointer-events: none;
-  @apply border-gradient-white absolute inset-0 bg-[linear-gradient(53.31deg, #DF2BFF_0.17%, #00B7FF_75.1%)] bg-origin-border z-10 rounded-xl;
+  @apply border-gradient-white absolute inset-0 bg-[linear-gradient(53.31deg,#DF2BFF_0.17%,#00B7FF_75.1%)] bg-origin-border z-10 rounded-xl;
 }
 
 .slide_container {
@@ -79,7 +79,7 @@ svg path {
   animation: scroll 30s linear infinite;
   display: flex;
   width: max-content;
-  animation: scroll 35s linear infinite;
+  animation: scroll 45s linear infinite;
 }
 
 @keyframes scroll {
@@ -120,7 +120,7 @@ svg path {
   .slide_container {
     width: calc(164px + 395px + 127px + 188px + 127px + 199px + 265px + 164px + 395px + 127px + 188px + 127px + 199px + 265px);
     -webkit-animation: scroll 30s linear infinite;
-    animation: scroll 30s linear infinite;
+    animation: scroll 40s linear infinite;
   }
 
   @-webkit-keyframes scroll {
@@ -167,7 +167,7 @@ svg path {
     animation: scroll 30s linear infinite;
     display: flex;
     width: max-content;
-    animation: scroll 15s linear infinite;
+    animation: scroll 45s linear infinite;
   }
 
   .css-yfrx4k-MuiAccordionSummary-content {
