@@ -73,12 +73,12 @@ const Navbar = () => {
                 }`}>
                 <Link
                   href="/"
-                  className="font-normal leading-normal text-xl xl:text-base relative border-b border-b-white border-solid pb-1 inline-block">
+                  className="font-normal leading-normal text-base relative border-b border-b-white border-solid pb-1 inline-block">
                   Link 1
                 </Link>
                 <Link
                   href="/"
-                  className="font-normal leading-normal text-xl xl:text-base relative border-b border-b-white border-solid mt-2">
+                  className="font-normal leading-normal text-base relative border-b border-b-white border-solid mt-2">
                   Link 1
                 </Link>
               </div>
@@ -92,7 +92,7 @@ const Navbar = () => {
               </Link>
             ))}
             <Cta className="mt-5 md:hidden w-full">Sign Up</Cta>
-            <Cta variant="outline" className="md:hidden w-full">
+            <Cta variant="outline" className="md:hidden w-full hover:!text-white">
               Log In
             </Cta>
           </div>
@@ -100,7 +100,7 @@ const Navbar = () => {
           <Cta className=" ml-4 min-[1100px]:ml-6 xl:ml-[46px] max-md:hidden">
             Sign Up
           </Cta>
-          <Cta variant="outline" className="max-md:hidden">
+          <Cta variant="outline" className="max-md:hidden hover:!text-white">
             Log In
           </Cta>
           <div

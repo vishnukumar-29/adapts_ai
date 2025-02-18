@@ -59,7 +59,7 @@ const Faq = () => {
                   id={`panel${index}-header`}
                   className="my-1 items-baseline"
                 >
-                  <Typography className="!montserrat !font-medium text-sm sm:text-base !md:text-lg mb-0 text-alabaster text-start max-w-[93%]">
+                  <Typography className="montserrat !font-medium text-sm sm:text-base md:text-lg mb-0 text-alabaster text-start max-w-[93%]">
                     {data.question}
                   </Typography>
                 </AccordionSummary>

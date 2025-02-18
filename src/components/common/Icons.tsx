@@ -173,6 +173,27 @@ const Icons = ({
         <rect x="2" y="2" width="6" height="6" rx="3" fill="#407BFF" />
       </svg>
     ),
+      arrowUp: (
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          fill="none"
+          viewBox="0 0 24 24"
+          strokeWidth="1.5"
+          stroke="currentColor"
+          className={className}>
+          <path
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            d="m4.5 18.75 7.5-7.5 7.5 7.5"
+          />
+          <path
+            strokeLinecap="round"
+            strokeLinejoin="round"
+            d="m4.5 12.75 7.5-7.5 7.5 7.5"
+          />
+        </svg>
+      ),
+      
     linkdinMeet: (
       <svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
       <g clip-path="url(#clip0_546_201)">

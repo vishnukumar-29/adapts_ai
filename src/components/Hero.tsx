@@ -27,7 +27,7 @@ const Hero = () => {
             alt="circle"
             width={533}
             height={276}
-            className="absolute -bottom-3 left-1/2 -translate-x-1/2 z-0 translate-y-1/2"
+            className="absolute -bottom-3 left-1/2 max-sm:min-h-[165px] -translate-x-1/2 z-0 translate-y-1/2"
           />
 
           <Badge className="max-w-[119px] sm:max-w-[157px]">
@@ -61,10 +61,10 @@ const Hero = () => {
             and time
           </Paragraph>
           <div className="mt-8 flex gap-4 items-center justify-center max-sm:flex-col max-sm:max-w-[340px] mx-auto max-sm:px-2">
-            <Cta className="max-sm:w-full max-md:!py-3.5 max-md:h-[49px] ">Book A Demo!</Cta>
+            <Cta className="max-sm:w-full max-sm:!text-sm max-md:!py-3.5 max-md:h-[49px] ">Book A Demo!</Cta>
             <Cta
               variant="outline"
-              className="max-sm:w-full py-3.5 md:!py-[15px] max-md:h-[49px] md:h-[51.37px] !flex items-center gap-x-2.5 relative justify-center"
+              className="max-sm:w-full py-3.5 max-sm:!text-sm md:!py-[15px] hover:!text-white max-md:h-[49px] md:h-[51.37px] !flex items-center gap-x-2.5 relative justify-center"
             >
               Watch the Video
               <span className="inline-block">

@@ -80,7 +80,7 @@ const FastTrack = () => {
               placeholder="you@example.com"
               value={email}
               onChange={handleEmailChange}
-              className="px-4 py-[13px] w-full sm:w-2/3 bg-baltic-sea placeholder-white border-white border max-sm:placeholder:text-center max-sm:placeholder:!text-sm text-white rounded-md focus:outline-none"
+              className="px-4 py-[13px] w-full sm:w-2/3 bg-baltic-sea placeholder-white border-white border max-sm:text-sm max-sm:placeholder:text-center max-sm:placeholder:!text-sm text-white rounded-md focus:outline-none"
             />
             <Cta type="submit" className="w-full max-sm:!text-sm sm:w-[194px]">
               Book A Demo!

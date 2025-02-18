@@ -14,7 +14,7 @@ svg path {
 }
 
 .montserrat {
-  font-family: "Montserrat", serif;
+  font-family: "Montserrat", serif !important;
 }
 
 .common-heading span:not(.absolute),
