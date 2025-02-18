@@ -172,3 +172,9 @@ body {
     }
   }
 }
+
+
+.MuiSvgIcon-root path{
+  fill:#3198ff !important;
+;
+}

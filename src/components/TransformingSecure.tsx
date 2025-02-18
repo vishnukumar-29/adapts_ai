@@ -5,11 +5,9 @@ import Paragraph from "./common/Paragraph";
 import Image from "next/image";
 import Icons from "./common/Icons";
 import { TAB_DATA_LIST } from "@/utils/helper";
-
 const TransformingSecure = () => {
   const [activeIndex, setActiveIndex] = useState(0);
   const [percentages, setPercentages] = useState([13, 38, 63, 78]);
-
   useEffect(() => {
     const updatePercentages = () => {
       if (window.innerWidth < 576) {
@@ -26,14 +24,11 @@ const TransformingSecure = () => {
         setPercentages([21, 40, 59, 78]);
       }
     };
-
     updatePercentages();
     window.addEventListener("resize", updatePercentages);
     return () => window.removeEventListener("resize", updatePercentages);
   }, []);
-
   const width = percentages[activeIndex] || 0;
-
   return (
     <div className="text-white pt-16 xl:pt-5 overflow-hidden relative">
       <Image
@@ -84,7 +79,6 @@ const TransformingSecure = () => {
             </div>
           ))}
         </div>
-
         {/* Progress Line */}
         <div className="w-full h-[2px] bg-[#343434] rounded-full mt-4 relative">
           <div
@@ -111,12 +105,10 @@ const TransformingSecure = () => {
               } flex justify-center items-center`}
               src={TAB_DATA_LIST[activeIndex].imgSmall}
             />
-
             <Heading className="max-w-[330px] md:max-w-[460px] mb-2.5 !font-bold md:mb-4 !text-xl max-lg:mx-auto lg:text-start md:!text-custom-2xl">
               {TAB_DATA_LIST[activeIndex].title}
               {activeIndex === 0 && <span>apps</span>}
             </Heading>
-
             <Paragraph className="max-w-[580px] max-md:!text-sm max-sm:mx-1 lg:max-w-[461px] max-lg:text-center max-lg:mx-auto">
               {TAB_DATA_LIST[activeIndex].description}
             </Paragraph>
@@ -142,5 +134,4 @@ const TransformingSecure = () => {
     </div>
   );
 };
-
 export default TransformingSecure;
