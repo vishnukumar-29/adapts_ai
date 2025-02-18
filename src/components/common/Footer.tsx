@@ -83,7 +83,7 @@ const Footer = () => {
         </div>
       </div>
 
-      <div className="py-4 text-center border-t-[1px] border-Gravel">
+      <div className="py-4 text-center border-t-[1px] !border-gravel">
         <p className="leading-160 text-grey-goose text-sm sm:text-base">
           © 2025 Adapts.ai. All Rights Reserved
         </p>
