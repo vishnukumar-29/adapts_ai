@@ -35,7 +35,7 @@ const TransformingSecure = () => {
         width={199}
         height={199}
         alt="number img"
-        className="absolute end-0 top-[-17%] pointer-events-none"
+        className="absolute end-0 top-[-17%] pointer-events-none "
         src={"/assets/images/webp/tab-vactor.png"}
       />
       <Heading className="max-w-[830px] px-5 text-center mx-auto mb-8 md:mb-12 lg:mb-[60px]">
