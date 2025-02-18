@@ -203,12 +203,11 @@ const Icons = ({
       </svg>
     ),
     robot: (
-      <svg
+      <svg  className={className}
         width="27"
         height="26"
         viewBox="0 0 27 26"
         fill="none"
-        className={pathClass}
         xmlns="http://www.w3.org/2000/svg"
       >
         <g className={pathClass} clip-path="url(#clip0_520_415)">
@@ -250,20 +249,20 @@ const Icons = ({
     ),
 
     folder : (
-      <svg
+      <svg  className={className}
         width="23"
         height="22"
         viewBox="0 0 23 22"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
       >
-        <path
+        <path  className={pathClassStroke}
           d="M1.20831 2.33333C1.20831 2.04602 1.32245 1.77047 1.52561 1.5673C1.72878 1.36414 2.00433 1.25 2.29165 1.25H8.79165L11.5 4.5H20.7083C20.9956 4.5 21.2712 4.61414 21.4743 4.8173C21.6775 5.02047 21.7916 5.29602 21.7916 5.58333V19.6667C21.7916 19.954 21.6775 20.2295 21.4743 20.4327C21.2712 20.6359 20.9956 20.75 20.7083 20.75H2.29165C2.00433 20.75 1.72878 20.6359 1.52561 20.4327C1.32245 20.2295 1.20831 19.954 1.20831 19.6667V2.33333Z"
           stroke="url(#paint0_linear)"
           strokeWidth="2"
           strokeLinejoin="round"
         />
-        <path
+        <path className={pathClassStroke}
           d="M8.25 10.35C8.25 9.84467 11.5 8.83337 11.5 8.83337C11.5 8.83337 14.75 9.84467 14.75 10.35C14.75 14.3947 11.5 16.4167 11.5 16.4167C11.5 16.4167 8.25 14.3947 8.25 10.35Z"
           stroke="url(#paint1_linear)"
           strokeWidth="2"
@@ -298,14 +297,14 @@ const Icons = ({
     ),
 
     ai : (
-      <svg
+      <svg  className={className}
         width="19"
         height="23"
         viewBox="0 0 19 23"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
       >
-        <path
+        <path className={pathClassStroke}
           d="M1.5 21V6.75C1.5 5.49022 2.00045 4.28204 2.89124 3.39124C3.78204 2.50045 4.99022 2 6.25 2C7.50978 2 8.71796 2.50045 9.60876 3.39124C10.4996 4.28204 11 5.49022 11 6.75V21M1.5 13.875H11M17.5 2V21"
           stroke="url(#paint0_linear)"
           strokeWidth="2.5"
