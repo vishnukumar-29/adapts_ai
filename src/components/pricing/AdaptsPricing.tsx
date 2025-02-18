@@ -4,9 +4,9 @@ import React from 'react'
 
 const AdaptsPricing = () => {
     return (
-        <div className='relative pt-24 md:pt-[140px]'>
-            <div className='absolute w-[199px] h-[199px] rounded-full bg-off-blue-100 bg-opacity-70 blur-[100px] -left-[8%] bottom-0 pointer-events-none'></div>
-            <div className='absolute w-[199px] h-[199px] rounded-full bg-off-blue-100 bg-opacity-70 blur-[120px] -left-[8%] -bottom-[120px] pointer-events-none'></div>
+        <div className='relative pt-24 md:pt-[140px] -mb-5'>
+            <div className='absolute w-[199px] h-[199px] rounded-full bg-off-blue-100 bg-opacity-50 lg:bg-opacity-70 blur-[100px] -left-[8%] bottom-0 pointer-events-none'></div>
+            <div className='absolute w-[199px] h-[199px] rounded-full bg-off-blue-100 bg-opacity-50 lg:bg-opacity-70 blur-[120px] -left-[8%] -bottom-[120px] pointer-events-none'></div>
       <div className='container max-w-[1164px] mx-auto'>
           <div className='flex flex-row flex-wrap'>
               {PRICING_DATA.map((obj, index) => (
