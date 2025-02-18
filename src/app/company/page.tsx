@@ -1,4 +1,5 @@
 import Footer from "@/components/common/Footer";
+import Heading from "@/components/common/Heading";
 import Navbar from "@/components/common/Navbar";
 import Hero from "@/components/company/Hero";
 import MeetLeaders from "@/components/company/MeetLeaders";
@@ -13,7 +14,11 @@ export default function Home() {
         <Navbar />
         <Hero/>
       </div>
-      <MeetLeaders />
+      <div >
+          <Heading className="text-white mt-20">Coming <span>Soon....</span></Heading>
+
+        </div>
+      {/* <MeetLeaders /> */}
       <FastTrack/>
       <Faq />
       <Footer />
