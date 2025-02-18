@@ -12,7 +12,7 @@ const Hero = () => {
     "Maintain and manage existing applications with AI-agents.",
   ];
   return (
-    <div className="relative">
+    <div className="relative z-50">
       <Image
         src="/assets/images/webp/hero-layer.png"
         alt="circle"
@@ -20,7 +20,7 @@ const Hero = () => {
         height={510}
         className="absolute -bottom-3 start-0 z-0 "
       />
-      <div className="text-white pt-10 sm:pt-12 md:pt-16 pb-20 sm:pb-24 md:pb-28 lg:pb-36 xl:pb-[185px] max-w-[1180px] px-10 sm:px-5 mx-auto">
+      <div className="text-white pt-10 sm:pt-12 md:pt-16 pb-[100px] sm:pb-24 md:pb-28 lg:pb-36 xl:pb-[185px] max-w-[1180px] px-10 sm:px-5 mx-auto">
         <div className="relative">
           <Image
             src="/assets/images/webp/hero-elipse-circ.webp"
@@ -56,15 +56,15 @@ const Hero = () => {
             </span>
             Efforts by 90%
           </h1>
-          <Paragraph className="text-center">
+          <Paragraph className="text-center max-sm:max-w-[360px] mx-auto">
             Adapts.ai automates app modernization, saving you 90% of the effort
             and time
           </Paragraph>
           <div className="mt-8 flex gap-4 items-center justify-center max-sm:flex-col max-sm:max-w-[340px] mx-auto max-sm:px-2">
-            <Cta className="max-sm:w-full ">Book A Demo!</Cta>
+            <Cta className="max-sm:w-full max-md:!py-3.5 max-md:h-[49px] ">Book A Demo!</Cta>
             <Cta
               variant="outline"
-              className="max-sm:w-full !py-[15px] h-[51.37px] !flex items-center gap-x-2.5 relative justify-center"
+              className="max-sm:w-full py-3.5 md:!py-[15px] max-md:h-[49px] md:h-[51.37px] !flex items-center gap-x-2.5 relative justify-center"
             >
               Watch the Video
               <span className="inline-block">
@@ -79,9 +79,10 @@ const Hero = () => {
             alt="circle"
             width={106}
             height={106}
+            sizes="100vw"
             className="mx-auto max-sm:size-16 max-lg:size-24 size-[106px] relative z-10"
           />
-          <div className="flex flex-wrap pt-8 sm:pt-12 md:pt-16 lg:pt-20 relative justify-center gap-y-6 z-0">
+          <div className="flex flex-wrap pt-8 sm:pt-12 md:pt-16 lg:pt-20 relative justify-center gap-y-4 md:gap-y-6 z-0">
             <Image
               src="/assets/images/svg/hero-border-line-straight.svg"
               alt="circle"
@@ -106,8 +107,7 @@ const Hero = () => {
             {HERO_CARD_LIST.map((obj, index) => (
               <div
                 key={`${index}`}
-                className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 mt-1"
-              >
+                className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 mt-1">
                 <GradientCard className="h-full flex items-center justify-center bg-[#407BFF1A]">
                   {obj}
                 </GradientCard>

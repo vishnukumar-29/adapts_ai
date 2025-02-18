@@ -18,7 +18,7 @@ const Icons = ({
 }: ICONS_PROPS) => {
   const iconsList: any = {
     linkedin: (
-      <svg
+      <svg    className={className}
         width="17"
         height="16"
         viewBox="0 0 17 16"
@@ -33,7 +33,7 @@ const Icons = ({
       </svg>
     ),
     instagram: (
-      <svg
+      <svg    className={className}
         width="18"
         height="18"
         viewBox="0 0 18 18"
@@ -48,7 +48,7 @@ const Icons = ({
       </svg>
     ),
     facebook: (
-      <svg
+      <svg    className={className}
         width="10"
         height="18"
         viewBox="0 0 10 18"
@@ -62,7 +62,7 @@ const Icons = ({
       </svg>
     ),
     twitter: (
-      <svg
+      <svg    className={className}
         width="21"
         height="19"
         viewBox="0 0 21 19"
@@ -348,7 +348,7 @@ const Icons = ({
     ),
 
     fastTrackLeftVector: (
-      <svg
+      <svg  className={className}
         width="160"
         height="121"
         viewBox="0 0 160 121"
@@ -376,7 +376,7 @@ const Icons = ({
       </svg>
     ),
     fastTrackRighttVector: (
-      <svg
+      <svg  className={className}
         width="173"
         height="121"
         viewBox="0 0 173 121"

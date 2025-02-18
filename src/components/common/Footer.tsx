@@ -7,7 +7,7 @@ import Icons from "./Icons";
 
 const Footer = () => {
   return (
-    <footer className="bg-footer bg-no-repeat bg-cover bg-10 text-white xl:px-0 pt-10 md:pt-16 lg:pt-[80px] relative ">
+    <footer className="bg-footer bg-no-repeat bg-cover bg-10 text-white xl:px-0 pt-8 md:pt-16 lg:pt-[80px] relative ">
       <Image
         className="absolute right-0 bottom-[58px]"
         src={"/assets/images/png/footer-right-ellipse.png"}
@@ -16,11 +16,11 @@ const Footer = () => {
         width={228}
       />
       <div className="container max-w-[1140px]">
-        <div className="flex flex-col md:flex-row gap-6 justify-between pb-6 sm:pb-24">
-          <div className="mb-0 max-md:text-center max-md:m-auto">
-            <Link href="/" className="max-md:flex max-md:justify-center">
+        <div className="flex flex-col lg:flex-row gap-8 md:gap-9 lg:gap-6 justify-between pb-6 sm:pb-12 lg:pb-24">
+          <div className="mb-0 max-sm:text-center max-sm:m-auto">
+            <Link href="/" className="max-sm:flex max-sm:justify-center">
               <Image
-                className="max-md:w-48"
+                className=""
                 src={"/assets/images/png/logo.png"}
                 alt="footer-logo"
                 height={42}
@@ -28,26 +28,26 @@ const Footer = () => {
               />
             </Link>
 
-            <p className="max-w-[365px] max-sm:text-sm mt-5 leading-160 text-lavender-pinocchio">
+            <p className="max-w-[365px] max-sm:text-sm mt-5 leading-160 max-sm:px-4 text-lavender-pinocchio">
               Empowering businesses with intelligent AI solutions. Contact us |
               Privacy Policy | Terms of Service.
             </p>
 
             <p className="mt-6 sm:mt-8 text-sm sm:text-base">Follow Us</p>
 
-            <div className="pt-[14px] flex gap-[8px] sm:gap-[15px] max-md:flex max-md:justify-center">
+            <div className="pt-2.5 flex gap-2.5 sm:gap-[15px] max-sm:flex max-sm:justify-center">
               {SOCIAL_MEDIA_LIST.map((obj, i) => (
                 <Link
                   key={i}
                   href={obj.link}
                   target="_blank"
                   aria-label="open-links"
-                  className="w-8 h-8 duration-300 border-[0.5px] border-light-black hover:border-orange bg-light-black flex justify-center items-center rounded-full
+                  className="size-7 md:size-8 duration-300 border-[0.5px] border-light-black hover:border-orange bg-light-black flex justify-center items-center rounded-full
       transition-all ease-in-out transform hover:scale-110"
                 >
                   <Icons
                     icon={obj.icon}
-                    className="duration-300 ease-in-out group-hover:text-white"
+                    className="duration-300 ease-in-out group-hover:text-white size-3.5 md:size-[18px]"
                   />
                 </Link>
               ))}
@@ -57,14 +57,14 @@ const Footer = () => {
             {FOOTER_LINKS_LIST.map((obj, i) => (
               <div
                 key={i}
-                className="flex flex-col max-sm:w-[45%] gap-[5px] sm:gap-3"
+                className="flex flex-col max-sm:w-[37%] gap-[5px] sm:gap-3"
               >
                 <h3 className="montserrat text-white font-semibold text-sm sm:text-base">
                   {obj.title}
                 </h3>
                 {obj.linkList.map((data, index) => (
                   <Link
-                    className="mt-2 text-sm md:text-base text-mercury hover:text-off-blue-100 font-normal !leading-150 duration-300"
+                    className="mt-2 text-sm md:text-base text-mercury text-nowrap hover:text-off-blue-100 font-normal !leading-150 duration-300"
                     key={index}
                     href={data.links || "#"}
                     {...(data.links &&
