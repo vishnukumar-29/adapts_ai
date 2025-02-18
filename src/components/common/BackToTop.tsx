@@ -1,36 +1,39 @@
 "use client";
-import React, { useEffect, useState } from "react";
-// import Icons from "./Icons";
+import { useEffect, useState } from "react";
+import Icons from "./Icons";
 
 const BackToTop = () => {
-
-  const [isBackTopVisible, setIsBackTopVisible] = useState(false);
-  
+  const [isBackTOpVisible, setIsBackTOpVisible] = useState(false);
   useEffect(() => {
-    const handleOffset = () => {
-      if (window.pageYOffset > 100) {
-        setIsBackTopVisible(true);
-      } else setIsBackTopVisible(false);
+    const toggleVisibility = () => {
+      if (window.scrollY > 200) {
+        setIsBackTOpVisible(true);
+      } else {
+        setIsBackTOpVisible(false);
+      }
     };
-    window.addEventListener("scroll", handleOffset);
+
+    window.addEventListener("scroll", toggleVisibility);
+    return () => window.removeEventListener("scroll", toggleVisibility);
   }, []);
-
-  const handleScroll = () => {
-    window.scrollTo(0, 0);
+  const handleScrollTop = () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth",
+    });
   };
-
   return (
-    <div
-      onClick={handleScroll}
-      className={`group fixed bottom-3 xs:bottom-5 2xl:right-[calc((100vw-1900px)/2)] right-3 xs:right-5 z-40 size-8 cursor-pointer rounded-full border border-solid border-white bg-orange p-2 common-transition hover:scale-110 hover:border-orange hover:shadow-hover-white ${
-        isBackTopVisible ? "translate-y-0" : "translate-y-20"
-      }`}
-    >
-      {/* <Icons
-        icon="chevron-double-up"
-        className="absolute -translate-x-1/2 -translate-y-1/2 left-1/2 top-1/2 size-5"
-      /> */}
-    </div>
+    <button
+      aria-label="for back to top"
+      onClick={handleScrollTop}
+      id="back-to-top"
+      className={`size-14 after:bg-origin-border backdrop-blur-sm flex justify-center items-center  lg:rounded-[19px] rounded-xl after:absolute after:inset-0 border-gradient lg:after:rounded-[19px] after:rounded-xl after:border-[1.5px] after:bg-white-gradient group hover:bg-off-blue-100 hover:shadow hover:shadow-pink-300 transition-all ease-linear duration-300 bg-fade-purple-rotate fixed bottom-1 right-1 md:bottom-3 md:right-3 z-10 group max-md:scale-75 ${
+        !isBackTOpVisible && "translate-y-[150%]"
+      }`}>
+      <span className="relative z-10 inline-block size-4 scale-150 group-hover:-translate-y-0.5 transition-all duration-300 ease-linear">
+        <Icons icon="arrowUp" className="stroke-white" />
+      </span>
+    </button>
   );
 };
 
