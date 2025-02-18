@@ -27,13 +27,6 @@ const TransformingSecure = () => {
   const width = percentages[activeIndex] || 0;
   return (
     <div className="text-white pt-16 xl:pt-5 relative ">
-      {/* <Image
-        width={199}
-        height={199}
-        alt="number img"
-        className="absolute end-0 top-[-17%] pointer-events-none "
-        src={"/assets/images/webp/tab-vactor.png"}
-      /> */}
       <div className="size-[150px] rounded-full bg-button-linear absolute end-0 top-0 translate-x-1/2 blur-[100px] pointer-events-none"></div>
       <Heading className="max-w-[830px] px-5 text-center mx-auto mb-8 md:mb-12 lg:mb-[60px]">
         Transforming Secure, Modern <span>Development</span> with AdaptsAI
@@ -90,7 +83,7 @@ const TransformingSecure = () => {
 
       <div className="container !max-w-[1140px] mt-8 md:mt-10 lg:mt-[60px]">
         <div className="flex flex-row items-center justify-between flex-wrap">
-          <div className="w-full lg:w-[45%] min-h-[305px] lg:min-h-[470px]">
+          <div className="w-full lg:w-[45%] min-h-[305px] lg:min-h-[470px] flex flex-col justify-center">
             <Image
               width={297}
               height={182}

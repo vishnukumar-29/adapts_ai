@@ -32,7 +32,7 @@ const FastTrack = () => {
   };
 
   return (
-    <div className="mt-[100px] lg:mt-36 px-6 relative">
+    <div className="mt-[100px] lg:mt-32 px-6 relative">
       <Image
         className="absolute left-0 hidden bottom-0"
         src={"/assets/images/png/fast-track-left-ellipse.png"}
@@ -62,7 +62,7 @@ const FastTrack = () => {
           />
         </div>
         <div className="text-center">
-          <Heading className="md:font-semibold text-white">
+          <Heading className="text-white">
             Fast-track Your <br />
             Modernization Plans
           </Heading>
@@ -73,7 +73,7 @@ const FastTrack = () => {
 
           <form
             onSubmit={handleSubmit}
-            className="pt-8 md:mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6"
+            className="md:mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6"
           >
             <input
               type="email"
