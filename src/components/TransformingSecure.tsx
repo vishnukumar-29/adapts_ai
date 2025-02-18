@@ -82,8 +82,9 @@ const TransformingSecure = () => {
             </div>
           ))}
         </div>
-        <div className="w-full h-[2px] bg-[#343434] rounded-full mt-4 relative min-w-[550px] max-sm:-translate-y-2">
-          <div className="h-[2px] bg-[#407bff] rounded-full transition-all duration-300 ease-in-out z-50 max-sm:relative left-[87px] md:left-6 w-[49px] min-[1200px]:w-20 xl:w-[calc((100vw_-_1090px)/2)] " />
+        <div className="w-full h-[2px] bg-[#343434] rounded-full mt-4 relative  max-sm:-translate-y-2">
+          <div className="w-full h-[2px] bg-[#343434] rounded-full mt-4  max-sm:-translate-y-2 absolute -top-2 sm:hidden right-0 translate-x-20"></div>
+          <div className="h-[2px] bg-[#407bff] rounded-full transition-all duration-300 ease-in-out z-50 max-sm:relative md:left-6 w-[49px] min-[1200px]:w-20 xl:w-[calc((100vw_-_1090px)/2)]" />
         </div>
       </div>
 
