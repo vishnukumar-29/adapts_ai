@@ -11,7 +11,7 @@ const TransformingSecure = () => {
   useEffect(() => {
     const updatePercentages = () => {
       if (window.innerWidth < 576) {
-        setPercentages([0, 36, 64, 88]);
+        setPercentages([0, 36, 64, 90]);
       } else if (window.innerWidth < 769) {
         setPercentages([0, 38, 67, 97]);
       } else if (window.innerWidth < 1280) {
@@ -38,10 +38,10 @@ const TransformingSecure = () => {
       <Heading className="max-w-[830px] px-5 text-center mx-auto mb-8 md:mb-12 lg:mb-[60px]">
         Transforming Secure, Modern <span>Development</span> with AdaptsAI
       </Heading>
-      <div className="flex flex-col items-center justify-between">
-        <div className="flex w-full justify-between max-md:ps-5 px-5 xl:px-0 items-center max-w-[1140px] mx-auto relative">
+      <div className="flex flex-col items-center justify-between max-sm:overflow-auto">
+        <div className="flex w-full justify-between max-md:ps-5 px-5 xl:px-0 items-center max-w-[1140px] mx-auto relative max-sm:min-w-[500px] max-sm:overflow-visible max-sm:h-16">
           <div
-            className="h-[2px] bg-[#407bff] rounded-full transition-all duration-300 ease-in-out  absolute bottom-[calc(0%_-_18px)] z-50 left-12 md:left-6"
+            className="h-[2px] max-sm:-translate-y-2 bg-[#407bff] rounded-full transition-all duration-300 ease-in-out  absolute bottom-[calc(0%_-_18px)] z-50 left-12 md:left-6"
             style={{
               width: `calc(${width}% - 46px)`,
             }}
@@ -82,14 +82,14 @@ const TransformingSecure = () => {
             </div>
           ))}
         </div>
-        <div className="w-full h-[2px] bg-[#343434] rounded-full mt-4 relative">
-          <div className="h-[2px] bg-[#407bff] rounded-full transition-all duration-300 ease-in-out z-50 left-12 md:left-6 w-[49px] min-[1200px]:w-20 xl:w-[calc((100vw_-_1090px)/2)] " />
+        <div className="w-full h-[2px] bg-[#343434] rounded-full mt-4 relative min-w-[550px] max-sm:-translate-y-2">
+          <div className="h-[2px] bg-[#407bff] rounded-full transition-all duration-300 ease-in-out z-50 max-sm:relative left-[87px] md:left-6 w-[49px] min-[1200px]:w-20 xl:w-[calc((100vw_-_1090px)/2)] " />
         </div>
       </div>
 
       <div className="container !max-w-[1140px] mt-8 md:mt-10 lg:mt-[60px]">
         <div className="flex flex-row items-center justify-between flex-wrap">
-          <div className="w-full lg:w-[45%] min-h-[305px] sm:min-h-[470px]">
+          <div className="w-full lg:w-[45%] min-h-[305px] lg:min-h-[470px]">
             <Image
               width={297}
               height={182}
