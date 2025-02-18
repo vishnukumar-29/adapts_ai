@@ -62,7 +62,7 @@ const FastTrack = () => {
         <div className="absolute right-0 bottom-[160px] md:bottom-[44px]">
           <Icons
             className="w-11 h-8 md:w-24 md:h-16 lg:w-[160px] lg:h-[115px]"
-            icon="fastTrackRighttVector"
+            icon="formFirst"
           />
         </div>
         <div className="text-center">
