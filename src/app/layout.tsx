@@ -14,7 +14,7 @@ export const metadata = {
     title: "Adapts.ai - Automate App Modernization",
     description:
       "Save 90% of the effort and time in app modernization with Adapts.ai",
-    image: "/meta-image.webp",
+    image: "https://adapts-ai-ten.vercel.app/meta-image-v2.png",
     url: "https://adapts-ai-ten.vercel.app/",
     type: "website",
   },
@@ -24,7 +24,7 @@ export const metadata = {
     title: "Adapts.ai - Automate App Modernization",
     description:
       "Save 90% of the effort and time in app modernization with Adapts.ai",
-    image: "/meta-image.webp",
+    image: "https://adapts-ai-ten.vercel.app/meta-image-v2.png",
   },
 };
 
