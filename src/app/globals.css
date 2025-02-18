@@ -190,8 +190,13 @@ svg path {
 .MuiSvgIcon-root path {
   fill: #3198ff !important;
 }
-
+.css-yfrx4k-MuiAccordionSummary-content.Mui-expanded {
+  margin: 20px 0 0 0 !important;
+}
 @media (min-width: 768px) {
+  .css-yfrx4k-MuiAccordionSummary-content.Mui-expanded {
+    margin: 20px 0;
+}
   .slide_container {
     width: calc(
       98px + 278px + 88px + 128px + 88px + 138px + 208px + 98px + 278px + 88px +

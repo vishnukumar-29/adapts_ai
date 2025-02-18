@@ -40,10 +40,10 @@ const FastTrack = () => {
         height={42}
         width={228}
       />
-      <div className="bg-ellipse absolute bottom-[-4%] start-[-4%] z-30 rounded-full  blur-[140px] size-[200px]">
+      <div className="bg-ellipse absolute start-[-25%] bottom-[-70%] md:bottom-[-4%] md:start-[-4%] z-30 rounded-full  blur-[140px] size-[200px]">
 
       </div>
-      <div className="container max-w-[1140px] bg-[length:100%_100%] bg-track bg-no-repeat flex items-center py-[30px] sm:py-[72px] justify-center relative">
+      <div className="container max-w-[1140px] bg-[length:100%_100%] bg-track bg-no-repeat max-sm:!px-4 flex items-center py-[30px] sm:py-[72px] justify-center relative">
         <div className="absolute left-0 top-[34px] max-lg:hidden">
           <Icons icon="fastTrackLeftVector" />
         </div>
@@ -51,7 +51,7 @@ const FastTrack = () => {
           <Icons icon="fastTrackRighttVector" />
         </div>
         <div className="text-center">
-          <Heading className="font-semibold text-white">
+          <Heading className="md:font-semibold text-white">
             Fast-track Your <br />
             Modernization Plans
           </Heading>
@@ -62,21 +62,20 @@ const FastTrack = () => {
 
           <form
             onSubmit={handleSubmit}
-            className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6"
+            className="pt-8 md:mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6"
           >
             <input
               type="email"
               placeholder="you@example.com"
               value={email}
-              onChange={handleEmailChange}
-              className="px-4 py-[13px] w-full sm:w-2/3 bg-baltic-sea placeholder-white border-white border text-white rounded-md focus:outline-none"
+              onChange={handleEmailChange} 
+              className="px-4 py-[13px] w-full sm:w-2/3 bg-baltic-sea placeholder-white border-white border max-sm:placeholder:text-center max-sm:placeholder:!text-sm text-white rounded-md focus:outline-none"
             />
-            <Cta type="submit" className="w-full sm:w-[194px]">
+            <Cta type="submit" className="w-full max-sm:!text-sm sm:w-[194px]">
               Book A Demo!
             </Cta>
           </form>
 
-          {/* Move the error message outside of the flex layout */}
           {error && (
             <p className="text-red-500 text-sm mt-4 text-left">{error}</p>
           )}
