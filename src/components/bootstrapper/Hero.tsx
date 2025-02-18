@@ -39,11 +39,11 @@ const Hero = () => {
               Bootstrapper
             </span>
           </h1>
-          <Paragraph className="text-center lg:mb-[107px] lg:!leading-150 mt-4 mb-12 lg:!text-xl">
+          <Paragraph className="text-center lg:mb-[107px] lg:!leading-normal mt-4 mb-12 lg:!text-xl">
             Requirements to Application in minutes!
           </Paragraph>
           <div className="flex lg:flex-row flex-col gap-24 items-center justify-between">
-            <div className="flex lg:flex-col sm:flex-row flex-col lg:max-w-[255px] sm:max-w-full max-w-[255px] max-lg:justify-center w-full relative z-10 gap-3 sm:gap-1 md:gap-[13px]">
+            <div className="flex lg:flex-col sm:flex-row flex-col lg:max-w-[255px] sm:max-w-full max-w-[255px] max-lg:justify-center w-full relative z-10 gap-3 sm:gap-2 md:gap-[13px]">
               <Image
                 src="/assets/images/bootstrapper/webp/architecture-left-arrow.webp"
                 alt="left"
@@ -70,8 +70,8 @@ const Hero = () => {
                   key={index}
                   className="border-2 relative z-10 px-1 max-w-[255px] flex-col w-full flex justify-center items-center min-h-[76px] border-off-sky-blue rounded-full bg-light-sky-blue"
                 >
-                  <Paragraph className="!font-semibold text-nowrap">{data.title}</Paragraph>
-                  <Paragraph className="text-nowrap">{data.description}</Paragraph>
+                  <Paragraph className="!font-semibold max-md:!text-sm text-nowrap">{data.title}</Paragraph>
+                  <Paragraph className="text-nowrap max-md:!text-sm">{data.description}</Paragraph>
                 </div>
               ))}
             </div>
