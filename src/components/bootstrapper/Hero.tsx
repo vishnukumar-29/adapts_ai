@@ -19,7 +19,7 @@ const Hero = () => {
         <div className="md:pt-20 pt-10 pb-24 md:pb-[121px]">
           <h1 className="montserrat text-white font-semibold max-md:text-[clamp(32px,8.33333333333vw,64px)] text-custom-xl text-center !leading-125 my-4">
             The AI App&nbsp;
-            <span className="text-gradient inline-block pl-2 pe-2 max-sm:my-1 sm:pe-1 border-gradient-heading mx-0.5 relative">
+            <span className="text-gradient inline-block px-2 max-sm:my-1 sm:pe-2 border-gradient-heading relative">
               <Icons
                 className="absolute  z-50 top-0 left-0 -translate-y-1/2 -translate-x-1/2"
                 icon="headingBoxElapses"
