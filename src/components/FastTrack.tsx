@@ -60,12 +60,16 @@ const FastTrack = () => {
           />
         </div>
         <div className="absolute right-0 bottom-[160px] md:bottom-[44px]">
-          <Icons
+          {/* <Icons
             className="w-11 h-8 md:w-24 md:h-16 lg:w-[160px] lg:h-[115px]"
             icon="fastTrackRighttVector"
+          /> */}
+          <Icons
+            className="w-11 h-8 md:w-24 md:h-16 lg:w-[160px] lg:h-[115px]"
+            icon="formFirst"
           />
         </div>
-        <div className="text-center">
+        <div className="text-center relative">
           <Heading className="text-white">
             Fast-track Your <br />
             Modernization Plans
@@ -77,8 +81,7 @@ const FastTrack = () => {
 
           <form
             onSubmit={handleSubmit}
-            className="md:mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6"
-          >
+            className="md:mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
             <input
               type="email"
               placeholder="you@example.com"
@@ -86,7 +89,9 @@ const FastTrack = () => {
               onChange={handleEmailChange}
               className="px-4 py-[13px] w-full sm:w-2/3 bg-baltic-sea placeholder-white border-white border max-sm:text-sm max-sm:placeholder:text-center max-sm:placeholder:!text-sm text-white rounded-md focus:outline-none"
             />
-            <Cta type="submit" className="w-full max-sm:!text-sm sm:w-[194px]">
+            <Cta
+              type="submit"
+              className="w-full max-sm:!text-sm sm:w-[194px] !border-x-0">
               Book A Demo!
             </Cta>
           </form>
