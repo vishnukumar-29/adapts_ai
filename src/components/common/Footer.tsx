@@ -53,7 +53,7 @@ const Footer = () => {
               ))}
             </div>
           </div>
-          <div className="flex justify-between md:pt-0 flex-wrap gap-x-3 gap-y-6 sm:gap-6 md:gap-8 lg:gap-12 xl:gap-[92px]">
+          <div className="flex justify-between md:pt-0 flex-wrap gap-x-3 gap-y-6 sm:gap-6 relative z-30 md:gap-8 lg:gap-12 xl:gap-[92px]">
             {FOOTER_LINKS_LIST.map((obj, i) => (
               <div
                 key={i}

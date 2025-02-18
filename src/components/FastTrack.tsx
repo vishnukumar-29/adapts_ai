@@ -60,12 +60,16 @@ const FastTrack = () => {
           />
         </div>
         <div className="absolute right-0 bottom-[160px] md:bottom-[44px]">
-          <Icons
+          {/* <Icons
             className="w-11 h-8 md:w-24 md:h-16 lg:w-[160px] lg:h-[115px]"
             icon="fastTrackRighttVector"
+          /> */}
+          <Icons
+            className="w-11 h-8 md:w-24 md:h-16 lg:w-[160px] lg:h-[115px]"
+            icon="formFirst"
           />
         </div>
-        <div className="text-center">
+        <div className="text-center relative">
           <Heading className="text-white">
             Fast-track Your <br />
             Modernization Plans

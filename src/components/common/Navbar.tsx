@@ -8,6 +8,7 @@ import Icons from "./Icons";
 const Navbar = () => {
   const [mobileNavigation, setMobileNavigation] = useState(false);
   const [dropDown, setDropDown] = useState(false);
+
   useEffect(() => {
     if (dropDown || mobileNavigation) {
       document.documentElement.classList.add("overflow-hidden");
@@ -18,6 +19,12 @@ const Navbar = () => {
 
   const NAV_LINKS = ["Enterprise", "Pricing", "Company", "Blog", "Contact"];
   const NAV_LINKS_LIST = ["Link 1", "Link 2", "Link 3", "Link 4"];
+
+  const closeNav = () => {
+    setMobileNavigation(false);
+    setDropDown(false);
+  };
+
   return (
     <div className="pt-5 relative z-[99] px-5">
       {
@@ -80,13 +87,14 @@ const Navbar = () => {
                     : "translate-y-2 opacity-100"
                 }`}
               >
-                {NAV_LINKS_LIST.map((obj, index) => (
+              {NAV_LINKS_LIST.map((obj, index) => (
                   <Link
-                    key={`${index}`}
+                    key={index}
                     href="/"
                     className="font-normal leading-normal text-xl xl:text-base border-b border-b-white border-solid pb-1 inline-block relative after:absolute after:top-0 after:left-0 after:w-full after:h-full after:bg-button-linear-revert after:z-0 after:opacity-0 hover:after:opacity-50 after:transition-all after:duration-300 after:ease-linear"
+                    onClick={closeNav}
                   >
-                    <span className="relative z-10"> {obj}</span>
+                    <span className="relative z-10">{obj}</span>
                   </Link>
                 ))}
               </div>
