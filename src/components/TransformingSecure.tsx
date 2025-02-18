@@ -5,91 +5,97 @@ import Paragraph from "./common/Paragraph";
 import Image from "next/image";
 import Icons from "./common/Icons";
 import { TAB_DATA_LIST } from "@/utils/helper";
-
 const TransformingSecure = () => {
   const [activeIndex, setActiveIndex] = useState(0);
   const [percentages, setPercentages] = useState([13, 38, 63, 78]);
-
   useEffect(() => {
     const updatePercentages = () => {
       if (window.innerWidth < 576) {
-        setPercentages([12, 37, 63, 90]);
-      } else if (window.innerWidth < 768) {
-        setPercentages([11, 38, 63, 88]);
-      } else if (window.innerWidth < 1025) {
-        setPercentages([4, 35, 66, 95]);
-      } else if (window.innerWidth < 1440) {
-        setPercentages([13, 40, 70, 90]);
-      } else if (window.innerWidth < 1560) {
-        setPercentages([13, 38, 62, 88]);
+        setPercentages([0, 36, 64, 88]);
+      } else if (window.innerWidth < 769) {
+        setPercentages([0, 38, 67, 97]);
+      } else if (window.innerWidth < 1280) {
+        setPercentages([0, 37, 67, 98]);
       } else {
-        setPercentages([21, 40, 59, 78]);
+        setPercentages([0, 36, 68, 100]);
       }
     };
-
     updatePercentages();
     window.addEventListener("resize", updatePercentages);
     return () => window.removeEventListener("resize", updatePercentages);
   }, []);
-
   const width = percentages[activeIndex] || 0;
-
   return (
-    <div className="text-white pt-16 xl:pt-5 overflow-hidden relative">
+    <div className="text-white pt-16 xl:pt-5 overflow-hidden relative ">
       <Image
         width={199}
         height={199}
         alt="number img"
-        className="absolute end-0 top-[-17%] pointer-events-none"
+        className="absolute end-0 top-[-17%] pointer-events-none "
         src={"/assets/images/webp/tab-vactor.png"}
       />
       <Heading className="max-w-[830px] px-5 text-center mx-auto mb-8 md:mb-12 lg:mb-[60px]">
         Transforming Secure, Modern <span>Development</span> with AdaptsAI
       </Heading>
       <div className="flex flex-col items-center justify-between">
-        <div className="flex w-full justify-between max-md:ps-5 px-5 xl:px-0 items-center max-w-[1140px] mx-auto">
+        <div className="flex w-full justify-between max-md:ps-5 px-5 xl:px-0 items-center max-w-[1140px] mx-auto relative">
+          <div
+            className="h-[2px] bg-[#407bff] rounded-full transition-all duration-300 ease-in-out  absolute bottom-[calc(0%_-_18px)] z-50 left-12 md:left-6"
+            style={{
+              width: `calc(${width}% - 46px)`,
+            }}
+          />
           {TAB_DATA_LIST.map((tab, index) => (
             <div key={index} className="flex items-center relative">
               <div
-                className={`p-3 rounded-md border border-off-blue size-12 md:size-[58px] flex justify-center items-center cursor-pointer transition-all duration-300 ease-in-out transform ${
+                className={`p-3 rounded-md border border-off-blue size-12 md:size-[58px] flex justify-center items-center cursor-pointer transition-all duration-300 ease-in-out transform  ${
                   activeIndex === index
-                    ? ""
-                    : "border-off-blue"
+                    ? "before:absolute before:top-0 before:left-0 before:w-full before:h-full before:bg-button-linear-revert before:rounded-md "
+                    : "border-off-blue bg-[#0b0b0b] "
                 }`}
-                onClick={() => setActiveIndex(index)}
-              >
+                onClick={() => setActiveIndex(index)}>
                 <Icons
                   className="relative z-[200]"
                   icon={tab.icon}
-                
+                  pathClass={`${
+                    activeIndex === index
+                      ? "fill-white relative z-[200] "
+                      : "fill-[url(#paint0_linear_520_424)] "
+                  }`}
+                  pathClassStroke={` relative z-[200]   ${
+                    activeIndex === index
+                      ? "stroke-white"
+                      : "stroke-[url(#paint0_linear_520_424)] "
+                  }`}
                 />
               </div>
               <div
-                className={`size-3 start-[40%] rounded-full absolute bottom-[-47%] md:bottom-[-40%] transition-all duration-300 ease-in-out ${
+                className={`size-3 start-[40%] rounded-full absolute bottom-[-47%] md:bottom-[-40%]  transition-all duration-300 ease-linear z-50 ${
+                  activeIndex > index && " !scale-0 !opacity-0 "
+                } ${
                   activeIndex === index
                     ? "before:absolute before:top-0 before:left-0 before:w-full before:h-full before:bg-button-linear-revert before:rounded-full before:z-20 before:transition-all before:duration-300 before:ease-linear"
-                    : "border-gray-300 border text-gray-600 bg-off-black z-30 "
+                    : "border-[#212121] border bg-off-black z-30 "
                 }`}
-                onClick={() => setActiveIndex(index)}
-              ></div>
+                onClick={() => setActiveIndex(index)}></div>
             </div>
           ))}
         </div>
-
         {/* Progress Line */}
-        <div className="w-full h-[2px] bg-gray-400 rounded-full mt-4 relative">
-          <div
-            className="h-[2px] bg-blue-500 rounded-full transition-all duration-300 ease-in-out"
+        <div className="w-full h-[2px] bg-[#343434] rounded-full mt-4 relative">
+          {/* <div
+            className="h-[2px] bg-[#407bff] rounded-full transition-all duration-300 ease-in-out"
             style={{
               width: `${width}%`,
             }}
-          />
+          /> */}
+          <div className="h-[2px] bg-[#407bff] rounded-full transition-all duration-300 ease-in-out z-50 left-12 md:left-6 w-[49px] min-[1200px]:w-20 xl:w-[calc((100vw_-_1099px)/2)] 2xl:w-[calc((100vw_-_1090px)/2)] min-[1920px]:w-[calc((100vw_-_1140px)/2)]" />
         </div>
       </div>
 
-      <div className="container !max-w-[1140px] mt-[60px]">
+      <div className="container !max-w-[1140px] mt-8 md:mt-10 lg:mt-[60px]">
         <div className="flex flex-row items-center justify-between flex-wrap">
-          <div className="w-full lg:w-[45%] xl:w-1/2">
+          <div className="w-full lg:w-[45%] xl:w-1/2 min-h-[305px] sm:min-h-[470px]">
             <Image
               width={297}
               height={182}
@@ -102,12 +108,10 @@ const TransformingSecure = () => {
               } flex justify-center items-center`}
               src={TAB_DATA_LIST[activeIndex].imgSmall}
             />
-
             <Heading className="max-w-[330px] md:max-w-[460px] mb-2.5 !font-bold md:mb-4 !text-xl max-lg:mx-auto lg:text-start md:!text-custom-2xl">
               {TAB_DATA_LIST[activeIndex].title}
               {activeIndex === 0 && <span>apps</span>}
             </Heading>
-
             <Paragraph className="max-w-[580px] max-md:!text-sm max-sm:mx-1 lg:max-w-[461px] max-lg:text-center max-lg:mx-auto">
               {TAB_DATA_LIST[activeIndex].description}
             </Paragraph>
@@ -118,13 +122,15 @@ const TransformingSecure = () => {
                 </Paragraph>
               )}
           </div>
-          <div className="w-full lg:w-1/2 mt-8 md:mt-10 lg:mt-0">
+          <div
+            className="w-full lg:w-1/2 mt-8 md:mt-10 lg:mt-0 max-w-[614px] border-tab-content relative overflow-hidden rounded-xl"
+            style={{ aspectRatio: "16/10" }}>
             <Image
               width={614}
               height={396}
               alt="code img"
               sizes="100vw"
-              className="max-lg:mx-auto flex shadow-tab max-sm:max-w-[327px] w-full max-w-[617px] max-sm:h-[227px] max-lg:h-[330px] justify-center items-center"
+              className="max-lg:mx-auto flex shadow-tab max-sm:max-w-[327px] max-w-[617px] max-sm:h-[227px] max-lg:h-[330px] justify-center items-center absolute top-0 left-0 object-cover h-full w-full"
               src={TAB_DATA_LIST[activeIndex].imgLarge}
             />
           </div>
@@ -133,5 +139,4 @@ const TransformingSecure = () => {
     </div>
   );
 };
-
 export default TransformingSecure;

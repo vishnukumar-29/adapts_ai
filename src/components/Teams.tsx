@@ -6,7 +6,7 @@ import Image from "next/image";
 const Teams = () => {
   return (
     <div className="overflow-hidden text-white max-w-[1920px] mx-auto pb-8 md:pb-10 xl:pb-[120px] px-5">
-      <Heading>
+      <Heading className="max-sm:px-0 max-md:px-20">
         Built for Teams That <span>Lead the</span> Market
       </Heading>
       <div className="relative w-full overflow-hidden">
