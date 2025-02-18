@@ -125,7 +125,7 @@ const TransformingSecure = () => {
               height={396}
               alt="code img"
               sizes="100vw"
-              className="max-lg:mx-auto flex shadow-tab max-w-[617px]  max-lg:h-[330px] justify-center items-center absolute top-0 left-0 object-cover h-full w-full"
+              className="max-lg:mx-auto flex shadow-tab max-w-[617px]  justify-center items-center absolute top-0 left-0 object-cover h-full w-full"
               src={TAB_DATA_LIST[activeIndex].imgLarge}
             />
           </div>
