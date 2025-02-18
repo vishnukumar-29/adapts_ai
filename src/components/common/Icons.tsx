@@ -130,8 +130,8 @@ const Icons = ({
             y2="5.70501"
             gradientUnits="userSpaceOnUse"
           >
-            <stop stop-color="#DF2BFF" />
-            <stop offset="1" stop-color="#00B7FF" />
+            <stop stopColor="#DF2BFF" />
+            <stop offset="1" stopColor="#00B7FF" />
           </linearGradient>
         </defs>
       </svg>
@@ -210,8 +210,8 @@ const Icons = ({
             y2="3.57183"
             gradientUnits="userSpaceOnUse"
           >
-            <stop stop-color="#DF2BFF" />
-            <stop offset="1" stop-color="#00B7FF" />
+            <stop stopColor="#DF2BFF" />
+            <stop offset="1" stopColor="#00B7FF" />
           </linearGradient>
         </defs>
       </svg>
@@ -224,7 +224,7 @@ const Icons = ({
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
       >
-        <g className={pathClass} clip-path="url(#clip0_520_415)">
+        <g className={pathClass} clipPath="url(#clip0_520_415)">
           <path
             className={pathClass}
             d="M25.4971 13.0474C25.2439 12.4863 24.701 12.3517 24.3337 12.3195V8.89962C24.3337 7.63124 23.2091 6.59974 21.8262 6.59974H14.3037V5.00133C14.6861 4.68625 14.9306 4.23318 14.9306 3.7249C14.9306 3.26743 14.7325 2.82869 14.3798 2.50521C14.0271 2.18173 13.5487 2 13.05 2C12.5512 2 12.0729 2.18173 11.7202 2.50521C11.3675 2.82869 11.1694 3.26743 11.1694 3.7249C11.1694 4.23318 11.4138 4.68625 11.7962 5.00133V6.59974H4.27377C2.89089 6.59974 1.76628 7.63124 1.76628 8.89962V12.346L1.66347 12.3529C1.3475 12.3738 1.05187 12.5037 0.836025 12.7163C0.620182 12.929 0.500128 13.2088 0.5 13.4994V15.7992C0.5 16.1042 0.63209 16.3967 0.867213 16.6124C1.10234 16.828 1.42123 16.9492 1.75374 16.9492H1.76628V22.6988C1.76628 23.9672 2.89089 24.9987 4.27377 24.9987H21.8262C23.2091 24.9987 24.3337 23.9672 24.3337 22.6988V16.9492C24.6662 16.9492 24.9851 16.828 25.2202 16.6124C25.4553 16.3967 25.5874 16.1042 25.5874 15.7992V13.5707C25.6021 13.3922 25.5712 13.213 25.4971 13.0474ZM4.27377 22.6988V8.89962H21.8262L21.8274 13.4948L21.8262 13.4994V15.7992L21.8274 15.805L21.8287 22.6988H4.27377Z"
@@ -255,8 +255,8 @@ const Icons = ({
             y2="3.57183"
             gradientUnits="userSpaceOnUse"
           >
-            <stop stop-color="#DF2BFF" />
-            <stop offset="1" stop-color="#00B7FF" />
+            <stop stopColor="#DF2BFF" />
+            <stop offset="1" stopColor="#00B7FF" />
           </linearGradient>
         </defs>
       </svg>
@@ -340,6 +340,7 @@ const Icons = ({
         </defs>
       </svg>
     ),
+    
   };
 
   return icon && iconsList[icon];
