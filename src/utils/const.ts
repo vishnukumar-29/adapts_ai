@@ -21,3 +21,9 @@ export const TERMS_OF_USE_PATH_LINK = "/";
 
 export const JOIN_COMMUNITY_DISCORD_LINK =
   "https://discord.com/invite/3wQ5zhx3za";
+
+export const AWS_PATH_LINK = "https://aws.amazon.com/";
+export const AZURE_PATH_LINK = "https://azure.microsoft.com/en-us/get-started/azure-portal";
+export const GOOGLE_CLOUD_PATH_LINK = "https://cloud.google.com/";
+export const dOCKER_PATH_LINK="https://www.docker.com/"
+  

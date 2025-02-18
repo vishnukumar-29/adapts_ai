@@ -14,7 +14,6 @@ const Cta: React.FC<CtaProps> = ({
   variant = "default",
 }) => {
   const buttonVariants: Record<"default" | "outline", string> = {
-    // 🔹 Define explicit type
     default:
       " after:absolute after:top-0 after:left-[0px] after:w-[calc(100%_+_5px)] after:h-full after:bg-button-linear before:absolute before:top-0 before:left-0 before:w-full before:h-full before:bg-button-linear-revert after:-translate-x-full hover:after:translate-x-0 hover:before:translate-x-full after:transition-all after:duration-300 after:ease-linear before:transition-all before:duration-300 before:ease-linear after:!-z-10  before:!-z-10",
     outline:
