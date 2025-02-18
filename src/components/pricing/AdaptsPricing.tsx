@@ -3,12 +3,15 @@ import Image from 'next/image'
 import React from 'react'
 
 const AdaptsPricing = () => {
-  return (
-      <div className='pt-24 md:pt-[140px] container max-w-[1164px] mx-auto'>
+    return (
+        <div className='relative pt-24 md:pt-[140px]'>
+            <div className='absolute w-[199px] h-[199px] rounded-full bg-off-blue-100 bg-opacity-70 blur-[100px] -left-[8%] bottom-0 pointer-events-none'></div>
+            <div className='absolute w-[199px] h-[199px] rounded-full bg-off-blue-100 bg-opacity-70 blur-[120px] -left-[8%] -bottom-[120px] pointer-events-none'></div>
+      <div className='container max-w-[1164px] mx-auto'>
           <div className='flex flex-row flex-wrap'>
               {PRICING_DATA.map((obj, index) => (
                        <div className="w-full sm:w-6/12 mb-4 sm:px-3">
-                      <div key={index} className='p-[9px_9px_8px_9px] md:h-[75px] flex items-center rounded-xl border-[2px] border-skyblue border-solid max-w-[550px] w-full bg-off-blue-300'>
+                      <div key={index} className='p-[9px] md:h-[75px] flex items-center rounded-xl border-[2px] border-skyblue border-solid max-w-[550px] w-full bg-off-blue-300'>
                           <div className='flex gap-3 md:gap-5 items-center'>
                               <div className='w-12 max-md:min-w-12 md:w-[58px] h-12 md:h-[58px] rounded-md bg-off-white border border-off-blue-400 backdrop-blur-[100px] flex justify-center items-center '>
                                   <Image src={obj.icon} alt='icons' width={32} height={32} className='md:size-8 size-6'/>
@@ -20,7 +23,8 @@ const AdaptsPricing = () => {
               ))}
              
           </div>
-    </div>
+            </div>
+            </div>
   )
 }
 

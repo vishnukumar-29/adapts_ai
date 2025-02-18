@@ -69,6 +69,7 @@ export default {
           "linear-gradient(0deg, rgba(250, 250, 250, 0.16) 0%, rgba(250, 250, 250, 0.02) 51.5%, rgba(250, 250, 250, 0.16) 100%)",
         "heading-box-linear":
           " linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%), linear-gradient(269.91deg, #DF2BFF -20.64%, #00B7FF 99.74%)",
+        "pricing-hero": "url('/assets/images/webp/hero-bg.webp')",
       },
       borderRadius: {
         32: "32px",

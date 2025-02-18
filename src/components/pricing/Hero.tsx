@@ -34,7 +34,7 @@ const Hero = () => {
           </h1>
           <Paragraph className="!text-center text-base md:!text-xl !leading-normal mb-2 md:!mb-[10px]">Lightspeed modernization with enterprise quality</Paragraph>
           <Paragraph className="!text-center text-base md:!text-xl !leading-normal">Take the leap to transform software development lifecycle</Paragraph>
-          <Cta className='!mx-auto flex !mt-6 md:!mt-8'>Contact Us</Cta>
+          <Cta className='!mx-auto flex !mt-6 md:!mt-8 !h-[49px] md:!h-[52px]'>Contact Us</Cta>
             </div>
             </div>
   )
