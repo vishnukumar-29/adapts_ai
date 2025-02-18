@@ -56,7 +56,7 @@ const Hero = () => {
             </span>
             Efforts by 90%
           </h1>
-          <Paragraph className="text-center">
+          <Paragraph className="text-center max-sm:max-w-[360px] mx-auto">
             Adapts.ai automates app modernization, saving you 90% of the effort
             and time
           </Paragraph>
