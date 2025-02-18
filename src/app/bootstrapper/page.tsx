@@ -1,5 +1,6 @@
 import Cards from "@/components/bootstrapper/Cards";
 import Hero from "@/components/bootstrapper/Hero";
+import CustomCards from "@/components/common/CustomCards";
 import Footer from "@/components/common/Footer";
 import Navbar from "@/components/common/Navbar";
 import Faq from "@/components/Faq";
@@ -14,6 +15,7 @@ export default function Home() {
         <Hero />
       </div>
       <Cards />
+      {/* <CustomCards/> */}
       <FastTrack />
       <Faq />
       <Footer />
