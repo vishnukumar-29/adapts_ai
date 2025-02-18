@@ -5,15 +5,13 @@ import Paragraph from "./common/Paragraph";
 import Image from "next/image";
 import Icons from "./common/Icons";
 import { TAB_DATA_LIST } from "@/utils/helper";
-
 const TransformingSecure = () => {
   const [activeIndex, setActiveIndex] = useState(0);
   const [percentages, setPercentages] = useState([13, 38, 63, 78]);
-
   useEffect(() => {
     const updatePercentages = () => {
       if (window.innerWidth < 576) {
-        setPercentages([9, 37, 68, 70]);
+        setPercentages([12, 37, 63, 90]);
       } else if (window.innerWidth < 768) {
         setPercentages([11, 38, 63, 88]);
       } else if (window.innerWidth < 1025) {
@@ -23,20 +21,16 @@ const TransformingSecure = () => {
       } else if (window.innerWidth < 1560) {
         setPercentages([13, 38, 62, 88]);
       } else {
-        setPercentages([13, 38, 63, 88]);
+        setPercentages([21, 40, 59, 78]);
       }
     };
-
     updatePercentages();
-
     window.addEventListener("resize", updatePercentages);
     return () => window.removeEventListener("resize", updatePercentages);
   }, []);
-
   const width = percentages[activeIndex] || 0;
-
   return (
-    <div className="text-white pt-16 xl:pt-5 relative">
+    <div className="text-white pt-16 xl:pt-5 overflow-hidden relative">
       <Image
         width={199}
         height={199}
@@ -47,44 +41,29 @@ const TransformingSecure = () => {
       <Heading className="max-w-[830px] px-5 text-center mx-auto mb-8 md:mb-12 lg:mb-[60px]">
         Transforming Secure, Modern <span>Development</span> with AdaptsAI
       </Heading>
-      <div className="flex flex-col max-sm:w-[500px] scroll-none items-center justify-between">
+      <div className="flex flex-col items-center justify-between">
         <div className="flex w-full justify-between max-md:ps-5 px-5 xl:px-0 items-center max-w-[1140px] mx-auto">
           {TAB_DATA_LIST.map((tab, index) => (
-            <div
-              key={index}
-              className={`flex items-center max-w-[1140px] relative ${
-                index !== TAB_DATA_LIST.length - 1 ? "mr-4" : ""
-              }`}
-            >
+            <div key={index} className="flex items-center relative">
               <div
-                className={`p-4 rounded-md border  border-off-blue size-[58px] flex justify-between items-center relative cursor-pointer transition-all duration-300 ease-in-out transform ${
-                  activeIndex === index
-                    ? "after:absolute before:absolute before:bg-button-linear-revert before:rounded-md"
-                    : "border-off-blue"
+                className={`p-3 rounded-md border border-off-blue size-12 md:size-[58px] flex justify-center items-center cursor-pointer transition-all duration-300 ease-in-out transform ${
+                  activeIndex === index ? "" : "border-off-blue"
                 }`}
                 onClick={() => setActiveIndex(index)}
               >
-                <Icons
-                  icon={tab.icon}
-                  fill={
-                    activeIndex === index
-                      ? "white"
-                      : "url(#paint0_linear_520_424)"
-                  }
-                />
+                <Icons className="relative z-[200]" icon={tab.icon} />
               </div>
               <div
-                className={`size-3 start-[40%] rounded-full  absolute bottom-[-40%] flex items-center justify-center transition-all duration-300 ease-in-out ${
+                className={`size-3 start-[40%] rounded-full absolute bottom-[-47%] md:bottom-[-40%] transition-all duration-300 ease-in-out ${
                   activeIndex === index
                     ? "before:absolute before:top-0 before:left-0 before:w-full before:h-full before:bg-button-linear-revert before:rounded-full before:z-20 before:transition-all before:duration-300 before:ease-linear"
-                    : "border-gray-300 border text-gray-600 bg-off-black z-20 opacity-50"
+                    : "border-gray-300 border bg-off-black z-30 "
                 }`}
                 onClick={() => setActiveIndex(index)}
               ></div>
             </div>
           ))}
         </div>
-
         {/* Progress Line */}
         <div className="w-full h-[2px] bg-gray-400 rounded-full mt-4 relative">
           <div
@@ -95,7 +74,6 @@ const TransformingSecure = () => {
           />
         </div>
       </div>
-
       <div className="container !max-w-[1140px] mt-[60px]">
         <div className="flex flex-row items-center justify-between flex-wrap">
           <div className="w-full lg:w-[45%] xl:w-1/2">
@@ -111,12 +89,10 @@ const TransformingSecure = () => {
               } flex justify-center items-center`}
               src={TAB_DATA_LIST[activeIndex].imgSmall}
             />
-
             <Heading className="max-w-[330px] md:max-w-[460px] mb-2.5 !font-bold md:mb-4 !text-xl max-lg:mx-auto lg:text-start md:!text-custom-2xl">
               {TAB_DATA_LIST[activeIndex].title}
               {activeIndex === 0 && <span>apps</span>}
             </Heading>
-
             <Paragraph className="max-w-[580px] max-md:!text-sm max-sm:mx-1 lg:max-w-[461px] max-lg:text-center max-lg:mx-auto">
               {TAB_DATA_LIST[activeIndex].description}
             </Paragraph>
@@ -127,7 +103,7 @@ const TransformingSecure = () => {
                 </Paragraph>
               )}
           </div>
-          <div className="w-full lg:w-1/2 mt-8 md:mt-10 lg:mt-0  ">
+          <div className="w-full lg:w-1/2 mt-8 md:mt-10 lg:mt-0">
             <Image
               width={614}
               height={396}
@@ -142,5 +118,4 @@ const TransformingSecure = () => {
     </div>
   );
 };
-
 export default TransformingSecure;

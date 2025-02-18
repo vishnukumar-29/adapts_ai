@@ -13,7 +13,6 @@ import FaqIcon from "./common/Icons";
 import { Add, Remove } from "@mui/icons-material";
 
 const Faq = () => {
-  // State to track expanded accordion
   const [expanded, setExpanded] = useState<number | null>(null);
 
   const handleChange =
@@ -39,11 +38,11 @@ const Faq = () => {
                 <AccordionSummary
                   expandIcon={
                     expanded === index ? (
-                      <span className="text-transparent bg-gradient-to-r from-[#DF2BFF] to-[#00B7FF] bg-clip-text">
+                      <span className="fill-white bg-gradient-to-r from-[#DF2BFF] to-[#00B7FF] bg-clip-text">
                         <Remove />
                       </span>
                     ) : (
-                      <span className="text-transparent bg-gradient-to-r from-[#DF2BFF] to-[#00B7FF] bg-clip-text">
+                      <span className="bg-gradient-to-r from-[#DF2BFF] to-[#00B7FF] bg-clip-text">
                         <Add />
                       </span>
                     )
