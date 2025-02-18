@@ -12,7 +12,7 @@ const Hero = () => {
     "Maintain and manage existing applications with AI-agents.",
   ];
   return (
-    <div className="relative">
+    <div className="relative z-50">
       <Image
         src="/assets/images/webp/hero-layer.png"
         alt="circle"
@@ -64,8 +64,7 @@ const Hero = () => {
             <Cta className="max-sm:w-full ">Book A Demo!</Cta>
             <Cta
               variant="outline"
-              className="max-sm:w-full !py-[15px] h-[51.37px] !flex items-center gap-x-2.5 relative justify-center"
-            >
+              className="max-sm:w-full !py-[15px] h-[51.37px] !flex items-center gap-x-2.5 relative justify-center">
               Watch the Video
               <span className="inline-block">
                 <Icons icon="videoPlay" />
@@ -106,8 +105,7 @@ const Hero = () => {
             {HERO_CARD_LIST.map((obj, index) => (
               <div
                 key={`${index}`}
-                className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 mt-1"
-              >
+                className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 mt-1">
                 <GradientCard className="h-full flex items-center justify-center bg-[#407BFF1A]">
                   {obj}
                 </GradientCard>
