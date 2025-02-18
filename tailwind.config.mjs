@@ -13,7 +13,7 @@ export default {
         "lavender-pinocchio": "#e1e1e1",
         alabaster: "#fafafa",
         "grey-goose": "#cfced1",
-        gravel: "#484350",
+        gravel: "#474450",
         "baltic-sea": "#242430",
         "night-black": "#0b0b0b",
         "nobel-grey": "#b2b3b3",
@@ -50,7 +50,7 @@ export default {
       },
       backgroundImage: {
         "price-rated": "linear-gradient(180deg, #0D0D0D 0%, #030403 100%)",
-        "ellipse": " linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
+        ellipse: " linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
         footer: "url(/assets/images/webp/footer-bg.webp)",
         track: "url(/assets/images/webp/track-bg.webp)",
         "main-linear":
@@ -61,6 +61,8 @@ export default {
           "linear-gradient(298.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
         "nav-linear":
           "linear-gradient(90deg, rgba(250, 250, 250, 0.16) 0%, rgba(250, 250, 250, 0.02) 51.5%, rgba(250, 250, 250, 0.16) 100%)",
+        "nav-linear-rotated":
+          "linear-gradient(0deg, rgba(250, 250, 250, 0.16) 0%, rgba(250, 250, 250, 0.02) 51.5%, rgba(250, 250, 250, 0.16) 100%)",
         "heading-box-linear":
           " linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%), linear-gradient(269.91deg, #DF2BFF -20.64%, #00B7FF 99.74%)",
       },
@@ -70,8 +72,7 @@ export default {
       boxShadow: {
         "shadow-scroll":
           "4px 0px 4px 0px #FFFFFF40 inset, -4px 0px 4px 0px #FFFFFF40 inset",
-          tab: "0px 4px 58.7px 0px #00DDFF26",
-
+        tab: "0px 4px 58.7px 0px #00DDFF26",
       },
     },
   },
