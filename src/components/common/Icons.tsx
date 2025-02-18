@@ -348,7 +348,7 @@ const Icons = ({
     ),
 
     fastTrackLeftVector: (
-      <svg
+      <svg  className={className}
         width="160"
         height="121"
         viewBox="0 0 160 121"
@@ -376,7 +376,7 @@ const Icons = ({
       </svg>
     ),
     fastTrackRighttVector: (
-      <svg
+      <svg  className={className}
         width="173"
         height="121"
         viewBox="0 0 173 121"

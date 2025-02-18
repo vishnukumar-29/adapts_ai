@@ -11,7 +11,7 @@ import React from "react";
 export default function Home() {
   return (
     <div className="">
-      <div className="overflow-hidden">
+      <div className="overflow-hidden bg-hero-bg bg-cover bg-center bg-no-repeat">
         <Navbar />
         <Hero />
       </div>

@@ -16,9 +16,9 @@ const Footer = () => {
         width={228}
       />
       <div className="container max-w-[1140px]">
-        <div className="flex flex-col md:flex-row gap-6 justify-between pb-6 sm:pb-12 lg:pb-24">
-          <div className="mb-0 max-md:text-center max-md:m-auto">
-            <Link href="/" className="max-md:flex max-md:justify-center">
+        <div className="flex flex-col lg:flex-row gap-8 md:gap-9 lg:gap-6 justify-between pb-6 sm:pb-12 lg:pb-24">
+          <div className="mb-0 max-sm:text-center max-sm:m-auto">
+            <Link href="/" className="max-sm:flex max-sm:justify-center">
               <Image
                 className=""
                 src={"/assets/images/png/logo.png"}
@@ -35,7 +35,7 @@ const Footer = () => {
 
             <p className="mt-6 sm:mt-8 text-sm sm:text-base">Follow Us</p>
 
-            <div className="pt-2.5 flex gap-2.5 sm:gap-[15px] max-md:flex max-md:justify-center">
+            <div className="pt-2.5 flex gap-2.5 sm:gap-[15px] max-sm:flex max-sm:justify-center">
               {SOCIAL_MEDIA_LIST.map((obj, i) => (
                 <Link
                   key={i}
