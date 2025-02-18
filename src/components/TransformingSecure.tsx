@@ -54,7 +54,8 @@ const TransformingSecure = () => {
                     ? "before:absolute before:top-0 before:left-0 before:w-full before:h-full   before:bg-button-linear-revert before:rounded-md "
                     : "border-off-blue bg-[#0b0b0b] "
                 }`}
-                onClick={() => setActiveIndex(index)}>
+                onClick={() => setActiveIndex(index)}
+              >
                 <Icons
                   className="relative z-[200]"
                   icon={tab.icon}
@@ -78,7 +79,8 @@ const TransformingSecure = () => {
                     ? "before:absolute before:top-0 before:left-0 before:w-full before:h-full before:bg-button-linear-revert before:rounded-full before:z-20 before:transition-all before:duration-300 before:ease-linear"
                     : "border-[#212121] border bg-off-black z-30 "
                 }`}
-                onClick={() => setActiveIndex(index)}></div>
+                onClick={() => setActiveIndex(index)}
+              ></div>
             </div>
           ))}
         </div>
@@ -88,48 +90,49 @@ const TransformingSecure = () => {
         </div>
       </div>
 
-      <div className="container !max-w-[1140px] mt-8 md:mt-10 lg:mt-[60px]">
-        <div className="flex flex-row items-center justify-between flex-wrap">
-          <div className="w-full lg:w-[45%] min-h-[305px] lg:min-h-[470px]">
-            <Image
-              width={297}
-              height={182}
-              sizes="100vw"
-              alt="number img"
-              className={` ${
-                activeIndex === 0
-                  ? "max-lg:mx-auto max-w-[145px] md:max-w-[217px] -mb-2 lg:max-w-[281px] lg:h-[199px] w-full max-md:max-h-[110px] max-lg:max-h-[160px]"
-                  : "max-lg:mx-auto max-w-[145px] md:max-w-[217px] -mb-2 lg:max-w-[297px] w-full max-md:max-h-[110px] max-lg:max-h-[160px]"
-              } flex justify-center items-center`}
-              src={TAB_DATA_LIST[activeIndex].imgSmall}
-            />
-
-            <Heading className="max-w-[330px] md:max-w-[460px] mb-2.5 max-sm:max-w-[290px] !font-bold md:mb-4 !text-xl max-lg:mx-auto lg:text-start md:!text-custom-2xl">
-              {TAB_DATA_LIST[activeIndex].title}
-              {activeIndex === 0 && <span>apps</span>}
-            </Heading>
-            <Paragraph className="max-w-[580px] max-md:text-sm max-sm:mx-1 !leading-160 lg:max-w-[461px] max-lg:text-center max-lg:mx-auto">
-              {TAB_DATA_LIST[activeIndex].description}
-            </Paragraph>
-            {[1, 3].includes(activeIndex) &&
-              TAB_DATA_LIST[activeIndex].descriptionSecond && (
-                <Paragraph className="max-w-[580px] max-md:text-sm max-sm:mx-1 mt-4 !leading-160 lg:max-w-[461px] max-lg:text-center max-lg:mx-auto">
-                  {TAB_DATA_LIST[activeIndex].descriptionSecond}
+      <div className=" w-full mt-8 md:mt-10 lg:mt-[60px]">
+        <div className="flex overflow-x-auto max-w-[1140px] mx-auto gap-8">
+          {TAB_DATA_LIST.map((tab, index) => (
+           
+              <div
+                key={index}
+                className="flex max-lg:flex-col min-w-full max-w-[1140px] mx-auto min-h-[305px] lg:min-h-[470px]"
+              > <div className="">
+                <Image
+                  width={297}
+                  height={182}
+                  sizes="100vw"
+                  alt="number img"
+                  className="max-lg:mx-auto max-w-[145px] md:max-w-[217px] -mb-2 lg:max-w-[297px] w-full"
+                  src={tab.imgSmall}
+                />
+                <Heading className="max-w-[330px] md:max-w-[460px] mb-2.5 !font-bold md:mb-4 !text-xl max-lg:mx-auto lg:text-start md:!text-custom-2xl">
+                  {tab.title} {index === 0 && <span>apps</span>}
+                </Heading>
+                <Paragraph className="max-w-[580px] max-md:text-sm max-sm:mx-1 !leading-160 lg:max-w-[461px] max-lg:text-center max-lg:mx-auto">
+                  {tab.description}
                 </Paragraph>
-              )}
-          </div>
-          <div
-            className="w-full lg:w-[55%] mt-8 md:mt-10 lg:mt-0 max-w-[614px] border-tab-content relative overflow-hidden rounded-xl mx-auto"
-            style={{ aspectRatio: "16/11.15" }}>
-            <Image
-              width={614}
-              height={396}
-              alt="code img"
-              sizes="100vw"
-              className="max-lg:mx-auto flex shadow-tab max-w-[617px]  justify-center items-center absolute top-0 left-0 object-cover h-full w-full"
-              src={TAB_DATA_LIST[activeIndex].imgLarge}
-            />
-          </div>
+                {[1, 3].includes(index) && tab.descriptionSecond && (
+                  <Paragraph className="max-w-[580px] max-md:text-sm max-sm:mx-1 mt-4 !leading-160 lg:max-w-[461px] max-lg:text-center max-lg:mx-auto">
+                    {tab.descriptionSecond}
+                  </Paragraph>
+                )}  </div>
+                <div
+                  className="w-full lg:w-[55%] mt-8 md:mt-10 lg:mt-0 max-h-[396px] max-w-[614px] border-tab-content relative overflow-hidden rounded-xl mx-auto"
+                  style={{ aspectRatio: "16/11.15" }}
+                >
+                  <Image
+                    width={614}
+                    height={396}
+                    alt="code img"
+                    sizes="100vw"
+                    className="max-lg:mx-auto flex shadow-tab max-w-[617px] justify-center items-center absolute top-0 left-0 object-cover h-full w-full"
+                    src={tab.imgLarge}
+                  />
+                </div>
+              </div>
+          
+          ))}
         </div>
       </div>
     </div>
