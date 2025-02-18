@@ -20,6 +20,7 @@ export default {
         "off-blue": "#182646",
         "off-black": "#060606",
         "off-blue-100": "#407bff",
+        "off-blue-200": "#00B6FF",
       },
       fontSize: {
         "custom-xl": "64px",

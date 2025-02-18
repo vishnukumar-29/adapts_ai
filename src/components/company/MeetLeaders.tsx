@@ -1,0 +1,61 @@
+import React from "react";
+import Heading from "../common/Heading";
+import Icons from "../common/Icons";
+import Image from "next/image";
+import Cta from "../common/Cta";
+
+const MeetLeaders = () => {
+  return (
+    <div>
+      <div className="container">
+        <Heading className="text-white !font-bold mb-10">
+          Meet the <span> leaders</span>{" "}
+        </Heading>
+        <div className="flex gap-x-11 mb-[140px] items-center justify-center">
+          <div className="border-2 flex flex-col items-center w-[411px] max-w-full justify-center border-off-blue-200 p-7 rounded-xl bg-opacity-10 bg-off-blue-100">
+            <Image
+              className="max-md:w-48"
+              src={"/assets/images/webp/leader-founder.png"}
+              alt="founder"
+              height={151}
+              width={151}
+            />
+            <p className="text-center text-alabaster mt-6 text-lg font-bold !leading-150">
+              Vivek Sheel
+            </p>
+            <p className="text-center text-alabaster text-lg font-normal mb-3.5 !leading-150">
+              Vivek Sheel
+            </p>
+            <Icons
+              className="mx-auto flex items-center justify-center"
+              icon="linkdinMeet"
+            />
+          </div>
+          <div className="border-2  flex flex-col items-center w-[411px] max-w-full justify-center border-off-blue-200 p-7 rounded-xl bg-opacity-10 bg-off-blue-100">
+            <Image
+              className="max-md:w-48"
+              src={"/assets/images/webp/leader-founder.png"}
+              alt="founder"
+              height={151}
+              width={151}
+            />
+            <p className="text-center text-alabaster mt-6 text-lg font-bold !leading-150">
+              Vivek Sheel
+            </p>
+            <p className="text-center text-alabaster text-lg font-normal mb-3.5 !leading-150">
+              Vivek Sheel
+            </p>
+            <Icons
+              className="mx-auto flex items-center justify-center"
+              icon="linkdinMeet"
+            />
+          </div>
+        </div>
+        <Heading className="mb-10  text-alabaster">Let’s build AdaptsAI <br/> <span>together!</span> </Heading>
+        <Cta className="mx-auto flex justify-center items-center">Open Positions </Cta>
+      </div>
+    </div>
+  );
+};
+
+export default MeetLeaders;
