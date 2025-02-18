@@ -239,3 +239,18 @@ svg path {
 ::-webkit-scrollbar-thumb {
   @apply bg-main-linear;
 }
+
+@keyframes draw {
+  from {
+    stroke-dashoffset: 516.2769775390625px;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+svg .wave-1-form-animatete-draw-1 {
+  stroke-dasharray: 516.2769775390625px;
+  stroke-dashoffset: 516.2769775390625px;
+  animation: draw 3s linear infinite alternate;
+}

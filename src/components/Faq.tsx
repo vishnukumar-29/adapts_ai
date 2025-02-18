@@ -57,14 +57,13 @@ const Faq = () => {
                   }
                   aria-controls={`panel${index}-content`}
                   id={`panel${index}-header`}
-                  className="my-1 items-baseline"
-                >
+                  className="my-1 items-baseline">
                   <Typography className="montserrat !font-medium text-sm sm:text-base md:text-lg mb-0 text-alabaster text-start max-w-[93%]">
                     {data.question}
                   </Typography>
                 </AccordionSummary>
                 <AccordionDetails>
-                  <Typography className="!font-Poppins text-xs sm:text-sm max-sm:pe-8 md:text-base leading-160 max-w-[770px] text-nobel-grey">
+                  <Typography className="!font-Poppins text-xs sm:text-sm max-sm:pe-1 !md:text-base leading-160 max-w-[770px] text-nobel-grey">
                     {data.faqanswer}
                   </Typography>
                 </AccordionDetails>

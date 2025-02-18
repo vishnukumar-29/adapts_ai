@@ -50,9 +50,13 @@ const FastTrack = () => {
       <div className="bg-ellipse absolute start-[-25%] bottom-[-70%] md:bottom-[-4%] md:start-[-4%] z-30 rounded-full  blur-[140px] size-[200px]"></div>
       <div className="container max-w-[1140px] bg-[length:100%_100%] bg-track bg-no-repeat max-sm:!px-4 flex items-center py-[30px] sm:py-[72px] justify-center relative">
         <div className="absolute left-0 top-[4%] md:top-[34px]">
-          <Icons
+          {/* <Icons
             className="w-11 h-8 md:w-24 md:h-16 lg:w-[160px] lg:h-[115px]"
             icon="fastTrackLeftVector"
+          /> */}
+          <Icons
+            className="w-11 h-8 md:w-24 md:h-16 lg:w-[160px] lg:h-[115px]"
+            icon="formFirst"
           />
         </div>
         <div className="absolute right-0 bottom-[160px] md:bottom-[44px]">
@@ -88,7 +92,9 @@ const FastTrack = () => {
           </form>
 
           {error && (
-            <p className="text-red-500 text-sm mt-4 text-left">{error}</p>
+            <p className="text-red-500 text-sm mt-4 text-left absolute -bottom-2 left-1 z-50 translate-y-full">
+              {error}
+            </p>
           )}
         </div>
       </div>
