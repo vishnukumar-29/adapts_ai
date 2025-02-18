@@ -26,14 +26,15 @@ const TransformingSecure = () => {
   }, []);
   const width = percentages[activeIndex] || 0;
   return (
-    <div className="text-white pt-16 xl:pt-5 overflow-hidden relative ">
-      <Image
+    <div className="text-white pt-16 xl:pt-5 relative ">
+      {/* <Image
         width={199}
         height={199}
         alt="number img"
         className="absolute end-0 top-[-17%] pointer-events-none "
         src={"/assets/images/webp/tab-vactor.png"}
-      />
+      /> */}
+      <div className="size-[150px] rounded-full bg-button-linear absolute end-0 top-0 translate-x-1/2 blur-[100px] pointer-events-none"></div>
       <Heading className="max-w-[830px] px-5 text-center mx-auto mb-8 md:mb-12 lg:mb-[60px]">
         Transforming Secure, Modern <span>Development</span> with AdaptsAI
       </Heading>
@@ -48,9 +49,9 @@ const TransformingSecure = () => {
           {TAB_DATA_LIST.map((tab, index) => (
             <div key={index} className="flex items-center relative">
               <div
-                className={`p-3 rounded-md border border-off-blue size-12 md:size-[58px] flex justify-center items-center cursor-pointer transition-all duration-300 ease-in-out transform  ${
+                className={`before:pointer-events-none p-3 rounded-md border border-off-blue size-12 md:size-[58px] flex justify-center items-center cursor-pointer transition-all duration-300 ease-in-out transform  ${
                   activeIndex === index
-                    ? "before:absolute before:top-0 before:left-0 before:w-full before:h-full before:bg-button-linear-revert before:rounded-md "
+                    ? "before:absolute before:top-0 before:left-0 before:w-full before:h-full   before:bg-button-linear-revert before:rounded-md "
                     : "border-off-blue bg-[#0b0b0b] "
                 }`}
                 onClick={() => setActiveIndex(index)}>
@@ -81,33 +82,30 @@ const TransformingSecure = () => {
             </div>
           ))}
         </div>
-        {/* Progress Line */}
         <div className="w-full h-[2px] bg-[#343434] rounded-full mt-4 relative">
-          {/* <div
-            className="h-[2px] bg-[#407bff] rounded-full transition-all duration-300 ease-in-out"
-            style={{
-              width: `${width}%`,
-            }}
-          /> */}
-          <div className="h-[2px] bg-[#407bff] rounded-full transition-all duration-300 ease-in-out z-50 left-12 md:left-6 w-[49px] min-[1200px]:w-20 xl:w-[calc((100vw_-_1099px)/2)] 2xl:w-[calc((100vw_-_1090px)/2)] min-[1920px]:w-[calc((100vw_-_1140px)/2)]" />
+          <div className="h-[2px] bg-[#407bff] rounded-full transition-all duration-300 ease-in-out z-50 left-12 md:left-6 w-[49px] min-[1200px]:w-20 xl:w-[calc((100vw_-_1090px)/2)] " />
         </div>
       </div>
 
       <div className="container !max-w-[1140px] mt-8 md:mt-10 lg:mt-[60px]">
         <div className="flex flex-row items-center justify-between flex-wrap">
-          <div className="w-full lg:w-[45%] xl:w-1/2 min-h-[305px] sm:min-h-[470px]">
-            <Image
-              width={297}
-              height={182}
-              sizes="100vw"
-              alt="number img"
-              className={`${
-                activeIndex === 0
-                  ? "max-lg:mx-auto max-w-[145px] md:max-w-[217px] -mb-2 lg:max-w-[281px] lg:h-[199px] w-full max-md:max-h-[110px] max-lg:max-h-[160px]"
-                  : "max-lg:mx-auto max-w-[145px] md:max-w-[217px] -mb-2 lg:max-w-[297px] w-full max-md:max-h-[110px] max-lg:max-h-[160px]"
-              } flex justify-center items-center`}
-              src={TAB_DATA_LIST[activeIndex].imgSmall}
-            />
+          <div className="w-full lg:w-[45%] min-h-[305px] sm:min-h-[470px]">
+            <div
+              className="max-w-[297px] relative mx-auto"
+              style={{ aspectRatio: "16/10" }}>
+              <Image
+                width={297}
+                height={182}
+                sizes="100vw"
+                alt="number img"
+                className={`absolute ${
+                  activeIndex === 0
+                    ? "max-lg:mx-auto max-w-[145px] md:max-w-[217px] -mb-2 lg:max-w-[281px] lg:h-[199px] w-full max-md:max-h-[110px] max-lg:max-h-[160px]"
+                    : "max-lg:mx-auto max-w-[145px] md:max-w-[217px] -mb-2 lg:max-w-[297px] w-full max-md:max-h-[110px] max-lg:max-h-[160px]"
+                } flex justify-center items-center`}
+                src={TAB_DATA_LIST[activeIndex].imgSmall}
+              />
+            </div>
             <Heading className="max-w-[330px] md:max-w-[460px] mb-2.5 !font-bold md:mb-4 !text-xl max-lg:mx-auto lg:text-start md:!text-custom-2xl">
               {TAB_DATA_LIST[activeIndex].title}
               {activeIndex === 0 && <span>apps</span>}
@@ -123,8 +121,8 @@ const TransformingSecure = () => {
               )}
           </div>
           <div
-            className="w-full lg:w-1/2 mt-8 md:mt-10 lg:mt-0 max-w-[614px] border-tab-content relative overflow-hidden rounded-xl"
-            style={{ aspectRatio: "16/10" }}>
+            className="w-full lg:w-[55%] mt-8 md:mt-10 lg:mt-0 max-w-[614px] border-tab-content relative overflow-hidden rounded-xl mx-auto"
+            style={{ aspectRatio: "16/11.15" }}>
             <Image
               width={614}
               height={396}

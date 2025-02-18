@@ -22,7 +22,14 @@ const Faq = () => {
     };
 
   return (
-    <section className="py-24 md:py-[100px] lg:py-36 text-white">
+    <section className="py-24 md:py-[100px] lg:py-36 text-white relative ">
+       <Image
+            width={199}
+            height={199}
+            alt="number img"
+            className="absolute end-0 bottom-[-35%] md:hidden pointer-events-none "
+            src={"/assets/images/webp/tab-vactor.png"}
+          />
       <div className="xl:max-w-[1140px] mx-auto px-3 xl:px-0">
         <Heading>
           Frequently Asked <span>Questions</span>
@@ -57,7 +64,7 @@ const Faq = () => {
                   </Typography>
                 </AccordionSummary>
                 <AccordionDetails>
-                  <Typography className="!font-Poppins text-xs sm:text-sm !md:text-base leading-160 max-w-[770px] text-nobel-grey">
+                  <Typography className="!font-Poppins text-xs sm:text-sm max-sm:pe-8 !md:text-base leading-160 max-w-[770px] text-nobel-grey">
                     {data.faqanswer}
                   </Typography>
                 </AccordionDetails>

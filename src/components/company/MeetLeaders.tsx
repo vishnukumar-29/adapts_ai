@@ -7,7 +7,7 @@ import Link from "next/link";
 
 const MeetLeaders = () => {
   return (
-    <div className="relative">
+    <div className="relative pt-24 lg:pt-[140px]">
       <Image
         width={199}
         height={199}

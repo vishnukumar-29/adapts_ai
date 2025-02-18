@@ -23,12 +23,13 @@ export default {
         // add colors
         "off-sky-blue": "#22A2FF",
         "light-sky-blue": "#09101F",
-        "dark-purple":"#B446FF",
+        "dark-purple": "#B446FF",
         "off-blue-200": "#00B6FF",
         "off-blue-300": "#407BFF1A",
         "off-blue-400": "#407BFF3D",
         skyblue: "#00B6FF",
         "off-white": "#FAFAFA0A",
+        "light-pink": "#C540E8",
       },
       fontSize: {
         "custom-xl": "64px",
@@ -39,7 +40,7 @@ export default {
       },
       lineHeight: {
         121: "121%",
-        125:"125%",
+        125: "125%",
         150: "150%",
         160: "160%",
       },
@@ -61,6 +62,7 @@ export default {
         "price-rated": "linear-gradient(180deg, #0D0D0D 0%, #030403 100%)",
         ellipse: " linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
         footer: "url(/assets/images/webp/footer-bg.webp)",
+        "hero-bg": "url(/assets/images/webp/adapts-hero.webp)",
         track: "url(/assets/images/webp/track-bg.webp)",
         "main-linear":
           "linear-gradient(269.91deg, #DF2BFF -20.64%, #00B7FF 99.74%)",
@@ -74,11 +76,14 @@ export default {
           "linear-gradient(0deg, rgba(250, 250, 250, 0.16) 0%, rgba(250, 250, 250, 0.02) 51.5%, rgba(250, 250, 250, 0.16) 100%)",
         "heading-box-linear":
           " linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%), linear-gradient(269.91deg, #DF2BFF -20.64%, #00B7FF 99.74%)",
-        "architecture": "linear-gradient(90deg, #00B7FF 35.79%, #DF2BFF 64.82%)",
-        "hero-ellipse-top": "linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
-        "hero-ellipse-bottom": "linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
+        architecture: "linear-gradient(90deg, #00B7FF 35.79%, #DF2BFF 64.82%)",
+        "hero-ellipse-top":
+          "linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
+        "hero-ellipse-bottom":
+          "linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
         "pricing-hero": "url('/assets/images/webp/hero-bg.webp')",
-        "bootstrapper-hero": "url('/assets/images/bootstrapper/webp/bg-hero-bootstrapper.webp')",
+        "bootstrapper-hero":
+          "url('/assets/images/bootstrapper/webp/bg-hero-bootstrapper.webp')",
       },
       borderRadius: {
         32: "32px",
