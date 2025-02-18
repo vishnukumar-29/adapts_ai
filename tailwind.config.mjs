@@ -20,6 +20,10 @@ export default {
         "off-blue": "#182646",
         "off-black": "#060606",
         "off-blue-100": "#407bff",
+        "off-blue-200": "#407BFF1A",
+        "off-blue-300":"#407BFF3D",
+        skyblue: "#00B6FF",
+        "off-white":"#FAFAFA0A"
       },
       fontSize: {
         "custom-xl": "64px",
@@ -68,8 +72,7 @@ export default {
       boxShadow: {
         "shadow-scroll":
           "4px 0px 4px 0px #FFFFFF40 inset, -4px 0px 4px 0px #FFFFFF40 inset",
-          tab: "0px 4px 58.7px 0px #00DDFF26",
-
+        tab: "0px 4px 58.7px 0px #00DDFF26",
       },
     },
   },

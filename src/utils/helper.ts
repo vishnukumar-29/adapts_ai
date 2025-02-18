@@ -141,3 +141,38 @@ export const TAB_DATA_LIST = [
       "With AdaptsAI's advanced context awareness, maintenance becomes effortless—minimizing code ramp-up time, streamlining troubleshooting, and simplifying enhancements for maximum efficiency.",
   },
 ];
+// ===============================PRICING DATA===============================
+export const PRICING_DATA = [
+  {
+    icon: "/assets/images/pricing/svg/glove-onboarding.svg",
+    title:"White glove onboarding and migration"
+  },
+  {
+    icon: "/assets/images/pricing/svg/automated-pull-request.svg",
+    title:"Automated pull request generation"
+  },
+  {
+    icon: '/assets/images/pricing/svg/automated-migrations.svg',
+   title:"Automated migrations and modernizations"
+  },
+  {
+    icon: "/assets/images/pricing/svg/deployment-custom.svg",
+    title:"Deployment to custom CI/CD setups"
+  },
+  {
+    icon: "/assets/images/pricing/svg/connect-unlimited.svg",
+    title:"Connect unlimited private repos"
+  },
+  {
+    icon: "/assets/images/pricing/svg/enterprise-usage.svg",
+    title:"Enterprise usage metrics"
+  },
+  {
+    icon: "/assets/images/pricing/svg/support.svg",
+    title:"24x7 Support via email, phone"
+  },
+  {
+    icon: "/assets/images/pricing/svg/dedicated-icon.svg",
+    title:"Dedicated and secure cloud validation setup"
+  }
+]
