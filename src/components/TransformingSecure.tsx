@@ -90,22 +90,19 @@ const TransformingSecure = () => {
       <div className="container !max-w-[1140px] mt-8 md:mt-10 lg:mt-[60px]">
         <div className="flex flex-row items-center justify-between flex-wrap">
           <div className="w-full lg:w-[45%] min-h-[305px] sm:min-h-[470px]">
-            <div
-              className="max-w-[297px] relative mx-auto"
-              style={{ aspectRatio: "16/10" }}>
-              <Image
-                width={297}
-                height={182}
-                sizes="100vw"
-                alt="number img"
-                className={`absolute ${
-                  activeIndex === 0
-                    ? "max-lg:mx-auto max-w-[145px] md:max-w-[217px] -mb-2 lg:max-w-[281px] lg:h-[199px] w-full max-md:max-h-[110px] max-lg:max-h-[160px]"
-                    : "max-lg:mx-auto max-w-[145px] md:max-w-[217px] -mb-2 lg:max-w-[297px] w-full max-md:max-h-[110px] max-lg:max-h-[160px]"
-                } flex justify-center items-center`}
-                src={TAB_DATA_LIST[activeIndex].imgSmall}
-              />
-            </div>
+            <Image
+              width={297}
+              height={182}
+              sizes="100vw"
+              alt="number img"
+              className={` ${
+                activeIndex === 0
+                  ? "max-lg:mx-auto max-w-[145px] md:max-w-[217px] -mb-2 lg:max-w-[281px] lg:h-[199px] w-full max-md:max-h-[110px] max-lg:max-h-[160px]"
+                  : "max-lg:mx-auto max-w-[145px] md:max-w-[217px] -mb-2 lg:max-w-[297px] w-full max-md:max-h-[110px] max-lg:max-h-[160px]"
+              } flex justify-center items-center`}
+              src={TAB_DATA_LIST[activeIndex].imgSmall}
+            />
+
             <Heading className="max-w-[330px] md:max-w-[460px] mb-2.5 !font-bold md:mb-4 !text-xl max-lg:mx-auto lg:text-start md:!text-custom-2xl">
               {TAB_DATA_LIST[activeIndex].title}
               {activeIndex === 0 && <span>apps</span>}
