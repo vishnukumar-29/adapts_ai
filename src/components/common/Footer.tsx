@@ -42,13 +42,9 @@ const Footer = () => {
                   href={obj.link}
                   target="_blank"
                   aria-label="open-links"
-                  className="w-8 h-8 duration-300 border-[0.5px] border-light-black hover:border-orange bg-light-black flex justify-center items-center rounded-full
-      transition-all ease-in-out transform hover:scale-110"
+                  className="w-8 h-8 duration-300 border-[0.5px] border-light-black hover:border-orange bg-light-black hover:bg-black flex justify-center items-center rounded-full"
                 >
-                  <Icons
-                    icon={obj.icon}
-                    className="duration-300 ease-in-out group-hover:text-white"
-                  />
+                  <Icons icon={obj.icon} />
                 </Link>
               ))}
             </div>
@@ -64,7 +60,7 @@ const Footer = () => {
                 </h3>
                 {obj.linkList.map((data, index) => (
                   <Link
-                    className="mt-2 text-sm md:text-base text-mercury hover:text-off-blue-100 font-normal !leading-150 duration-300"
+                    className="mt-2 text-sm md:text-base text-grey font-normal !leading-150 duration-300 hover:text-orange"
                     key={index}
                     href={data.links || "#"}
                     {...(data.links &&

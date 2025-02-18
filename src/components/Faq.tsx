@@ -10,7 +10,9 @@ import AccordionSummary from "@mui/material/AccordionSummary";
 import AccordionDetails from "@mui/material/AccordionDetails";
 import Typography from "@mui/material/Typography";
 import FaqIcon from "./common/Icons";
-import { Add, Remove } from "@mui/icons-material";
+import Add from "@mui/icons-material/Add";
+import Remove from "@mui/icons-material/Remove";
+
 
 const Faq = () => {
   const [expanded, setExpanded] = useState<number | null>(null);

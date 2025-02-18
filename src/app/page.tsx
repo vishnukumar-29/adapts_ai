@@ -10,11 +10,13 @@ import React from "react";
 
 export default function Home() {
   return (
-    <div className="overflow-hidden">
-      <Navbar />
-      <Hero />
+    <div className="">
+      <div className="overflow-hidden">
+        <Navbar />
+        <Hero />
+      </div>
       <Teams />
-      <TransformingSecure /> 
+      <TransformingSecure />
       <FastTrack />
       <Faq />
       <Footer />

@@ -1,7 +1,5 @@
-import { Poppins } from "next/font/google";
-import "./globals.css";
 import { ReactNode } from "react"; // ✅ ReactNode import karein
-import React from "react";
+import "./globals.css";
 
 // ✅ Metadata ka type define karna optional hai
 export const metadata = {
