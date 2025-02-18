@@ -228,6 +228,7 @@ const Icons = ({
         </defs>
       </svg>
     ),
+    
   };
 
   return icon && iconsList[icon];
