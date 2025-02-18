@@ -13,7 +13,6 @@ import FaqIcon from "./common/Icons";
 import Add from "@mui/icons-material/Add";
 import Remove from "@mui/icons-material/Remove";
 
-
 const Faq = () => {
   const [expanded, setExpanded] = useState<number | null>(null);
 
@@ -35,7 +34,7 @@ const Faq = () => {
                 key={index}
                 expanded={expanded === index}
                 onChange={handleChange(index)}
-                className="mt-4 sm:mt-6 bg-night-black !rounded-[12px] min-h-[56px]"
+                className="mt-4 sm:mt-6 !bg-night-black !rounded-[12px] min-h-[56px]"
               >
                 <AccordionSummary
                   expandIcon={
