@@ -33,7 +33,7 @@ const Hero = () => {
           <Badge className="max-w-[119px] sm:max-w-[157px]">
             modernization
           </Badge>
-          <h1 className=" montserrat font-semibold max-md:text-[clamp(32px,8.33333333333vw,64px)] md:text-5xl md:px-16 lg:px-0 lg:text-custom-xl text-center leading-121 my-4">
+          <h1 className=" montserrat font-semibold text-[32px] min-[540px]:text-[40px] md:text-5xl md:px-16 lg:px-0 lg:text-custom-xl text-center leading-121 my-4">
             Reduce Your App
             <span className="text-gradient inline-block pl-2 pe-2 max-sm:my-1 sm:pe-1 border-gradient-heading mx-0.5 relative">
               <Icons
