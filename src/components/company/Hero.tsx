@@ -1,6 +1,4 @@
 import React from 'react'
-import Cta from '../common/Cta'
-import Paragraph from '../common/Paragraph'
 import Icons from '../common/Icons'
 import Image from 'next/image'
 
@@ -33,7 +31,6 @@ const Hero = () => {
           </span>
           </h1>
          <p className='max-w-[666px] text-alabaster text-opacity-90 text-base md:text-xl !leading-normal text-center mx-auto font-normal'><span className='text-light-pink font-bold'> Our Mission:</span> Empower organizations to accelerate innovation by automating maintenance and modernization of existing systems.</p>
-          <Cta className='!mx-auto flex !mt-6 md:!mt-8 !h-[49px] md:!h-[52px]'>Contact Us</Cta>
             </div>
             </div>
   )
