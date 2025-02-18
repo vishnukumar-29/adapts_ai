@@ -22,7 +22,7 @@ const Faq = () => {
     };
 
   return (
-    <section className="py-24 md:py-[100px] lg:py-36 text-white relative ">
+    <section className="py-[100px] md:py-[100px] lg:py-36 text-white relative ">
       <Image
         width={199}
         height={199}

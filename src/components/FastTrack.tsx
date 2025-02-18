@@ -47,7 +47,7 @@ const FastTrack = () => {
         className="absolute end-0 top-[-57%] pointer-events-none md:hidden "
         src={"/assets/images/webp/tab-vactor.png"}
       />
-      <div className="bg-ellipse absolute start-[-25%] bottom-[-70%] md:bottom-[-4%] md:start-[-4%] z-30 rounded-full  blur-[140px] size-[200px]"></div>
+      <div className="bg-ellipse absolute start-[-25%] bottom-[-70%] md:bottom-[-4%] md:start-[-8%] z-30 rounded-full  blur-[100px] max-md:blur-[150px] size-[200px]"></div>
       <div className="container max-w-[1140px] bg-[length:100%_100%] bg-track bg-no-repeat max-sm:!px-4 flex items-center py-[30px] sm:py-[72px] justify-center relative">
         <div className="absolute left-0 top-[4%] md:top-[34px]">
           {/* <Icons
@@ -60,16 +60,12 @@ const FastTrack = () => {
           />
         </div>
         <div className="absolute right-0 bottom-[160px] md:bottom-[44px]">
-          {/* <Icons
-            className="w-11 h-8 md:w-24 md:h-16 lg:w-[160px] lg:h-[115px]"
-            icon="fastTrackRighttVector"
-          /> */}
           <Icons
             className="w-11 h-8 md:w-24 md:h-16 lg:w-[160px] lg:h-[115px]"
-            icon="formFirst"
+            icon="fastTrackRighttVector"
           />
         </div>
-        <div className="text-center relative">
+        <div className="text-center">
           <Heading className="text-white">
             Fast-track Your <br />
             Modernization Plans
@@ -81,26 +77,29 @@ const FastTrack = () => {
 
           <form
             onSubmit={handleSubmit}
-            className="md:mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
-            <input
-              type="email"
-              placeholder="you@example.com"
-              value={email}
-              onChange={handleEmailChange}
-              className="px-4 py-[13px] w-full sm:w-2/3 bg-baltic-sea placeholder-white border-white border max-sm:text-sm max-sm:placeholder:text-center max-sm:placeholder:!text-sm text-white rounded-md focus:outline-none"
-            />
+            className="md:mt-10 mt-8 flex flex-col sm:flex-row items-start justify-center gap-4 sm:gap-6"
+          >
+            <div className="relative w-full sm:w-2/3">
+              <input
+                type="email"
+                placeholder="you@example.com"
+                value={email}
+                onChange={handleEmailChange}
+                className="px-4 py-[13px] w-full bg-baltic-sea placeholder-white border-white border max-sm:text-sm max-sm:placeholder:text-center max-sm:placeholder:!text-sm text-white rounded-md focus:outline-none"
+              />
+              {error && (
+                <p className="text-red-500 text-sm mt-4 text-left absolute -bottom-1 left-1 z-50 translate-y-full">
+                  {error}
+                </p>
+              )}
+            </div>
             <Cta
               type="submit"
-              className="w-full max-sm:!text-sm sm:w-[194px] !border-x-0">
+              className="w-full max-sm:mt-4 text-nowrap max-sm:!text-sm sm:w-[194px]"
+            >
               Book A Demo!
             </Cta>
           </form>
-
-          {error && (
-            <p className="text-red-500 text-sm mt-4 text-left absolute -bottom-2 left-1 z-50 translate-y-full">
-              {error}
-            </p>
-          )}
         </div>
       </div>
     </div>
