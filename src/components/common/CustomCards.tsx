@@ -2,14 +2,22 @@ import Image from "next/image";
 import React from "react";
 import Paragraph from "./Paragraph";
 import Heading from "./Heading";
-import { BOOTSTRAPPER_CARD_DATA } from "@/utils/helper";
+interface CardData {
+  title: string;
+  gradientTitle?: string;
+  about: string;
+  image: string;
+}
+interface CustomCardsProps {
+  data: CardData[];
+}
 
-const CustomCards = () => {
+const CustomCards: React.FC<CustomCardsProps> = ({ data }) => {
   return (
-    <div className="xl:pt-[140px] md:pt-[120px] pt-[100px]">
+    <div className="xl:pt-[140px] md:pt-[120px] pt-[100px] z-30 relative !overflow-hidden">
       <div className="container !max-w-[1138px]">
         <div className="flex flex-col xl:gap-[140px] lg:gap-[120px] md:gap-20 sm:gap-16 gap-12">
-          {BOOTSTRAPPER_CARD_DATA.map((obj, index) => (
+          {data.map((obj, index) => (
             <div
               key={index}
               className={`flex flex-row items-center justify-between flex-wrap lg:gap-0 md:gap-12 sm:gap-10 gap-8 ${
@@ -48,6 +56,7 @@ const CustomCards = () => {
           ))}
         </div>
       </div>
+      <div className="w-[69px] blur-[110px] h-[199px] bg-button-linear-revert absolute top-[35%] z-10 right-0 pointer-events-none"></div>
     </div>
   );
 };

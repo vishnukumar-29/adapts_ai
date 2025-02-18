@@ -14,8 +14,8 @@ export default function Home() {
         <Navbar />
         <Hero />
       </div>
-      {/* <Cards /> */}
-      <CustomCards/>
+      <Cards />
+      {/* <CustomCards/> */}
       <FastTrack />
       <Faq />
       <Footer />
