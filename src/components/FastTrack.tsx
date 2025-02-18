@@ -77,25 +77,28 @@ const FastTrack = () => {
 
           <form
             onSubmit={handleSubmit}
-            className="md:mt-10 mt-8 flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6"
+            className="md:mt-10 mt-8 flex flex-col sm:flex-row items-start justify-center gap-4 sm:gap-6"
           >
-            <input
-              type="email"
-              placeholder="you@example.com"
-              value={email}
-              onChange={handleEmailChange}
-              className="px-4 py-[13px] w-full sm:w-2/3 bg-baltic-sea placeholder-white border-white border max-sm:text-sm max-sm:placeholder:text-center max-sm:placeholder:!text-sm text-white rounded-md focus:outline-none"
-            />
-            <Cta type="submit" className="w-full max-sm:!text-sm sm:w-[194px]">
+            <div className="relative w-full sm:w-2/3">
+              <input
+                type="email"
+                placeholder="you@example.com"
+                value={email}
+                onChange={handleEmailChange}
+                className="px-4 py-[13px] w-full bg-baltic-sea placeholder-white border-white border max-sm:text-sm max-sm:placeholder:text-center max-sm:placeholder:!text-sm text-white rounded-md focus:outline-none"
+              />
+               {error && (
+            <p className="text-red-500 text-sm mt-4 text-left absolute -bottom-1 left-1 z-50 translate-y-full">
+              {error}
+            </p>
+          )}
+            </div>
+            <Cta type="submit" className="w-full max-sm:mt-4 text-nowrap max-sm:!text-sm sm:w-[194px]">
               Book A Demo!
             </Cta>
           </form>
 
-          {error && (
-            <p className="text-red-500 text-sm mt-4 text-left absolute -bottom-2 left-1 z-50 translate-y-full">
-              {error}
-            </p>
-          )}
+         
         </div>
       </div>
     </div>
