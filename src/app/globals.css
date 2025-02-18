@@ -10,7 +10,9 @@ body {
   background-color: #010101;
   font-family: "Poppins", serif;
 }
-
+svg path {
+  @apply transition-all duration-300 ease-linear;
+}
 .montserrat {
   font-family: "Montserrat", serif;
 }
@@ -53,6 +55,18 @@ body {
   z-index: -1;
   pointer-events: none;
   @apply border-gradient-white absolute inset-0 bg-heading-box-linear bg-origin-border z-10;
+}
+.border-tab-content:after {
+  content: "";
+  position: absolute;
+  border: 1.5px solid transparent;
+  -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+  z-index: -1;
+  pointer-events: none;
+  @apply border-gradient-white absolute inset-0 bg-[linear-gradient(53.31deg,#DF2BFF_0.17%,#00B7FF_75.1%)] bg-origin-border z-10 rounded-xl;
 }
 
 .slide_container {
@@ -199,4 +213,10 @@ body {
   .css-yfrx4k-MuiAccordionSummary-content {
     margin: 16px 0px 0px 0px !important;
   }
+}
+.MuiSvgIcon-root path {
+  fill: #3198ff !important;
+}
+.group-button.v-outline:hover svg path {
+  fill: #df2bfe;
 }
