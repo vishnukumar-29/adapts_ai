@@ -52,10 +52,11 @@ const TransformingSecure = () => {
             <div key={index} className="flex items-center relative">
               <div
                 className={`p-3 rounded-md border border-off-blue size-12 md:size-[58px] flex justify-center items-center cursor-pointer transition-all duration-300 ease-in-out transform  ${
-                  activeIndex === index ? "before:absolute before:top-0 before:left-0 before:w-full before:h-full before:bg-button-linear-revert before:rounded-md " : "border-off-blue bg-[#0b0b0b] "
+                  activeIndex === index
+                    ? "before:absolute before:top-0 before:left-0 before:w-full before:h-full before:bg-button-linear-revert before:rounded-md "
+                    : "border-off-blue bg-[#0b0b0b] "
                 }`}
-                onClick={() => setActiveIndex(index)}
-              >
+                onClick={() => setActiveIndex(index)}>
                 <Icons
                   className="relative z-[200]"
                   icon={tab.icon}
@@ -72,13 +73,14 @@ const TransformingSecure = () => {
                 />
               </div>
               <div
-                className={`size-3 start-[40%] rounded-full absolute bottom-[-47%] md:bottom-[-40%] transition-all duration-300 ease-in-out ${
+                className={`size-3 start-[40%] rounded-full absolute bottom-[-47%] md:bottom-[-40%]  transition-all duration-500 ease-linear ${
+                  activeIndex > index && " !opacity-0 "
+                } ${
                   activeIndex === index
                     ? "before:absolute before:top-0 before:left-0 before:w-full before:h-full before:bg-button-linear-revert before:rounded-full before:z-20 before:transition-all before:duration-300 before:ease-linear"
                     : "border-[#212121] border bg-off-black z-30 "
                 }`}
-                onClick={() => setActiveIndex(index)}
-              ></div>
+                onClick={() => setActiveIndex(index)}></div>
             </div>
           ))}
         </div>
