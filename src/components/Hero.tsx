@@ -107,7 +107,7 @@ const Hero = () => {
             {HERO_CARD_LIST.map((obj, index) => (
               <div
                 key={`${index}`}
-                className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 mt-1">
+                className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 xl:mt-[1px]">
                 <GradientCard className="h-full flex items-center justify-center bg-[#407BFF1A]">
                   {obj}
                 </GradientCard>
