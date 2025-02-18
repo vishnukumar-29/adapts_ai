@@ -64,7 +64,7 @@ const Faq = () => {
                   </Typography>
                 </AccordionSummary>
                 <AccordionDetails>
-                  <Typography className="!font-Poppins text-xs sm:text-sm max-sm:pe-8 !md:text-base leading-160 max-w-[770px] text-nobel-grey">
+                  <Typography className="!font-Poppins text-xs sm:text-sm max-sm:pe-8 md:text-base leading-160 max-w-[770px] text-nobel-grey">
                     {data.faqanswer}
                   </Typography>
                 </AccordionDetails>
