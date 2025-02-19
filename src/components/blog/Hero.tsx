@@ -6,11 +6,18 @@ const Hero = () => {
   return (
     <div className="pt-[50px] pb-24 sm:pb-[136px] relative">
       <Image
-        width={146}
-        height={624}
-        src="/assets/images/pricing/webp/gradient-left-layer.webp"
+        width={646}
+        height={240}
+        src="/assets/images/blog/webp/left-blog-ellipse.webp"
         alt="gradient-left-layer"
-        className="max-w-[146px] w-full h-[624px] z-10 pointer-events-none rotate-[60deg] right-0 absolute -top-[70%]"
+        className="z-10 pointer-events-none left-[-10%] absolute -top-[80%]"
+      />
+       <Image
+        width={646}
+        height={240}
+        src="/assets/images/blog/webp/right-blog-ellipse.webp"
+        alt="gradient-left-layer"
+        className="z-10 pointer-events-none right-[-5%] absolute -top-[80%]"
       />
       <div className="container xl:max-w-[1180px] mx-auto">
         <h1 className="text-white montserrat font-semibold text-custom-2xl md:text-custom-xl text-center leading-121 mb-4">
