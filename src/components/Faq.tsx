@@ -12,7 +12,6 @@ import Typography from "@mui/material/Typography";
 import Add from "@mui/icons-material/Add";
 import Remove from "@mui/icons-material/Remove";
 
-
 const Faq = () => {
   const [expanded, setExpanded] = useState<number | null>(0);
 
@@ -41,29 +40,28 @@ const Faq = () => {
                 key={index}
                 expanded={expanded === index}
                 onChange={handleChange(index)}
-                className="mt-4 sm:mt-0 !bg-night-black !rounded-[12px] min-h-[56px]"
-              >
+                className="!mt-4 sm:!mt-0 !bg-night-black !rounded-[12px] !min-h-[56px]">
                 <AccordionSummary
                   expandIcon={
                     expanded === index ? (
-                      <span className="fill-white bg-gradient-to-r from-[#DF2BFF] to-[#00B7FF] bg-clip-text">
+                      <span className="!fill-white !bg-gradient-to-r !from-[#DF2BFF] !to-[#00B7FF] !bg-clip-text">
                         <Remove />
                       </span>
                     ) : (
-                      <span className="bg-gradient-to-r from-[#DF2BFF] to-[#00B7FF] bg-clip-text">
+                      <span className="!bg-gradient-to-r !from-[#DF2BFF] !to-[#00B7FF] !bg-clip-text">
                         <Add />
                       </span>
                     )
                   }
                   aria-controls={`panel${index}-content`}
                   id={`panel${index}-header`}
-                  className="my-1 items-baseline">
-                  <Typography className="montserrat !font-medium text-sm sm:text-base md:text-lg mb-0 text-alabaster text-start max-w-[93%]">
+                  className="!my-1 !items-baseline">
+                  <Typography className="!montserrat !font-medium !text-sm sm:!text-base md:!text-lg !mb-0 !text-alabaster !text-start !max-w-[93%]">
                     {data.question}
                   </Typography>
                 </AccordionSummary>
                 <AccordionDetails>
-                  <Typography className="!font-Poppins text-xs sm:text-sm max-sm:pe-1 !md:text-base leading-160 max-w-[770px] text-nobel-grey">
+                  <Typography className="!font-Poppins !text-xs sm:!text-sm !max-sm:pe-1 !md:text-base !leading-160 !max-w-[770px] !text-nobel-grey">
                     {data.faqanswer}
                   </Typography>
                 </AccordionDetails>
