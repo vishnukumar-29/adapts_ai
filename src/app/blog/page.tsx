@@ -1,3 +1,5 @@
+import BlogCards from "@/components/blog/BlogCards";
+import Featured from "@/components/blog/Featured";
 import Hero from "@/components/blog/Hero";
 import Footer from "@/components/common/Footer";
 import Navbar from "@/components/common/Navbar";
@@ -10,6 +12,8 @@ export default function Home() {
       <div className="overflow-hidden">
         <Navbar />
         <Hero />
+        <Featured />
+        <BlogCards/>
       </div>
       <FastTrack />
       <Faq />

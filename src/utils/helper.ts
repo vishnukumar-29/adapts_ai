@@ -243,3 +243,49 @@ export const BOOTSTRAPPER_CARD_DATA = [
     image : "/assets/images/bootstrapper/webp/software.webp",
   }
 ]
+
+// ======================== BLOG CARD DATA ============================
+export const BLOGS_CARDS_DATA_LIST = [
+  {
+    images: "/assets/images/blog/webp/blog-card-img-1.webp",
+    title: "How to submit request using DevCopilot",
+    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
+    authorName: "Vivek Sheel",
+    date:"September 20, 2024 "
+  },
+   {
+    images: "/assets/images/blog/webp/blog-card-img-2.webp",
+    title: "How to submit request using DevCopilot",
+    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
+    authorName: "Vivek Sheel",
+    date:"September 20, 2024 "
+  },
+    {
+    images: "/assets/images/blog/webp/blog-card-img-3.webp",
+    title: "How to submit request using DevCopilot",
+    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
+    authorName: "Vivek Sheel",
+    date:"September 20, 2024 "
+  },
+     {
+    images: "/assets/images/blog/webp/blog-card-img-1.webp",
+    title: "How to submit request using DevCopilot",
+    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
+    authorName: "Vivek Sheel",
+    date:"September 20, 2024 "
+  },
+      {
+    images: "/assets/images/blog/webp/blog-card-img-1.webp",
+    title: "How to submit request using DevCopilot",
+    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
+    authorName: "Vivek Sheel",
+    date:"September 20, 2024 "
+  },
+       {
+    images: "/assets/images/blog/webp/blog-card-img-1.webp",
+    title: "How to submit request using DevCopilot",
+    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
+    authorName: "Vivek Sheel",
+    date:"September 20, 2024 "
+  }
+]
