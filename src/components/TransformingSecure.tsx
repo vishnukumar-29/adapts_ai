@@ -167,7 +167,7 @@ const TransformingSecure = () => {
       <Heading className="max-w-[830px] px-5 text-center mx-auto mb-8 md:mb-12 lg:mb-[60px]">
         Transforming Secure, Modern <span>Development</span> with AdaptsAI
       </Heading>
-      <div className="parent-scroll max-md:overflow-hidden">
+      <div className="parent-scroll max-md:overflow-hidden min-h-screen">
         <div className="flex flex-col items-center justify-between max-sm:overflow-hidden">
           <div
             className={`flex w-full justify-between max-md:ps-5 px-5 xl:px-0 items-center max-w-[1140px] mx-auto relative max-sm:min-w-[500px] max-sm:overflow-visible max-sm:h-16 transition-all duration-300 ease-linear z-50 ${
@@ -175,9 +175,6 @@ const TransformingSecure = () => {
             }`}>
             <div
               className={`h-[2px] max-sm:-translate-y-2 bg-[#407bff] rounded-full absolute bottom-[calc(0%_-_18px)] z-50 left-12 md:left-6 gradient-line`}
-              // style={{
-              //   width: `calc(${width}% - 46px)`,
-              // }}
             />
             {TAB_DATA_LIST.map((tab, index) => (
               <div
