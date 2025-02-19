@@ -38,8 +38,8 @@ const Hero = () => {
 
         {/* table */}
 
-        <div className="flex lg:flex-row flex-col gap-24 md:gap-[90px] lg:gap-16 xl:gap-20 items-center justify-between">
-          <div className="relative z-30 border-gradient-color h-full py-5 px-8 lg:px-3.5 bg-light-sky-blue after:!rounded-[99px] rounded-full after:border-2">
+        <div className="flex lg:flex-row flex-col gap-24  xl:mb-[122px] md:gap-[90px] lg:gap-16 xl:gap-20 items-center justify-between">
+          <div className="relative z-30 border-gradient-color h-full py-5 px-8 lg:px-3.5 bg-off-blue-500 after:!rounded-[99px] rounded-full after:border-2">
             <div className="flex lg:flex-col flex-row gap-2">
             <Image
               src="/assets/images/webp/hero-logo.webp"
@@ -76,7 +76,7 @@ const Hero = () => {
                   target="blank"
                   href={data.url}
                   key={index}
-                  className="border-[1.08px] group bg-light-sky-blue border-off-sky-blue rounded-full w-[46px] h-[46px] flex justify-center items-center"
+                  className="border-[1.08px] group bg-off-blue-300 border-dark-purple rounded-full w-[46px] h-[46px] flex justify-center items-center"
                 >
                   <Image
                     src={data.icon}
@@ -114,7 +114,7 @@ const Hero = () => {
             {HERO_ARCHITECTURE_DATA_LIST.map((data, index) => (
               <div
                 key={index}
-                className="border-2 relative z-30 px-1 max-w-[255px] flex-col w-full flex justify-center items-center min-h-[76px] border-off-sky-blue rounded-full bg-light-sky-blue"
+                className="border-2 relative z-30 px-1 max-w-[255px] flex-col w-full flex justify-center items-center min-h-[76px] border-off-sky-blue rounded-full bg-off-blue-500"
               >
                 <Paragraph className="!font-semibold max-md:!text-sm text-nowrap">
                   {data.title}
@@ -125,7 +125,7 @@ const Hero = () => {
               </div>
             ))}
           </div>
-          <div className="relative z-20 border-gradient-color bg-light-sky-blue after:!rounded-[99px] after:border-2 max-w-[200px] lg:max-w-[121px] h-[61px] text-center flex justify-center items-center w-full rounded-full">
+          <div className="relative z-20 border-gradient-color bg-off-blue-500 after:!rounded-[99px] after:border-2 max-w-[200px] lg:max-w-[121px] h-[61px] text-center flex justify-center items-center w-full rounded-full">
             <Image
               src="/assets/images/webp/hero-logo.webp"
               alt="circle"
@@ -176,7 +176,7 @@ const Hero = () => {
             {HERO_GIT_DATA_LIST.map((data, index) => (
               <div
                 key={index}
-                className="border-2 border-dark-purple rounded-full max-w-[255px] flex-col w-full flex justify-center items-center min-h-[76px] bg-light-sky-blue"
+                className="border-2 border-dark-purple rounded-full max-w-[255px] flex-col w-full flex justify-center items-center min-h-[76px] bg-off-blue-500"
               >
                 <Paragraph className="!font-semibold">{data}</Paragraph>
                 <Image
@@ -189,14 +189,14 @@ const Hero = () => {
               </div>
             ))}
           </div>
-          <div className="relative z-30 border-gradient-color h-full py-5 px-8 lg:px-3.5 bg-light-sky-blue after:!rounded-[99px] rounded-full after:border-2">
+          <div className="relative z-30 border-gradient-color h-full py-5 px-8 lg:px-3.5 bg-off-blue-500 after:!rounded-[99px] rounded-full after:border-2">
             <div className="flex lg:flex-col flex-row gap-2">
               {HERO_SOCIAL_DATA_LIST.map((data, index) => (
                 <Link
                   target="blank"
                   href={data.url}
                   key={index}
-                  className="border-[1.08px] group bg-light-sky-blue border-off-sky-blue rounded-full w-[46px] h-[46px] flex justify-center items-center"
+                  className="border-[1.08px] group bg-off-blue-300 border-dark-purple rounded-full w-[46px] h-[46px] flex justify-center items-center"
                 >
                   <Image
                     src={data.icon}
