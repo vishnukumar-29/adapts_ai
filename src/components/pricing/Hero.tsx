@@ -1,5 +1,4 @@
 import React from "react";
-import Icons from "../common/Icons";
 import Paragraph from "../common/Paragraph";
 import Cta from "../common/Cta";
 import Image from "next/image";

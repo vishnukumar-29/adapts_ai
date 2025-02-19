@@ -1,6 +1,6 @@
+import React from "react";
 import { PRICING_DATA } from "@/utils/helper";
 import Image from "next/image";
-import React from "react";
 
 const AdaptsPricing = () => {
   return (
