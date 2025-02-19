@@ -14,7 +14,7 @@ interface CustomCardsProps {
 
 const CustomCards: React.FC<CustomCardsProps> = ({ data }) => {
   return (
-    <div className="xl:pt-[140px] md:pt-[120px] pt-[100px] z-30 relative !overflow-hidden">
+    <div className="z-30 relative !overflow-hidden">
       <div className="container !max-w-[1138px]">
         <div className="flex flex-col xl:gap-[140px] lg:gap-[120px] md:gap-20 sm:gap-16 gap-12">
           {data.map((obj, index) => (

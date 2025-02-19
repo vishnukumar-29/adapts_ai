@@ -11,19 +11,19 @@ const Hero = () => {
         height={624}
         src="/assets/images/pricing/webp/gradient-left-layer.webp"
         alt="gradient-left-layer"
-        className="max-w-[146px] w-full h-[624px] z-10 pointer-events-none rotate-[60deg] right-0 absolute -top-[70%]"
+        className="max-w-[146px] w-full h-[624px] z-10 pointer-events-none rotate-[60deg] right-0 absolute -top-[150%] md:-top-[70%]"
       />
       <Image
         width={146}
         height={624}
         src="/assets/images/pricing/webp/gradient-right-layer.webp"
         alt="gradient-left-layer"
-        className="max-w-[146px] w-full h-[624px] z-10 pointer-events-none -rotate-[60deg] left-0 absolute -top-[70%]"
+        className="max-w-[146px] w-full h-[624px] z-10 pointer-events-none -rotate-[60deg] left-0 absolute -top-[150%] md:-top-[70%]"
       />
       <div className="container max-w-[1164px] mx-auto">
         <h1 className="text-white montserrat font-semibold text-custom-2xl md:text-custom-xl text-center leading-121">
           Adapting AI to Meet
-          <span className="text-gradient inline-block pl-2 pe-2 max-sm:my-1 sm:pe-1 border-gradient-heading relative">
+          <span className="text-gradient mx-auto !w-fit block pl-2 pe-2 max-sm:my-1 sm:pe-1 border-gradient-heading relative">
             <Icons
               className="absolute z-50 top-0 left-0 -translate-y-1/2 -translate-x-1/2"
               icon="headingBoxElapses"
