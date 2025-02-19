@@ -14,11 +14,7 @@ export default function Home() {
         <Navbar />
         <Hero/>
       </div>
-      <div >
-          <Heading className="text-white mt-20">Coming <span>Soon....</span></Heading>
-
-        </div>
-      {/* <MeetLeaders /> */}
+      <MeetLeaders />
       <FastTrack/>
       <Faq />
       <Footer />

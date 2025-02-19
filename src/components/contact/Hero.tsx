@@ -5,7 +5,7 @@ import Paragraph from '../common/Paragraph'
 
 const Hero = () => {
   return (
-    <div className="pt-[60px] pb-[126px] relative z-10">
+    <div className="pt-[60px] lg:pb-[126px] relative z-10">
       <Image
         width={146}
         height={624}
