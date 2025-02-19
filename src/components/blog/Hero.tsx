@@ -25,7 +25,7 @@ const Hero = () => {
          <PrimaryHeading className="my-4">
              The AdaptsAI  <HeadingBox>Blog</HeadingBox>
           </PrimaryHeading>
-        <Paragraph className="!text-center text-base md:!text-xl !leading-normal">
+        <Paragraph className="!text-center text-base md:!text-xl md:!leading-normal">
           Our latest news, announcements, technology best practices, and more!
         </Paragraph>
       </div>

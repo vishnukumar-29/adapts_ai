@@ -73,7 +73,7 @@ export default {
         "hero-mobile": "url(/assets/images/webp/hero-mobilr-bg.webp)",
         track: "url(/assets/images/webp/track-bg.webp)",
         "main-linear":
-          "linear-gradient(269.91deg, #DF2BFF -20.64%, #00B7FF 99.74%)",
+          "linear-gradient(269.91deg, #00B7FF -20.64%, #DF2BFF 99.74%)",
         "button-linear-revert":
           "linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
         "button-linear":

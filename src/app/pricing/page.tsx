@@ -7,14 +7,11 @@ import React from "react";
 
 const page = () => {
   return (
-    <div>
-      <div className="overflow-hidden bg-pricing-hero bg-center bg-cover bg-no-repeat">
-        <Navbar />
+    <div className="overflow-hidden">
+      <div className="bg-pricing-hero bg-center bg-cover bg-no-repeat">
         <Hero />
       </div>
       <AdaptsPricing />
-      <Faq />
-      <Footer />
     </div>
   );
 };
