@@ -3,6 +3,7 @@ import React from 'react'
 import Paragraph from '../common/Paragraph'
 import { BLOGS_CARDS_DATA_LIST } from '@/utils/helper'
 import Cta from '../common/Cta'
+import Heading from '../common/Heading'
 
 const BlogCards = () => {
   return (
@@ -23,8 +24,13 @@ const BlogCards = () => {
         ))}
       </div>
        <div className='flex justify-center'>
-         <Cta className='!max-w-[150px] mt-8'>View More</Cta>
-       </div>
+         <Cta className='!max-w-[160px] mt-8'>View More</Cta>
+      </div>
+      {/* ====== NEWSLETTER ======= */}
+     <Heading className="mt-[140px] mb-[42px] text-alabaster">
+        Let’s build AdaptsAI <br /> <span>together!</span>{" "}
+      </Heading>
+      
     </div>
   )
 }
