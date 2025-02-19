@@ -12,12 +12,13 @@ export default function Home() {
     <div className="">
       <div className="overflow-hidden">
         <Navbar />
-        <Hero/>
-      </div>
-      <MeetLeaders />
-      <FastTrack/>
-      <Faq />
-      <Footer />
+        <Hero />
+
+        <MeetLeaders />
+        <FastTrack />
+        <Faq />
+        <Footer />
+      </div>{" "}
     </div>
   );
 }

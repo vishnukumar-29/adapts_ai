@@ -109,7 +109,7 @@ const TransformingSecure = () => {
             scrollTrigger: {
               trigger: ".parent-scroll",
               start: "top 2%",
-              end: "600% top",
+              end: "400% top",
               scrub: true,
               pin: true,
               pinSpacing: true,

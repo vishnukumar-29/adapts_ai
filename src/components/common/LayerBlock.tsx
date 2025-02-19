@@ -16,7 +16,9 @@ const LayerBlock: React.FC<LayerBlockProps> = ({
       className={`${className} fixed top-0 left-0 h-full w-full bg-black/10 backdrop-blur-sm transition-all duration-300 ease-linear
              ${!trigger && "!pointer-events-none !opacity-0"}
            `}
-      onClick={() => onClick}
+      onClick={() => {
+        onClick();
+      }}
     />
   );
 };
