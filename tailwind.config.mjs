@@ -31,6 +31,9 @@ export default {
         "dark-black": "#060606",
         "off-white": "#FAFAFA0A",
         "light-pink": "#C540E8",
+        "off-white-100": "#FFFFFF0F",
+        "off-white-200": "#FFFFFF1A",
+        red: "#C00F0C",
       },
       fontSize: {
         "custom-xl": "64px",
@@ -42,11 +45,13 @@ export default {
       lineHeight: {
         121: "121%",
         125: "125%",
+        140: "140%",
         150: "150%",
         160: "160%",
       },
       screens: {
         "custom-xs": "425px",
+        "custom-lg": "992px",
       },
       container: {
         padding: {
@@ -58,6 +63,7 @@ export default {
       },
       fontFamily: {
         Poppins: ["Poppins", "sans-serif"],
+        Inter: ["Inter", "serif"],
       },
       backgroundImage: {
         "price-rated": "linear-gradient(180deg, #0D0D0D 0%, #030403 100%)",
@@ -96,8 +102,8 @@ export default {
         tab: "0px 4px 58.7px 0px #00DDFF26",
       },
       backgroundSize: {
-        "full":"100% 100%"
-      }
+        full: "100% 100%",
+      },
     },
   },
   plugins: [],
