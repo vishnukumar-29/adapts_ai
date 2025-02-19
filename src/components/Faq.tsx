@@ -12,8 +12,10 @@ import Typography from "@mui/material/Typography";
 import Add from "@mui/icons-material/Add";
 import Remove from "@mui/icons-material/Remove";
 
-
-const Faq = () => {
+interface FaqProps {
+  className?: string;
+}
+const Faq: React.FC<FaqProps> = ({className}) => {
   const [expanded, setExpanded] = useState<number | null>(0);
 
   const handleChange =
@@ -22,7 +24,7 @@ const Faq = () => {
     };
 
   return (
-    <section className="py-[100px] md:py-[100px] lg:py-36 text-white relative ">
+    <section className={`${className} py-[100px] md:py-[100px] lg:py-36 text-white relative `}>
       <Image
         width={199}
         height={199}
