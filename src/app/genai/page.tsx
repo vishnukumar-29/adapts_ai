@@ -1,6 +1,6 @@
 import Footer from "@/components/common/Footer";
 import Navbar from "@/components/common/Navbar";
-import Hero from "@/components/company/Hero";
+import Hero from "@/components/genai/Hero";
 import Faq from "@/components/Faq";
 import FastTrack from "@/components/FastTrack";
 import React from "react";
