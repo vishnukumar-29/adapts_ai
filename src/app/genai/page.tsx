@@ -10,13 +10,10 @@ export default function Home() {
   return (
     <div className="">
       <div className="overflow-hidden">
-        <Navbar />
         <Hero/>
       </div>
      <Cards/>
       <FastTrack/>
-      <Faq />
-      <Footer />
     </div>
   );
 }

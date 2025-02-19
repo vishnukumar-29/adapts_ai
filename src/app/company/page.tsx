@@ -11,13 +11,10 @@ export default function Home() {
   return (
     <div className="overflow-hidden">
       <div className="bg-pricing-hero bg-center bg-cover bg-no-repeat">
-        <Navbar />
         <Hero/>
       </div>
       <MeetLeaders />
       <FastTrack/>
-      <Faq />
-      <Footer />
     </div>
   );
 }
