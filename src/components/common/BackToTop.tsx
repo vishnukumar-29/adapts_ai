@@ -27,7 +27,7 @@ const BackToTop = () => {
       aria-label="for back to top"
       onClick={handleScrollTop}
       id="back-to-top"
-      className={`size-14 after:bg-origin-border backdrop-blur-sm flex justify-center items-center  lg:rounded-[19px] rounded-xl after:absolute after:inset-0 border-gradient lg:after:rounded-[19px] after:rounded-xl after:border-[1.5px] after:bg-white-gradient group hover:bg-off-blue-100 hover:shadow hover:shadow-pink-300 transition-all ease-linear duration-300 bg-fade-purple-rotate fixed bottom-1 right-1 md:bottom-3 md:right-3 z-10 group max-md:scale-75 ${
+      className={`size-14 after:bg-origin-border backdrop-blur-sm flex justify-center items-center  lg:rounded-[19px] rounded-xl after:absolute after:inset-0 border-gradient lg:after:rounded-[19px] after:rounded-xl after:border-[1.5px] after:bg-white-gradient group hover:bg-button-linear hover:shadow hover:shadow-pink-500 transition-all ease-linear duration-300 bg-fade-purple-rotate fixed bottom-1 right-1 md:bottom-3 md:right-3 z-10 group max-md:scale-75 ${
         !isBackTOpVisible && "translate-y-[150%]"
       }`}>
       <span className="relative z-10 inline-block size-4 scale-150 group-hover:-translate-y-0.5 transition-all duration-300 ease-linear">

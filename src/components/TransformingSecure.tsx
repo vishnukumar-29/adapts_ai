@@ -117,7 +117,7 @@ const TransformingSecure = () => {
             },
           });
 
-          tl.to(".scroll-parent", { x: "-373%" }).to(
+          tl.to(".scroll-parent", { x: "-330%" }).to(
             ".gradient-line",
             { width: "83%" },
             "0"
