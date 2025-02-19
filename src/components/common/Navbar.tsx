@@ -5,6 +5,7 @@ import React, { useEffect, useState } from "react";
 import Cta from "./Cta";
 import Icons from "./Icons";
 import { usePathname } from "next/navigation";
+import LayerBlock from "./LayerBlock";
 
 const Navbar = () => {
   const [mobileNavigation, setMobileNavigation] = useState(false);
@@ -13,6 +14,7 @@ const Navbar = () => {
   useEffect(() => {
     if (dropDown || mobileNavigation) {
       document.documentElement.classList.add("overflow-hidden");
+      document.body.classList.add("mr-2");
     } else {
       document.documentElement.classList.remove("overflow-hidden");
     }
@@ -21,27 +23,22 @@ const Navbar = () => {
   const NAV_LINKS = ["Enterprise", "Pricing", "Company", "Blog", "Contact"];
   const NAV_LINKS_LIST = ["Bootstrapper", "GenAI"];
 
-  const closeNav = () => {
-    setMobileNavigation(false);
-    setDropDown(false);
-  };
-
   return (
     <div className="pt-5 relative z-[99] px-5">
-      {
-        <div
-          className={`fixed top-0 left-0 h-full w-full bg-black/10 backdrop-blur-sm transition-all duration-300 ease-linear
-             ${
-               !mobileNavigation
-                 ? "!pointer-events-none !opacity-0"
-                 : !mobileNavigation && " !pointer-events-none !opacity-0"
-             }
-           `}
-          onClick={() => {
-            setMobileNavigation(false);
-            setDropDown(false);
-          }}></div>
-      }
+      <LayerBlock
+        className="xl:!hidden"
+        onClick={() => {
+          setMobileNavigation(false);
+        }}
+        trigger={mobileNavigation}
+      />
+      <LayerBlock
+        onClick={() => {
+          setDropDown(false);
+        }}
+        trigger={dropDown}
+      />
+
       <div className="p-3.5 sm:p-5 md:py-[23px] md:px-6 relative max-w-[1188px] bg-dark-black mx-auto text-alabaster flex justify-between w-full border border-solid border-transparent rounded-lg sm:rounded-xl border-gradient-white after:absolute after:inset-0 after:bg-nav-linear after:bg-origin-border after:rounded-sm sm:after:rounded-xl after:z-10 backdrop-blur-[50px]">
         <Link href="/">
           <Image
@@ -123,7 +120,10 @@ const Navbar = () => {
           </Cta>
           <div
             className="relative xl:hidden inline-block"
-            onClick={() => setMobileNavigation(!mobileNavigation)}>
+            onClick={() => {
+              setMobileNavigation(!mobileNavigation);
+              setDropDown(false);
+            }}>
             <Icons
               icon="hamburger"
               className={`scale-110 sm:scale-150 transition-all duration-300 ease-linear ${
