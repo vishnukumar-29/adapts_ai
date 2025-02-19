@@ -30,7 +30,9 @@ const BlogCards = () => {
       }
     };
   return (
-    <div className='container max-w-[1140px] xl:mx-auto mx-auto'>
+    <div className='relative'>
+        <div className="absolute bg-ellipse rounded-full size-[140px] md:size-[199px] opacity-50 lg:opacity-70 blur-[110px] right-0 bottom-40 pointer-events-none"></div>
+    <div className='container max-w-[1140px] mx-auto relative z-10'>
       <div className='grid lg:gap-10 gap-4 lg:grid-cols-3 sm:grid-cols-2 '>
         {BLOGS_CARDS_DATA_LIST.map((data, index) => (
            <div key={index} className='rounded-xl lg:max-w-[353px] max-w-[450px] flex flex-col items-center w-full border-2 min-h-[417px] h-full py-[22px] max-lg:mx-auto pl-5 pr-[18px] bg-off-blue-300 border-off-blue-200'>
@@ -49,33 +51,8 @@ const BlogCards = () => {
        <div className='flex justify-center'>
          <Cta className='!max-w-[160px] mt-8'>View More</Cta>
       </div>
-      {/* ====== NEWSLETTER ======= */}
-     <Heading className="lg:mt-[140px] mt-20 lg:mb-[42px] mb-6 text-alabaster">
-        Signup for AdaptsAI  <br /> <span>Newsletter</span>{" "}
-      </Heading>
-        <form
-            onSubmit={handleSubmit}
-            className="md:mt-10 mt-8 max-w-[496px] mx-auto flex flex-col sm:flex-row items-start justify-center gap-4 sm:gap-6"
-          >
-            <div className="relative w-full sm:w-2/3">
-              <input required
-                type="email"
-                placeholder="you@example.com"
-                value={email}
-                onChange={handleEmailChange}
-                className="px-4 py-[13px] w-full bg-baltic-sea lg:max-w-[324px] placeholder-white border-white border max-sm:text-sm max-sm:placeholder:text-center max-sm:placeholder:!text-sm text-white rounded-md focus:outline-none"
-              />
-              {error && (
-                <p className="text-red text-sm mt-4 text-left absolute -bottom-1 left-1 z-50 translate-y-full">
-                  {error}
-                </p>
-              )}
-            </div>
-            <Cta type="submit" className="w-full max-sm:mt-3 text-nowrap max-sm:!text-sm sm:w-[145px]">
-             Subscribe 
-            </Cta>
-          </form>
-    </div>
+      </div>
+       </div>
   )
 }
 
