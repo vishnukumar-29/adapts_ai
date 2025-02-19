@@ -11,7 +11,7 @@ const TransformingSecure = () => {
   useEffect(() => {
     const updatePercentages = () => {
       if (window.innerWidth < 576) {
-        setPercentages([0, 36, 64, 88]);
+        setPercentages([0, 36, 64, 90]);
       } else if (window.innerWidth < 769) {
         setPercentages([0, 38, 67, 97]);
       } else if (window.innerWidth < 1280) {
@@ -27,21 +27,14 @@ const TransformingSecure = () => {
   const width = percentages[activeIndex] || 0;
   return (
     <div className="text-white pt-16 xl:pt-5 relative ">
-      {/* <Image
-        width={199}
-        height={199}
-        alt="number img"
-        className="absolute end-0 top-[-17%] pointer-events-none "
-        src={"/assets/images/webp/tab-vactor.png"}
-      /> */}
-      <div className="size-[150px] rounded-full bg-button-linear absolute end-0 top-0 translate-x-1/2 blur-[100px] pointer-events-none"></div>
+      <div className="size-[150px] rounded-full bg-button-linear absolute end-0 top-0 translate-x-1/2 blur-[120px] md:blur-[100px] pointer-events-none"></div>
       <Heading className="max-w-[830px] px-5 text-center mx-auto mb-8 md:mb-12 lg:mb-[60px]">
         Transforming Secure, Modern <span>Development</span> with AdaptsAI
       </Heading>
-      <div className="flex flex-col items-center justify-between">
-        <div className="flex w-full justify-between max-md:ps-5 px-5 xl:px-0 items-center max-w-[1140px] mx-auto relative">
+      <div className="flex flex-col items-center justify-between max-sm:overflow-auto">
+        <div className="flex w-full justify-between max-md:ps-5 px-5 xl:px-0 items-center max-w-[1140px] mx-auto relative max-sm:min-w-[500px] max-sm:overflow-visible max-sm:h-16">
           <div
-            className="h-[2px] bg-[#407bff] rounded-full transition-all duration-300 ease-in-out  absolute bottom-[calc(0%_-_18px)] z-50 left-12 md:left-6"
+            className="h-[2px] max-sm:-translate-y-2 bg-[#407bff] rounded-full transition-all duration-300 ease-in-out  absolute bottom-[calc(0%_-_18px)] z-50 left-12 md:left-6"
             style={{
               width: `calc(${width}% - 46px)`,
             }}
@@ -54,7 +47,8 @@ const TransformingSecure = () => {
                     ? "before:absolute before:top-0 before:left-0 before:w-full before:h-full   before:bg-button-linear-revert before:rounded-md "
                     : "border-off-blue bg-[#0b0b0b] "
                 }`}
-                onClick={() => setActiveIndex(index)}>
+                onClick={() => setActiveIndex(index)}
+              >
                 <Icons
                   className="relative z-[200]"
                   icon={tab.icon}
@@ -78,60 +72,60 @@ const TransformingSecure = () => {
                     ? "before:absolute before:top-0 before:left-0 before:w-full before:h-full before:bg-button-linear-revert before:rounded-full before:z-20 before:transition-all before:duration-300 before:ease-linear"
                     : "border-[#212121] border bg-off-black z-30 "
                 }`}
-                onClick={() => setActiveIndex(index)}></div>
+                onClick={() => setActiveIndex(index)}
+              ></div>
             </div>
           ))}
         </div>
-        <div className="w-full h-[2px] bg-[#343434] rounded-full mt-4 relative">
-          <div className="h-[2px] bg-[#407bff] rounded-full transition-all duration-300 ease-in-out z-50 left-12 md:left-6 w-[49px] min-[1200px]:w-20 xl:w-[calc((100vw_-_1090px)/2)] " />
+        <div className="w-full h-[2px] bg-[#343434] rounded-full mt-4 relative  max-sm:-translate-y-2">
+          <div className="w-full h-[2px] bg-[#343434] rounded-full mt-4  max-sm:-translate-y-2 absolute -top-2 sm:hidden right-0 translate-x-20"></div>
+          <div className="h-[2px] bg-[#407bff] rounded-full transition-all duration-300 ease-in-out z-50 max-sm:relative md:left-6 w-[49px] min-[1200px]:w-20 xl:w-[calc((100vw_-_1090px)/2)]" />
         </div>
       </div>
 
-      <div className="container !max-w-[1140px] mt-8 md:mt-10 lg:mt-[60px]">
-        <div className="flex flex-row items-center justify-between flex-wrap">
-          <div className="w-full lg:w-[45%] min-h-[305px] sm:min-h-[470px]">
-            <div
-              className="max-w-[297px] relative mx-auto"
-              style={{ aspectRatio: "16/10" }}>
-              <Image
-                width={297}
-                height={182}
-                sizes="100vw"
-                alt="number img"
-                className={`absolute ${
-                  activeIndex === 0
-                    ? "max-lg:mx-auto max-w-[145px] md:max-w-[217px] -mb-2 lg:max-w-[281px] lg:h-[199px] w-full max-md:max-h-[110px] max-lg:max-h-[160px]"
-                    : "max-lg:mx-auto max-w-[145px] md:max-w-[217px] -mb-2 lg:max-w-[297px] w-full max-md:max-h-[110px] max-lg:max-h-[160px]"
-                } flex justify-center items-center`}
-                src={TAB_DATA_LIST[activeIndex].imgSmall}
-              />
-            </div>
-            <Heading className="max-w-[330px] md:max-w-[460px] mb-2.5 !font-bold md:mb-4 !text-xl max-lg:mx-auto lg:text-start md:!text-custom-2xl">
-              {TAB_DATA_LIST[activeIndex].title}
-              {activeIndex === 0 && <span>apps</span>}
-            </Heading>
-            <Paragraph className="max-w-[580px] max-md:!text-sm max-sm:mx-1 lg:max-w-[461px] max-lg:text-center max-lg:mx-auto">
-              {TAB_DATA_LIST[activeIndex].description}
-            </Paragraph>
-            {[1, 3].includes(activeIndex) &&
-              TAB_DATA_LIST[activeIndex].descriptionSecond && (
-                <Paragraph className="max-w-[580px] max-md:!text-sm max-sm:mx-1 mt-4 lg:max-w-[461px] max-lg:text-center max-lg:mx-auto">
-                  {TAB_DATA_LIST[activeIndex].descriptionSecond}
+      <div className=" w-full mt-8 md:mt-10 lg:mt-[60px]">
+        <div className="flex overflow-x-auto max-w-[1140px] px-6 mx-auto gap-8">
+          {TAB_DATA_LIST.map((tab, index) => (
+           
+              <div
+                key={index}
+                className="flex max-lg:flex-col min-w-full max-w-[1140px] mx-auto min-h-[305px] lg:min-h-[470px]"
+              > <div className="">
+                <Image
+                  width={297}
+                  height={182}
+                  sizes="100vw"
+                  alt="number img"
+                  className="max-lg:mx-auto max-w-[145px] md:max-w-[217px] -mb-2 lg:max-w-[297px] w-full"
+                  src={tab.imgSmall}
+                />
+                <Heading className="max-w-[330px] md:max-w-[460px] mb-2.5 !font-bold md:mb-4 !text-xl max-lg:mx-auto lg:text-start md:!text-custom-2xl">
+                  {tab.title} {index === 0 && <span>apps</span>}
+                </Heading>
+                <Paragraph className="max-w-[580px] max-md:text-sm max-sm:mx-1 !leading-160 lg:max-w-[461px] max-lg:text-center max-lg:mx-auto">
+                  {tab.description}
                 </Paragraph>
-              )}
-          </div>
-          <div
-            className="w-full lg:w-[55%] mt-8 md:mt-10 lg:mt-0 max-w-[614px] border-tab-content relative overflow-hidden rounded-xl mx-auto"
-            style={{ aspectRatio: "16/11.15" }}>
-            <Image
-              width={614}
-              height={396}
-              alt="code img"
-              sizes="100vw"
-              className="max-lg:mx-auto flex shadow-tab max-sm:max-w-[327px] max-w-[617px] max-sm:h-[227px] max-lg:h-[330px] justify-center items-center absolute top-0 left-0 object-cover h-full w-full"
-              src={TAB_DATA_LIST[activeIndex].imgLarge}
-            />
-          </div>
+                {[1, 3].includes(index) && tab.descriptionSecond && (
+                  <Paragraph className="max-w-[580px] max-md:text-sm max-sm:mx-1 mt-4 !leading-160 lg:max-w-[461px] max-lg:text-center max-lg:mx-auto">
+                    {tab.descriptionSecond}
+                  </Paragraph>
+                )}  </div>
+                <div
+                  className="w-full lg:w-[55%] mt-8 md:mt-10 lg:mt-0 max-h-[396px] shadow-tab max-w-[614px] border-tab-content relative overflow-hidden rounded-xl mx-auto"
+                  style={{ aspectRatio: "16/11.15" }}
+                >
+                  <Image
+                    width={614}
+                    height={396}
+                    alt="code img"
+                    sizes="100vw"
+                    className="max-lg:mx-auto flex shadow-tab max-w-[617px] justify-center items-center absolute top-0 left-0 object-cover h-full w-full"
+                    src={tab.imgLarge}
+                  />
+                </div>
+              </div>
+          
+          ))}
         </div>
       </div>
     </div>
