@@ -41,7 +41,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
   return (
     <html lang="en">
       <body>
-        <div>
+        <div className="overflow-hidden">
           <Navbar/>
           {children}
           <Faq />
