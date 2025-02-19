@@ -4,11 +4,12 @@ import Link from "next/link";
 import React, { useEffect, useState } from "react";
 import Cta from "./Cta";
 import Icons from "./Icons";
+import { usePathname } from "next/navigation";
 
 const Navbar = () => {
   const [mobileNavigation, setMobileNavigation] = useState(false);
   const [dropDown, setDropDown] = useState(false);
-
+  const pathName = usePathname();
   useEffect(() => {
     if (dropDown || mobileNavigation) {
       document.documentElement.classList.add("overflow-hidden");
@@ -39,8 +40,7 @@ const Navbar = () => {
           onClick={() => {
             setMobileNavigation(false);
             setDropDown(false);
-          }}
-        ></div>
+          }}></div>
       }
       <div className="p-3.5 sm:p-5 md:py-[23px] md:px-6 relative max-w-[1188px] bg-dark-black mx-auto text-alabaster flex justify-between w-full border border-solid border-transparent rounded-lg sm:rounded-xl border-gradient-white after:absolute after:inset-0 after:bg-nav-linear after:bg-origin-border after:rounded-sm sm:after:rounded-xl after:z-10 backdrop-blur-[50px]">
         <Link href="/">
@@ -60,13 +60,11 @@ const Navbar = () => {
               mobileNavigation
                 ? "max-xl:translate-x-0"
                 : "max-xl:translate-x-[200%]"
-            }`}
-          >
+            }`}>
             <div className="relative">
               <button
                 onClick={() => setDropDown(!dropDown)}
-                className="flex items-center gap-x-1 font-normal leading-normal text-xl xl:text-base relative after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-[1px] after:bg-button-linear hover:after:w-full after:transition-all after:ease-linear after:duration-300"
-              >
+                className="flex items-center gap-x-1 font-normal leading-normal text-xl xl:text-base relative after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-[1px] after:bg-button-linear hover:after:w-full after:transition-all after:ease-linear after:duration-300">
                 The Platform
                 <Image
                   width={8.3}
@@ -85,16 +83,15 @@ const Navbar = () => {
                   !dropDown
                     ? "-translate-y-3 opacity-0 pointer-events-none"
                     : "translate-y-2 opacity-100"
-                }`}
-              >
-              {NAV_LINKS_LIST.map((obj, index) => (
+                }`}>
+                {NAV_LINKS_LIST.map((obj, index) => (
                   <Link
-                    key={index}
-                    href={`/${obj.toLowerCase().replace(/ /g, "-")}`}
-                    className="font-normal leading-normal text-xl xl:text-base border-b border-b-white border-solid pb-1 inline-block relative after:absolute after:top-0 after:left-0 after:w-full after:h-full after:bg-button-linear-revert after:z-0 after:opacity-0 hover:after:opacity-50 after:transition-all after:duration-300 after:ease-linear"
-                    onClick={closeNav}
-                  >
-                    <span className="relative z-10">{obj}</span>
+                    key={`${index}`}
+                    href="/"
+                    className={`font-normal leading-normal text-xl xl:text-base border-b border-b-white border-solid pb-1 inline-block relative after:absolute after:top-0 after:left-0 after:w-full after:h-full after:bg-button-linear-revert after:z-0 after:opacity-0 hover:after:opacity-50 after:transition-all after:duration-300 after:ease-linear ${
+                      pathName === obj
+                    }`}>
+                    <span className="relative z-10"> {obj}</span>
                   </Link>
                 ))}
               </div>
@@ -103,16 +100,17 @@ const Navbar = () => {
               <Link
                 key={index}
                 href={`/${obj.toLowerCase().replace(/ /g, "-")}`}
-                className="font-normal leading-normal text-xl xl:text-base relative after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-[1px] after:bg-button-linear hover:after:w-full after:transition-all after:ease-linear after:duration-300"
-              >
+                className={`font-normal leading-normal text-xl xl:text-base relative after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-[1px] after:bg-button-linear hover:after:w-full after:transition-all after:ease-linear after:duration-300 ${
+                  pathName.replace(/\//g, "") ===
+                    obj.toLowerCase().replace(/ /g, "-") && "after:!w-full"
+                }`}>
                 {obj}
               </Link>
             ))}
             <Cta className="mt-5 md:hidden w-full">Sign Up</Cta>
             <Cta
               variant="outline"
-              className="md:hidden w-full hover:!text-white"
-            >
+              className="md:hidden w-full hover:!text-white">
               Log In
             </Cta>
           </div>
@@ -125,8 +123,7 @@ const Navbar = () => {
           </Cta>
           <div
             className="relative xl:hidden inline-block"
-            onClick={() => setMobileNavigation(!mobileNavigation)}
-          >
+            onClick={() => setMobileNavigation(!mobileNavigation)}>
             <Icons
               icon="hamburger"
               className={`scale-110 sm:scale-150 transition-all duration-300 ease-linear ${
