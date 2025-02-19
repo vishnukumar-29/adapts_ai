@@ -11,7 +11,7 @@ export default function Home() {
   return (
     <div className="overflow-hidden">
       <div className=" bg-hero-mobile sm:bg-hero-bg bg-cover bg-center bg-no-repeat">
-        <Navbar />
+        {/* <Navbar /> */}
         <Hero />
       </div>
       <Teams />
@@ -19,7 +19,7 @@ export default function Home() {
       <FastTrack />
       <Faq />
       <Footer />
-      <BackToTop/>
+      <BackToTop />
     </div>
   );
 }

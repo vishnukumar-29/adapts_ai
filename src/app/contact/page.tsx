@@ -9,16 +9,13 @@ import React from "react";
 
 const page = () => {
   return (
-    <div>
-      <div className="overflow-hidden bg-pricing-hero bg-center bg-cover lg:bg-full bg-no-repeat">
-        <Navbar />
+    <div className="overflow-hidden">
+      <div className="bg-pricing-hero bg-center bg-cover lg:bg-full bg-no-repeat">
         <Hero />
       </div>
       <ContactUs />
       <OpenPositions/>
       <FastTrack />
-      <Faq />
-      <Footer/>
     </div>
   );
 };

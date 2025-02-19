@@ -19,7 +19,7 @@ const Hero = () => {
       <Image src="/assets/images/bootstrapper/webp/hero-top-right-ellipse.webp" alt="hero-top-right" className="pointer-events-none lg:top-[-20%] bottom-1/4 right-0 absolute" width={624} height={177}/>
       <div className="container max-w-[1140px] md:px-5 sm:px-3 xl:px-0">
         <div className="md:pt-20 pt-10 pb-24 md:pb-[121px]">
-           <PrimaryHeading className="my-4">
+           <PrimaryHeading className="mb-4">
              The AI App <HeadingBox>Bootstrapper</HeadingBox>
           </PrimaryHeading>
           <Paragraph className="text-center lg:mb-[107px] lg:!leading-normal mt-4 mb-12 lg:!text-xl">
