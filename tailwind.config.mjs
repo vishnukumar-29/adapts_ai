@@ -19,6 +19,7 @@ export default {
         "nobel-grey": "#b2b3b3",
         "off-blue": "#182646",
         "off-black": "#060606",
+        "off-black-300": "#0c0c0c",
         "off-blue-100": "#407bff",
         // add colors
         "off-sky-blue": "#22A2FF",

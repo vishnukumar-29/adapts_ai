@@ -107,6 +107,28 @@ const Icons = ({
         />
       </svg>
     ),
+    plus: (
+      <svg width="24" height="25" viewBox="0 0 24 25" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M11 13.5H5V11.5H11V5.5H13V11.5H19V13.5H13V19.5H11V13.5Z" fill="url(#paint0_linear_520_384)"/>
+        <defs>
+          <linearGradient id="paint0_linear_520_384" x1="5.02402" y1="19.4757" x2="16.7951" y2="10.705" gradientUnits="userSpaceOnUse">
+            <stop stopColor="#DF2BFF"/>
+            <stop offset="1" stopColor="#00B7FF"/>
+          </linearGradient>
+        </defs>
+      </svg>      
+    ),
+    minus: (
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M19 11H5V13H19V11Z" fill="url(#paint0_linear_520_391)"/>
+        <defs>
+          <linearGradient id="paint0_linear_520_391" x1="5.02402" y1="12.9965" x2="5.67309" y2="9.61118" gradientUnits="userSpaceOnUse">
+            <stop stopColor="#DF2BFF"/>
+            <stop offset="1" stopColor="#00B7FF"/>
+          </linearGradient>
+        </defs>
+      </svg>
+    ),
     FaqIcon: (
       <svg
         width="14"

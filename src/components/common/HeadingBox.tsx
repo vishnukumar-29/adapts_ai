@@ -12,7 +12,8 @@ const HeadingBox: React.FC<HeadingBoxProps> = ({
 }) => {
   return (
     <span
-      className={`text-gradient inline-block pl-2 pe-2 max-sm:my-1 sm:pe-1 border-gradient-heading mx-1 relative ${className}`}>
+      className={`border-gradient-heading  inline-block pl-2 pe-2 max-sm:my-1 sm:pe-1  mx-1 relative ${className}`}>
+      {" "}
       <Icons
         className="absolute z-50 top-0 left-0 -translate-y-1/2 -translate-x-1/2"
         icon="headingBoxElapses"
@@ -29,7 +30,7 @@ const HeadingBox: React.FC<HeadingBoxProps> = ({
         className="absolute z-50 bottom-0 right-0 translate-y-1/2 translate-x-1/2"
         icon="headingBoxElapses"
       />
-      {children}
+      <span className="inline-block text-gradient relative">{children}</span>
     </span>
   );
 };
