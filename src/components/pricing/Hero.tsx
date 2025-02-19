@@ -16,11 +16,17 @@ const Hero = () => {
         alt="gradient-left-layer"
         className="pointer-events-none -top-[40%] -left-[50%] absolute w-full h-full rotate-[45deg]"
       />
-            <Image src="/assets/images/bootstrapper/webp/hero-top-right-ellipse.webp" alt="hero-top-right" className="pointer-events-none lg:top-[-26%] bottom-1/4 -right-[10%] absolute" width={624} height={177}/>
+      <Image
+        src="/assets/images/bootstrapper/webp/hero-top-right-ellipse.webp"
+        alt="hero-top-right"
+        className="pointer-events-none lg:top-[-26%] bottom-1/4 -right-[10%] absolute"
+        width={624}
+        height={177}
+      />
       <div className="container max-w-[1164px] mx-auto">
-         <PrimaryHeading className="my-4">
-            AdaptsAI  <HeadingBox>  Pricing</HeadingBox>
-          </PrimaryHeading>
+        <PrimaryHeading className="my-4">
+          AdaptsAI <HeadingBox> Pricing</HeadingBox>
+        </PrimaryHeading>
         <Paragraph className="!text-center text-base md:!text-xl !leading-normal mb-2 md:!mb-[10px]">
           Lightspeed modernization with enterprise quality
         </Paragraph>
