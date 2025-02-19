@@ -76,6 +76,8 @@ export default {
           "linear-gradient(269.91deg, #00B7FF -20.64%, #DF2BFF 99.74%)",
         "button-linear-revert":
           "linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
+        "hero-btn-linear":
+          "linear-gradient(298.31deg, #DF2BFF 44.17%, #00B7FF 35.1%)",
         "button-linear":
           "linear-gradient(298.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
         "nav-linear":
