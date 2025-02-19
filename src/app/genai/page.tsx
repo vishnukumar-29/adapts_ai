@@ -1,15 +1,22 @@
+import React from "react";
+import Footer from "@/components/common/Footer";
+import Navbar from "@/components/common/Navbar";
+import Faq from "@/components/Faq";
 import FastTrack from "@/components/FastTrack";
-import Cards from "@/components/genai/Cards";
 import Hero from "@/components/genai/Hero";
+import Cards from "@/components/bootstrapper/Cards";
 
 export default function Home() {
   return (
     <div className="">
       <div className="overflow-hidden">
-        <Hero />
+        <Navbar />
+        <Hero/>
       </div>
-      <Cards />
-      <FastTrack />
+     <Cards/>
+      <FastTrack/>
+      <Faq />
+      <Footer />
     </div>
   );
 }

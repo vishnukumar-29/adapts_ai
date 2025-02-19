@@ -1,9 +1,5 @@
 import { ReactNode } from "react"; // ✅ ReactNode import karein
 import "./globals.css";
-import Navbar from "@/components/common/Navbar";
-import Faq from "@/components/Faq";
-import Footer from "@/components/common/Footer";
-import BackToTop from "@/components/common/BackToTop";
 
 // ✅ Metadata ka type define karna optional hai
 export const metadata = {
@@ -40,15 +36,7 @@ interface RootLayoutProps {
 export default function RootLayout({ children }: RootLayoutProps) {
   return (
     <html lang="en">
-      <body>
-        <div className="overflow-hidden">
-          <Navbar/>
-          {children}
-          <Faq />
-          <Footer />
-          <BackToTop/>
-        </div>
-      </body>
+      <body>{children}</body>
     </html>
   );
 }
