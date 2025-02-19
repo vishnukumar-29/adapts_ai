@@ -19,7 +19,13 @@ const Navbar = () => {
   }, [dropDown, mobileNavigation]);
 
   const NAV_LINKS = ["Enterprise", "Pricing", "Company", "Blog", "Contact"];
-  const NAV_LINKS_LIST = ["Link 1", "Link 2", "Link 3", "Link 4"];
+  const NAV_LINKS_LIST = ["Bootstrapper", "GenAI"];
+
+  const closeNav = () => {
+    setMobileNavigation(false);
+    setDropDown(false);
+  };
+
   return (
     <div className="pt-5 relative z-[99] px-5">
       {
@@ -73,7 +79,7 @@ const Navbar = () => {
                 />
               </button>
               <div
-                className={`bg-button-linear absolute w-full p-3 rounded-xl top-full  flex flex-col gap-y-1 text-center transition-all ease-linear duration-300 z-10 ${
+                className={`bg-button-linear absolute p-3 rounded-xl top-full  flex flex-col gap-y-1 text-center transition-all ease-linear duration-300 z-10 ${
                   !dropDown
                     ? "-translate-y-3 opacity-0 pointer-events-none"
                     : "translate-y-2 opacity-100"

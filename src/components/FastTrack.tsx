@@ -93,10 +93,7 @@ const FastTrack = () => {
                 </p>
               )}
             </div>
-            <Cta
-              type="submit"
-              className="w-full max-sm:mt-4 text-nowrap max-sm:!text-sm sm:w-[194px]"
-            >
+            <Cta type="submit" className="w-full max-sm:mt-4 text-nowrap max-sm:!text-sm sm:w-[194px]">
               Book A Demo!
             </Cta>
           </form>
