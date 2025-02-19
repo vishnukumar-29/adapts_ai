@@ -15,7 +15,6 @@ const page = () => {
       <OpenPositions/>
       <FastTrack />
     </div>
-    
   );
 };
 
