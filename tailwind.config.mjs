@@ -28,6 +28,7 @@ export default {
         "off-blue-300": "#407BFF1A",
         "off-blue-400": "#407BFF3D",
         skyblue: "#00B6FF",
+        "dark-black": "#060606",
         "off-white": "#FAFAFA0A",
         "light-pink": "#C540E8",
       },
@@ -63,6 +64,7 @@ export default {
         ellipse: " linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
         footer: "url(/assets/images/webp/footer-bg.webp)",
         "hero-bg": "url(/assets/images/webp/adapts-hero.webp)",
+        "hero-mobile": "url(/assets/images/webp/hero-mobilr-bg.webp)",
         track: "url(/assets/images/webp/track-bg.webp)",
         "main-linear":
           "linear-gradient(269.91deg, #DF2BFF -20.64%, #00B7FF 99.74%)",
@@ -93,6 +95,9 @@ export default {
           "4px 0px 4px 0px #FFFFFF40 inset, -4px 0px 4px 0px #FFFFFF40 inset",
         tab: "0px 4px 58.7px 0px #00DDFF26",
       },
+      backgroundSize: {
+        "full":"100% 100%"
+      }
     },
   },
   plugins: [],
