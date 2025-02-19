@@ -11,11 +11,14 @@ const page = () => {
   return (
     <div className="overflow-hidden">
       <div className="bg-pricing-hero bg-center bg-cover lg:bg-full bg-no-repeat">
+        <Navbar />
         <Hero />
       </div>
       <ContactUs />
       <OpenPositions/>
       <FastTrack />
+      <Faq />
+      <Footer/>
     </div>
   );
 };
