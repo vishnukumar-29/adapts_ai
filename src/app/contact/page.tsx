@@ -1,27 +1,18 @@
-import Footer from "@/components/common/Footer";
-import Heading from "@/components/common/Heading";
 import Navbar from "@/components/common/Navbar";
-import Hero from "@/components/company/Hero";
-import MeetLeaders from "@/components/company/MeetLeaders";
-import Faq from "@/components/Faq";
-import FastTrack from "@/components/FastTrack";
+import ContactUs from "@/components/contact/ContactUs";
+import Hero from "@/components/contact/Hero";
 import React from "react";
 
-export default function Home() {
+const page = () => {
   return (
-    <div className="">
-      <div className="overflow-hidden">
+    <div>
+      <div className="overflow-hidden bg-pricing-hero bg-center bg-cover lg:bg-full bg-no-repeat">
         <Navbar />
-        <Hero/>
+        <Hero />
       </div>
-      <div >
-          <Heading className="text-white mt-20">Coming <span>Soon....</span></Heading>
-
-        </div>
-      {/* <MeetLeaders /> */}
-      <FastTrack/>
-      <Faq />
-      <Footer />
+      <ContactUs />
     </div>
   );
-}
+};
+
+export default page;

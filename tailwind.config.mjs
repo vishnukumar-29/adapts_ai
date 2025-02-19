@@ -95,6 +95,9 @@ export default {
           "4px 0px 4px 0px #FFFFFF40 inset, -4px 0px 4px 0px #FFFFFF40 inset",
         tab: "0px 4px 58.7px 0px #00DDFF26",
       },
+      backgroundSize: {
+        "full":"100% 100%"
+      }
     },
   },
   plugins: [],

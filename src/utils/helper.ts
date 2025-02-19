@@ -187,6 +187,21 @@ export const HERO_SOCIAL_DATA_LIST=[
     url:dOCKER_PATH_LINK
   },
 ]
+export const AI_SOCIAL_DATA_LIST=[
+  {
+    icon: "/assets/images/bootstrapper/svg/sub-version.svg",
+    url:AWS_PATH_LINK
+  },
+   {
+    icon: "/assets/images/bootstrapper/svg/git-ai.svg",
+    url:AZURE_PATH_LINK
+  },
+    {
+    icon: "/assets/images/bootstrapper/svg/git-folder.svg",
+    url:GOOGLE_CLOUD_PATH_LINK
+  },
+
+]
 // ===============================PRICING DATA===============================
 export const PRICING_DATA = [
   {
