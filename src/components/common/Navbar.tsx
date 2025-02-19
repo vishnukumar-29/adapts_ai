@@ -14,7 +14,6 @@ const Navbar = () => {
   useEffect(() => {
     if (dropDown || mobileNavigation) {
       document.documentElement.classList.add("overflow-hidden");
-      document.body.classList.add("mr-2");
     } else {
       document.documentElement.classList.remove("overflow-hidden");
     }
@@ -26,20 +25,21 @@ const Navbar = () => {
   return (
     <div className="pt-5 relative z-[99] px-5">
       <LayerBlock
-        className="xl:!hidden"
+        className="xl:!hidden !z-10"
         onClick={() => {
           setMobileNavigation(false);
         }}
         trigger={mobileNavigation}
       />
       <LayerBlock
+        className="!z-0"
         onClick={() => {
           setDropDown(false);
         }}
         trigger={dropDown}
       />
 
-      <div className="p-3.5 sm:p-5 md:py-[23px] md:px-6 relative max-w-[1188px] bg-dark-black mx-auto text-alabaster flex justify-between w-full border border-solid border-transparent rounded-lg sm:rounded-xl border-gradient-white after:absolute after:inset-0 after:bg-nav-linear after:bg-origin-border after:rounded-sm sm:after:rounded-xl after:z-10 backdrop-blur-[50px]">
+      <div className="p-3.5 sm:p-5 md:py-[23px] md:px-6  max-w-[1188px] bg-dark-black mx-auto text-alabaster flex justify-between w-full border border-solid border-transparent rounded-lg sm:rounded-xl border-gradient-white after:absolute after:inset-0 after:bg-nav-linear after:bg-origin-border after:rounded-sm sm:after:rounded-xl after:z-10 backdrop-blur-[50px] relative z-50">
         <Link href="/">
           <Image
             width={228}
