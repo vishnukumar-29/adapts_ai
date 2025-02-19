@@ -1,5 +1,4 @@
-import Footer from "@/components/common/Footer";
-import Faq from "@/components/Faq";
+
 import AdaptsPricing from "@/components/pricing/AdaptsPricing";
 import Hero from "@/components/pricing/Hero";
 import React from "react";
@@ -11,8 +10,6 @@ const page = () => {
         <Hero />
       </div>
       <AdaptsPricing />
-      <Faq className="py-24 lg:!py-[140px]" />
-      <Footer />
     </div>
   );
 };
