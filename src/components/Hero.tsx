@@ -18,7 +18,7 @@ const Hero = () => {
         alt="circle"
         width={876}
         height={510}
-        className="absolute -bottom-3 start-0 z-0 pointer-events-none"
+        className="absolute opacity-30 -bottom-3 start-0 z-0 pointer-events-none"
       />
       <div className="text-white pt-10 sm:pt-12 md:pt-16 pb-[100px] sm:pb-24 md:pb-28 lg:pb-36 xl:pb-[185px] max-w-[1180px] px-10 sm:px-5 mx-auto">
         <div className="relative">
@@ -61,7 +61,7 @@ const Hero = () => {
             and time
           </Paragraph>
           <div className="mt-8 flex gap-4 items-center justify-center max-sm:flex-col max-sm:max-w-[340px] mx-auto max-sm:px-2">
-            <Cta className="max-sm:w-full max-sm:!text-sm max-md:!py-3.5 max-md:h-[49px] ">
+            <Cta className="max-sm:w-full text-nowrap max-sm:!text-sm max-md:!py-3.5 max-md:h-[49px] ">
               Book A Demo!
             </Cta>
             <Cta
