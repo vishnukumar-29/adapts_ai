@@ -14,9 +14,9 @@ const Hero = () => {
         height={624}
         src="/assets/images/pricing/webp/gradient-right-layer.webp"
         alt="gradient-left-layer"
-        className="pointer-events-none top-0 -left-[50%] absolute w-full h-full -rotate-[50deg]"
+        className="pointer-events-none -top-[40%] -left-[50%] absolute w-full h-full rotate-[45deg]"
       />
-            <Image src="/assets/images/bootstrapper/webp/hero-top-right-ellipse.webp" alt="hero-top-right" className="pointer-events-none lg:top-[-20%] bottom-1/4 right-0 absolute" width={624} height={177}/>
+            <Image src="/assets/images/bootstrapper/webp/hero-top-right-ellipse.webp" alt="hero-top-right" className="pointer-events-none lg:top-[-26%] bottom-1/4 -right-[10%] absolute" width={624} height={177}/>
       <div className="container max-w-[1164px] mx-auto">
          <PrimaryHeading className="my-4">
             AdaptsAI  <HeadingBox>  Pricing</HeadingBox>

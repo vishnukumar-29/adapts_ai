@@ -7,19 +7,13 @@ const Hero = () => {
   return (
     <div className="pt-[50px] lg:mb-3 relative z-10">
       <Image
-        width={146}
-        height={624}
-        src="/assets/images/pricing/webp/gradient-left-layer.webp"
-        alt="gradient-left-layer"
-        className="max-w-[146px] w-full h-[624px] z-10 pointer-events-none rotate-[60deg] right-0 absolute -top-[150%] md:-top-[70%]"
-      />
-      <Image
-        width={146}
-        height={624}
-        src="/assets/images/pricing/webp/gradient-right-layer.webp"
-        alt="gradient-left-layer"
-        className="max-w-[146px] w-full h-[624px] z-10 pointer-events-none -rotate-[60deg] left-0 absolute -top-[150%] md:-top-[70%]"
-      />
+             width={146}
+             height={624}
+             src="/assets/images/pricing/webp/gradient-right-layer.webp"
+             alt="gradient-left-layer"
+             className="pointer-events-none top-0 -left-[45%] absolute w-full h-full rotate-[45deg]"
+           />
+                 <Image src="/assets/images/bootstrapper/webp/hero-top-right-ellipse.webp" alt="hero-top-right" className="pointer-events-none lg:top-[-20%] bottom-1/4 right-0 absolute" width={624} height={177}/>
       <div className="container max-w-[1164px] mx-auto">
         <h1 className="text-white montserrat font-semibold text-custom-2xl md:text-custom-xl text-center leading-121">
           Adapting AI to Meet
