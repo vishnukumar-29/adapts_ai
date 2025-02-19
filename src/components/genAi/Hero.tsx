@@ -8,6 +8,8 @@ import {
 } from "@/utils/helper";
 import Image from "next/image";
 import Link from "next/link";
+import PrimaryHeading from "../common/PrimaryHeading";
+import HeadingBox from "../common/HeadingBox";
 const Hero = () => {
   return (
     <div className="pt-[50px] lg:mb-3 relative z-10">
@@ -26,35 +28,17 @@ const Hero = () => {
         className="max-w-[146px] w-full h-[624px] z-10 pointer-events-none -rotate-[60deg] left-0 absolute -top-[70%]"
       />
       <div className="container max-w-[1164px] mx-auto">
-        <h1 className="text-white montserrat font-medium text-custom-2xl md:text-custom-xl text-center leading-121 mb-3 md:mb-6">
-          Faster Modernization&nbsp;
-          <span className="text-gradient inline-block pl-2 pe-2 max-sm:my-1 sm:pe-1 border-gradient-heading relative">
-            <Icons
-              className="absolute z-50 top-0 left-0 -translate-y-1/2 -translate-x-1/2"
-              icon="headingBoxElapses"
-            />
-            <Icons
-              className="absolute z-50 top-0 right-0 -translate-y-1/2 translate-x-1/2"
-              icon="headingBoxElapses"
-            />
-            <Icons
-              className="absolute z-50 bottom-0 left-0 translate-y-1/2 -translate-x-1/2"
-              icon="headingBoxElapses"
-            />
-            <Icons
-              className="absolute z-50 bottom-0 right-0 translate-y-1/2 translate-x-1/2"
-              icon="headingBoxElapses"
-            />
-            with GenAI
-          </span>
-        </h1>
+       
+        <PrimaryHeading className="my-4 !font-medium">
+        Faster Modernization&nbsp;<HeadingBox> with GenAI</HeadingBox>
+          </PrimaryHeading>
         <p className="max-w-[666px] text-alabaster mb-20 lg:mb-[127px] text-opacity-90 text-base md:text-xl !leading-normal text-center mx-auto font-normal">
           Legacy code to requirements to modern stack, saving 90% effort!
         </p>
 
         {/* table */}
 
-        <div className="flex lg:flex-row flex-col gap-16 xl:gap-20 items-center justify-between">
+        <div className="flex lg:flex-row flex-col gap-24 md:gap-[90px] lg:gap-16 xl:gap-20 items-center justify-between">
           <div className="relative z-30 border-gradient-color h-full py-5 px-8 lg:px-3.5 bg-light-sky-blue after:!rounded-[99px] rounded-full after:border-2">
             <div className="flex lg:flex-col flex-row gap-2">
             <Image
@@ -62,21 +46,21 @@ const Hero = () => {
               alt="circle"
               width={106}
               height={106}
-              className="mx-auto size-10 absolute sm:top-[80%] top-[66%]  left-1/2 -translate-x-1/2 translate-y-full lg:hidden z-10"
+              className="mx-auto size-10 absolute sm:top-[80%] top-[85%]  left-1/2 -translate-x-1/2 translate-y-full lg:hidden z-10"
             />
             <Image
               src="/assets/images/svg/hero-border-line-straight.svg"
               alt="circle"
               width={2}
               height={20}
-              className="absolute sm:top-0 top-[52%] -z-20 left-1/2 -translate-x-1/2  translate-y-full block lg:hidden"
+              className="absolute sm:top-[10px] top-[16%] -z-20 left-1/2 -translate-x-1/2  translate-y-full block lg:hidden"
             />
             <Image
               src="/assets/images/svg/hero-border-line-straight.svg"
               alt="circle"
               width={2}
-              height={20}
-              className="absolute sm:top-[-27px] top-[52%] -z-20 left-[150%] rotate-90 -translate-x-1/2  translate-y-full hidden lg:block xl:hidden"
+              height={15}
+              className="absolute sm:top-[11px] top-[52%] -z-20 left-[143%] rotate-90 -translate-x-1/2 h-[57px] translate-y-full hidden lg:block xl:hidden"
             />
             <Image
               src="/assets/images/webp/genai-hero-icon.png"

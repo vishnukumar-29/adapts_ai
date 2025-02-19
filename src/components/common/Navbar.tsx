@@ -87,7 +87,7 @@ const Navbar = () => {
                 {NAV_LINKS_LIST.map((obj, index) => (
                   <Link
                     key={`${index}`}
-                    href="/"
+                    href={`/${obj.toLowerCase().replace(/ /g, "-")}`}
                     className={`font-normal leading-normal text-xl xl:text-base border-b border-b-white border-solid pb-1 inline-block relative after:absolute after:top-0 after:left-0 after:w-full after:h-full after:bg-button-linear-revert after:z-0 after:opacity-0 hover:after:opacity-50 after:transition-all after:duration-300 after:ease-linear ${
                       pathName === obj
                     }`}>
