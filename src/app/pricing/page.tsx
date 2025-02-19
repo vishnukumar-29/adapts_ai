@@ -12,6 +12,8 @@ const page = () => {
         <Hero />
       </div>
       <AdaptsPricing />
+      <Faq className="py-24 lg:!py-[140px]" />
+      <Footer />
     </div>
   );
 };
