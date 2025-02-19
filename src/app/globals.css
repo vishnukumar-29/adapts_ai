@@ -1,10 +1,12 @@
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
 @import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
-@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
- *{ box-sizing: border-box;}
+* {
+  box-sizing: border-box;
+}
 body {
   background-color: #010101;
   font-family: "Poppins", serif;
@@ -23,7 +25,7 @@ svg path {
   @apply bg-main-linear bg-clip-text text-transparent;
 }
 
-.border-gradient-white:after {
+.border-gradient-white::after {
   content: "";
   position: absolute;
   border: 1.5px solid transparent;
@@ -35,7 +37,7 @@ svg path {
   pointer-events: none;
 }
 
-.border-gradient-color:after {
+.border-gradient-color::after {
   content: "";
   position: absolute;
   border: 1.5px solid transparent;
@@ -60,20 +62,21 @@ svg path {
   @apply border-gradient-white absolute inset-0 bg-hero-btn-linear bg-origin-border z-10;
 }
 
-.border-gradient-heading:after {
+.border-gradient-heading::after {
   content: "";
-  position: absolute;
   border: 1.5px solid transparent;
   -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
   mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: destination-out;
-  mask-composite: exclude;
-  z-index: -1;
-  pointer-events: none;
-  @apply border-gradient-white absolute inset-0 bg-heading-box-linear bg-origin-border z-10;
+  mask-composite: exclude !important;
+  z-index: 1 !important;
+  pointer-events: none !important;
+  background-origin: border !important;
+  inset: 0;
+  @apply absolute inset-0 bg-heading-box-linear z-10;
 }
 
-.border-tab-content:after {
+.border-tab-content::after {
   content: "";
   position: absolute;
   border: 1.5px solid transparent;
