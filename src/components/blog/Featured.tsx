@@ -1,0 +1,31 @@
+
+import Image from 'next/image'
+import React from 'react'
+import Paragraph from '../common/Paragraph'
+import Badge from '../common/Badge'
+
+const Featured = () => {
+  return (
+    <div className='lg:pt-[140px] md:pb-20 pb-14 md:pt-20 pt-10'>
+          <div className="container max-w-[1140px] xl:px-0">
+              <div className='flex md:flex-row flex-col justify-between gap-[22px] items-center'>
+                  <Image src="/assets/images/blog/webp/featured-blog.webp" className='rounded-xl lg:max-w-[469px] md:max-w-[360px] max-w-[580px] object-cover w-full h-[340px]' alt='fleatured-blog' width={469} height={340}/>
+                  <div>
+                     <Badge className="max-w-[104px] tracking-[2px] md:!ml-px !text-white">FEATURED</Badge>
+                       <Paragraph className="font-semibold lg:my-3.5 md:text-start text-center my-2.5 text-base lg:text-xl xl:!text-2xl">Adapts AI Launches DevAssist: Empowering Developers with Real-Time Contextual Support</Paragraph> 
+                    <Paragraph className="lg:mb-[23px] mb-3 md:text-start text-center">In today’s fast-paced development environment, efficiency and accuracy are paramount. Adapts AI is proud to introduce DevAssist, an intelligent AI-powered assistant designed to provide developers with real-time contextual support, making coding more efficient and error-free.</Paragraph>
+                      <div className='flex md:justify-start justify-center items-center gap-3'>
+                          <Image src="/assets/images/blog/webp/vivek-sheel.webp" alt='vivek-sheel' width={67} height={67} className='rounded-full size-[67px]'/>
+                          <div>
+                              <Paragraph className="font-semibold">Vivek Sheel</Paragraph>
+                              <Paragraph className="mt-0.5">September 20, 2024 </Paragraph>
+                            </div>
+                      </div>
+                  </div>
+              </div>
+      </div>
+    </div>
+  )
+}
+
+export default Featured

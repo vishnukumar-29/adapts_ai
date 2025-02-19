@@ -187,6 +187,21 @@ export const HERO_SOCIAL_DATA_LIST=[
     url:dOCKER_PATH_LINK
   },
 ]
+export const AI_SOCIAL_DATA_LIST=[
+  {
+    icon: "/assets/images/bootstrapper/svg/sub-version.svg",
+    url:AWS_PATH_LINK
+  },
+   {
+    icon: "/assets/images/bootstrapper/svg/git-ai.svg",
+    url:AZURE_PATH_LINK
+  },
+    {
+    icon: "/assets/images/bootstrapper/svg/git-folder.svg",
+    url:GOOGLE_CLOUD_PATH_LINK
+  },
+
+]
 // ===============================PRICING DATA===============================
 export const PRICING_DATA = [
   {
@@ -241,5 +256,103 @@ export const BOOTSTRAPPER_CARD_DATA = [
     gradientTitle : "fully documented",
     about : "AdaptsAI’s agentic platform supercharges the entire process of generating detailed implementation per the requirements provided powered with robust foundational code structures, significantly reducing time to market. AdaptsAI incorporates best practices for security and quality, including automated tests that ensures generated code meets high standards, enhancing product integrity.",
     image : "/assets/images/bootstrapper/webp/software.webp",
+  }
+]
+
+// ======================== BLOG CARD DATA ============================
+export const BLOGS_CARDS_DATA_LIST = [
+  {
+    images: "/assets/images/blog/webp/blog-card-img-1.webp",
+    title: "How to submit request using DevCopilot",
+    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
+    authorName: "Vivek Sheel",
+    date:"September 20, 2024 "
+  },
+   {
+    images: "/assets/images/blog/webp/blog-card-img-2.webp",
+    title: "How to submit request using DevCopilot",
+    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
+    authorName: "Vivek Sheel",
+    date:"September 20, 2024 "
+  },
+    {
+    images: "/assets/images/blog/webp/blog-card-img-3.webp",
+    title: "How to submit request using DevCopilot",
+    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
+    authorName: "Vivek Sheel",
+    date:"September 20, 2024 "
+  },
+     {
+    images: "/assets/images/blog/webp/blog-card-img-1.webp",
+    title: "How to submit request using DevCopilot",
+    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
+    authorName: "Vivek Sheel",
+    date:"September 20, 2024 "
+  },
+      {
+    images: "/assets/images/blog/webp/blog-card-img-1.webp",
+    title: "How to submit request using DevCopilot",
+    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
+    authorName: "Vivek Sheel",
+    date:"September 20, 2024 "
+  },
+       {
+    images: "/assets/images/blog/webp/blog-card-img-1.webp",
+    title: "How to submit request using DevCopilot",
+    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
+    authorName: "Vivek Sheel",
+    date:"September 20, 2024 "
+  }
+]
+export const GENAI_CARD_DATA = [
+  {
+    title: "Generate high-fidelity requirements from",
+    gradientTitle : "legacy code",
+    about : "Connect your legacy code repository and let AdaptsAI engine extract detailed set of business requirements as well as domain specific logic. Our engine doesn’t require additional documentation but can comprehensively reverse engineer any and all technical and domain specific requirements from existing code. The detailed requirements are documented and can also be visualized in terms of current architecture of your application - showcasing dependencies between different code components and entities.",
+    image : "/assets/images/genAi/webp/legacy.webp",
+  },
+  {
+    title: "Review and Approve the PRD and",
+    gradientTitle : "Technical needs",
+    about: "The business requirements and domain specific logic/calculations are editable for you to review, modify and approve. You can refine the feature descriptions, any technical or domain related details to align with your project requirements - including output cloud infrastructure preference and code language for frontend and backend.",
+    image : "/assets/images/genAi/webp/technical.webp",
+  },
+  {
+    title: "Time for some AI magic to modernize your",
+    gradientTitle : "application",
+    about : "Once you approve and submit, unleash the power of AdaptsAI’s patented GenAI engine, to generate modern enterprise-grade architecture tech stack, infrastructure as code as reusable components, detailed implementation and automated tests along with full code documentation into your preferred code repository system like GitHub, Bitbucket, GitLab etc. AdaptsAI incorporates best practices for security and quality, ensuring generated code meets high standards, including engineering fundamentals integrity.",
+    image : "/assets/images/genAi/webp/application.webp",
+  }
+]
+export const ENTERPRISE_CARD_DATA = [
+  {
+    title: "Your code is never shared or used for",
+    gradientTitle : "training",
+    about : "AdaptsAI ensures that there is no compromise on enterprise fundamentals including privacy and security of your codebase. Your organization’s code is neither shared, nor stored and most importantly never used to train our model.",
+    image : "/assets/images/enterprise/webp/training.webp",
+  },
+  {
+    title: "You control how AdaptsAI is",
+    gradientTitle : "deployed",
+    about: "AdaptsAI can be deployed in a completely private and isolated environment deployed on your . Deploy AdaptsAI in the way that best suits your organization needs and policies: as secure SaaS, on VPC, or in your private cloud.",
+    image : "/assets/images/enterprise/webp/deployed.webp",
+  },
+  {
+    title: "Secure by default, industry standard",
+    gradientTitle : "coding practicesd",
+    about : "The software artifacts generated by AdaptsAI engine are created keeping industry standard coding practices and are configured to be secure by design and secure by default. You can customize AdaptsAI engine to with your team specific best practices, policies, and engineering standards to modify the output.",
+    image : "/assets/images/enterprise/webp/coding-practices.webp",
+  },
+  {
+    title: "Encryption, Security, Data Protection",
+    gradientTitle : "and more!",
+    about : "We encrypt all access / transactions between your systems, data and AdaptsAI infrastructure including data at rest and in transit. In addition, you have the option to encrypt using your own keys. All communications follow the latest TLS protocol and AdaptsAI follows industry standards for privacy and data protection.",
+    image : "/assets/images/enterprise/webp/protection.webp",
+  },
+  {
+    title: "Enterprise Grade",
+    gradientTitle : "Support",
+    about : "AdaptsAI offers 24/7 priority support, ensuring that businesses receive timely responses and expert guidance whenever needed. Our dedicated customer success team works closely with your organization to ensure seamless AI adoption with security audits, compliance alignment, and proactive maintenance. ",
+    image : "/assets/images/enterprise/webp/support.webp",
   }
 ]
