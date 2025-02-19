@@ -4,6 +4,8 @@ import Cta from "./common/Cta";
 import GradientCard from "./common/GradientCard";
 import Icons from "./common/Icons";
 import Paragraph from "./common/Paragraph";
+import PrimaryHeading from "./common/PrimaryHeading";
+import HeadingBox from "./common/HeadingBox";
 
 const Hero = () => {
   const HERO_CARD_LIST = [
@@ -33,29 +35,9 @@ const Hero = () => {
           <Badge className="max-w-[119px] sm:max-w-[157px]">
             modernization
           </Badge>
-          <h1 className=" montserrat !leading-121 font-medium text-[32px] min-[540px]:text-[40px] md:text-5xl md:px-16 lg:px-0 lg:text-custom-xl text-center my-4">
-            Reduce Your App
-            <span className="text-gradient inline-block pl-2 pe-2 max-sm:my-1 sm:pe-1 border-gradient-heading mx-0.5 relative">
-              <Icons
-                className="absolute z-50 top-0 left-0 -translate-y-1/2 -translate-x-1/2"
-                icon="headingBoxElapses"
-              />
-              <Icons
-                className="absolute z-50 top-0 right-0 -translate-y-1/2 translate-x-1/2"
-                icon="headingBoxElapses"
-              />
-              <Icons
-                className="absolute z-50 bottom-0 left-0 translate-y-1/2 -translate-x-1/2"
-                icon="headingBoxElapses"
-              />
-              <Icons
-                className="absolute z-50 bottom-0 right-0 translate-y-1/2 translate-x-1/2"
-                icon="headingBoxElapses"
-              />
-              Modernization
-            </span>
-            Efforts by 90%
-          </h1>
+          <PrimaryHeading className="my-4">
+            Reduce Your App<HeadingBox>Modernization</HeadingBox> Efforts by 90%
+          </PrimaryHeading>
           <Paragraph className="text-center max-sm:max-w-[360px] mx-auto">
             Adapts.ai automates app modernization, saving you 90% of the effort
             and time
@@ -66,8 +48,7 @@ const Hero = () => {
             </Cta>
             <Cta
               variant="outline"
-              className="max-sm:w-full py-3.5 max-sm:!text-sm md:!py-[15px] hover:!text-white max-md:h-[49px] md:h-[51.37px] !flex items-center gap-x-2.5 relative justify-center"
-            >
+              className="max-sm:w-full py-3.5 max-sm:!text-sm md:!py-[15px] hover:!text-white max-md:h-[49px] md:h-[51.37px] !flex items-center gap-x-2.5 relative justify-center">
               Watch the Video
               <span className="inline-block">
                 <Icons icon="videoPlay" />
@@ -109,8 +90,7 @@ const Hero = () => {
             {HERO_CARD_LIST.map((obj, index) => (
               <div
                 key={`${index}`}
-                className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 xl:mt-[1px]"
-              >
+                className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 xl:mt-[1px]">
                 <GradientCard className="h-full flex items-center justify-center bg-[#407BFF1A]">
                   {obj}
                 </GradientCard>
