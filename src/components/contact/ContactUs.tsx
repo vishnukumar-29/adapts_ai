@@ -103,7 +103,7 @@ const ContactUs: React.FC = () => {
                 <label className="text-white text-base !leading-140 font-Inter font-normal">
                   Name <span className="text-red">*</span>
                 </label>
-                <input
+                <input autoComplete="off"
                   className="bg-transparent outline-none border-white border border-solid rounded p-[7px] text-white lg:text-base text-sm font-normal"
                   type="text"
                   name="name"
@@ -116,7 +116,7 @@ const ContactUs: React.FC = () => {
                 <label className="text-white text-base !leading-140 font-Inter font-normal">
                   Company name <span className="text-red">*</span>
                 </label>
-                <input
+                <input autoComplete="off"
                   className="bg-transparent outline-none border-white border border-solid rounded p-[7px] text-white lg:text-base text-sm font-normal"
                   type="text"
                   name="companyName"
@@ -129,7 +129,7 @@ const ContactUs: React.FC = () => {
                 <label className="text-white text-base !leading-140 font-Inter font-normal">
                   Email <span className="text-red">*</span>
                 </label>
-                <input
+                <input autoComplete="off"
                   className="bg-transparent outline-none border-white border border-solid rounded p-[7px] text-white lg:text-base text-sm font-normal"
                   type="text"
                   name="email"
