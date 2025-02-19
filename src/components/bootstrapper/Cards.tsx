@@ -6,7 +6,7 @@ const Cards = () => {
   return (
     <div className="relative z-30">
       <CustomCards data={BOOTSTRAPPER_CARD_DATA} />
-      <div className="w-[199px] blur-[130px] h-[199px] bg-button-linear-revert absolute -top-20 z-10 -left-4 pointer-events-none"></div>
+      <div className="!w-[199px] blur-[160px] h-[199px] bg-button-linear-revert absolute -top-20 z-10 !left-[-100px] pointer-events-none"></div>
       <div className="w-[199px] blur-[145px] h-[199px] bg-button-linear-revert absolute bottom-24 z-10 -left-[100px] pointer-events-none"></div>
     </div>
   );
