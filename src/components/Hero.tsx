@@ -35,9 +35,11 @@ const Hero = () => {
           <Badge className="max-w-[119px] sm:max-w-[157px]">
             modernization
           </Badge>
+
           <PrimaryHeading className="my-4">
             Reduce Your App<HeadingBox>Modernization</HeadingBox> Efforts by 90%
           </PrimaryHeading>
+
           <Paragraph className="text-center max-sm:max-w-[360px] mx-auto">
             Adapts.ai automates app modernization, saving you 90% of the effort
             and time
