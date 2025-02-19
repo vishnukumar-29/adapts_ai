@@ -1,4 +1,5 @@
 import Footer from "@/components/common/Footer";
+import Navbar from "@/components/common/Navbar";
 import Faq from "@/components/Faq";
 import AdaptsPricing from "@/components/pricing/AdaptsPricing";
 import Hero from "@/components/pricing/Hero";
@@ -8,10 +9,11 @@ const page = () => {
   return (
     <div className="overflow-hidden">
       <div className="bg-pricing-hero bg-center bg-cover bg-no-repeat">
+        <Navbar />
         <Hero />
       </div>
       <AdaptsPricing />
-      <Faq className="py-24 lg:!py-[140px]" />
+      <Faq />
       <Footer />
     </div>
   );

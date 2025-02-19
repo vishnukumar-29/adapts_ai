@@ -17,9 +17,9 @@ export default function Home() {
       <Teams />
       <TransformingSecure />
       <FastTrack />
-      <Faq />
-      <Footer />
-      <BackToTop />
+      {/* <Faq /> */}
+      {/* <Footer />
+      <BackToTop /> */}
     </div>
   );
 }
