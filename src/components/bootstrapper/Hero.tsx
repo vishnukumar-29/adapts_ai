@@ -8,6 +8,8 @@ import {
 } from "@/utils/helper";
 import Image from "next/image";
 import Link from "next/link";
+import PrimaryHeading from "../common/PrimaryHeading";
+import HeadingBox from "../common/HeadingBox";
 
 const Hero = () => {
   return (
@@ -17,28 +19,9 @@ const Hero = () => {
       <Image src="/assets/images/bootstrapper/webp/hero-top-right-ellipse.webp" alt="hero-top-right" className="pointer-events-none lg:top-[-20%] bottom-1/4 right-0 absolute" width={624} height={177}/>
       <div className="container max-w-[1140px] md:px-5 sm:px-3 xl:px-0">
         <div className="md:pt-20 pt-10 pb-24 md:pb-[121px]">
-          <h1 className="montserrat text-white font-semibold max-md:text-[clamp(32px,8.33333333333vw,64px)] text-custom-xl text-center !leading-125 my-4">
-            The AI App&nbsp;
-            <span className="text-gradient inline-block px-2 max-sm:my-1 sm:pe-2 border-gradient-heading relative">
-              <Icons
-                className="absolute  z-50 top-0 left-0 -translate-y-1/2 -translate-x-1/2"
-                icon="headingBoxElapses"
-              />
-              <Icons
-                className="absolute z-50 top-0 right-0 -translate-y-1/2 translate-x-1/2"
-                icon="headingBoxElapses"
-              />
-              <Icons
-                className="absolute z-50 bottom-0 left-0 translate-y-1/2 -translate-x-1/2"
-                icon="headingBoxElapses"
-              />
-              <Icons
-                className="absolute z-50 bottom-0 right-0 translate-y-1/2 translate-x-1/2"
-                icon="headingBoxElapses"
-              />
-              Bootstrapper
-            </span>
-          </h1>
+           <PrimaryHeading className="my-4">
+             The AI App <HeadingBox>Bootstrapper</HeadingBox>
+          </PrimaryHeading>
           <Paragraph className="text-center lg:mb-[107px] lg:!leading-normal mt-4 mb-12 lg:!text-xl">
             Requirements to Application in minutes!
           </Paragraph>

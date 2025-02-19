@@ -2,6 +2,8 @@ import Image from 'next/image'
 import React from 'react'
 import Icons from '../common/Icons'
 import Paragraph from '../common/Paragraph'
+import PrimaryHeading from '../common/PrimaryHeading'
+import HeadingBox from '../common/HeadingBox'
 
 const Hero = () => {
   return (
@@ -21,27 +23,9 @@ const Hero = () => {
         className="max-w-[146px] w-full h-[624px] z-10 pointer-events-none -rotate-[60deg] left-0 absolute -top-[70%]"
       />
       <div className="container max-w-[1164px] mx-auto">
-        <h1 className="text-white montserrat font-semibold text-custom-2xl md:text-custom-xl text-center leading-121 mb-4">
-          Get in Touch With&nbsp;
-          <span className="text-gradient inline-block pl-2 pe-2 max-sm:my-1 sm:pe-1 border-gradient-heading relative">
-            <Icons
-              className="absolute z-50 top-0 left-0 -translate-y-1/2 -translate-x-1/2"
-              icon="headingBoxElapses"
-            />
-            <Icons
-              className="absolute z-50 top-0 right-0 -translate-y-1/2 translate-x-1/2"
-              icon="headingBoxElapses"
-            />
-            <Icons
-              className="absolute z-50 bottom-0 left-0 translate-y-1/2 -translate-x-1/2"
-              icon="headingBoxElapses"
-            />
-            <Icons
-              className="absolute z-50 bottom-0 right-0 translate-y-1/2 translate-x-1/2"
-              icon="headingBoxElapses"
-            />Our Team
-          </span>
-        </h1>
+         <PrimaryHeading className="my-4">
+                 Get in Touch With <HeadingBox>Our Team</HeadingBox>
+        </PrimaryHeading>
         <Paragraph className="!text-center text-base md:!text-xl !leading-normal">
           Our latest news, announcements, technology best practices, and more!
         </Paragraph>

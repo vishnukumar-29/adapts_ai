@@ -85,7 +85,7 @@ const ContactUs: React.FC = () => {
           <Badge className="tracking-[2px] custom-lg:!ml-px !text-white w-max">
             Contact us
           </Badge>
-          <Heading className="!text-alabaster custom-lg:!text-start !my-4">
+          <Heading className="!text-alabaster !font-bold custom-lg:!text-start !my-4">
             Modernize your apps the <span>modern way!</span>
           </Heading>
           <Paragraph className="lg:!max-w-[461px] max-custom-lg:!text-center">
@@ -96,7 +96,7 @@ const ContactUs: React.FC = () => {
           </Paragraph>
         </div>
         <div className="custom-lg:w-6/12 sm:w-8/12 w-full flex justify-center max-custom-lg:pt-7 custom-lg:justify-end">
-          <div className="bg-off-white-100 border border-off-white-200 border-solid backdrop-blur-sm rounded-xl p-[24px_24px_20px_24px] w-full custom-lg:max-w-[460px] xl:h-[378px] relative">
+          <div className="bg-off-white-100 border border-off-white-200 border-solid backdrop-blur-sm rounded-xl p-[21px_24px_20px_24px] w-full custom-lg:max-w-[460px] relative">
             <div className="absolute bg-ellipse rounded-full size-[140px] md:size-[199px] opacity-70 blur-[90px] bottom-[69px] right-[75px] pointer-events-none"></div>
             <form onSubmit={handleSubmit} className="flex flex-col gap-5">
               <div className="flex flex-col gap-2">
@@ -150,4 +150,3 @@ const ContactUs: React.FC = () => {
 };
 
 export default ContactUs;
-  
