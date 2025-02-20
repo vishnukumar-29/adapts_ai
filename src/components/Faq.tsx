@@ -40,7 +40,7 @@ const Faq: React.FC<HeadingProps> = ({ className = "" }) => {
                       ? "rounded-tl-lg rounded-tr-lg"
                       : "rounded-lg"
                   }`}>
-                  <span className="montserrat !font-medium text-sm max-sm:pe-6 sm:text-base md:text-lg mb-0 text-alabaster text-start max-w-[93%]">
+                  <span className="montserrat !font-medium text-sm max-sm:pe-6 !leading-150 sm:text-base md:text-lg mb-0 text-alabaster text-start max-w-[93%]">
                     {item.question}
                   </span>
                   <Icons icon={openIndex === index ? "minus" : "plus"} />
@@ -50,7 +50,7 @@ const Faq: React.FC<HeadingProps> = ({ className = "" }) => {
                     openIndex === index ? "max-h-40" : "max-h-0"
                   }`}>
                   <div className="bg-off-black-300 ">
-                    <div className="!font-Poppins text-xs sm:text-sm max-sm:pe-9 px-2.5 md:px-4 pb-2.5 md:pb-4 !md:text-base leading-160 max-w-[650px] lg:max-w-[770px] text-nobel-grey ">
+                    <div className="!font-Poppins text-xs sm:text-sm max-sm:pe-9 px-2.5 !leading-160 md:px-4 pb-2.5 md:pb-4 md:text-base max-w-[650px] lg:max-w-[797px] text-nobel-grey ">
                       {item.faqanswer}
                     </div>
                   </div>
