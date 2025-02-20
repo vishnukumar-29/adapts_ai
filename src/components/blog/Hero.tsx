@@ -23,7 +23,7 @@ const Hero = () => {
       />
       <div className="container xl:max-w-[1180px] mx-auto">
          <PrimaryHeading className="my-4">
-             The AdaptsAI  <HeadingBox>Blog</HeadingBox>
+             The AdaptsAI<HeadingBox>Blog</HeadingBox>
           </PrimaryHeading>
         <Paragraph className="!text-center text-base md:!text-xl md:!leading-normal">
           Our latest news, announcements, technology best practices, and more!
