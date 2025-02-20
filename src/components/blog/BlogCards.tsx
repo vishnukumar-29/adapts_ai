@@ -1,6 +1,6 @@
 "use client";
+import React from "react";
 import Image from "next/image";
-import React, { useState } from "react";
 import Paragraph from "../common/Paragraph";
 import { BLOGS_CARDS_DATA_LIST } from "@/utils/helper";
 import Cta from "../common/Cta";
