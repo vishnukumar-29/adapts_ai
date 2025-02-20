@@ -4,14 +4,14 @@ import Image from "next/image";
 import Paragraph from "../common/Paragraph";
 import { BLOGS_CARDS_DATA_LIST } from "@/utils/helper";
 
-type BlogCardData = {
+interface BlogCardData {
   images: string;
   title: string;
   authorName: string;
   authorImg: string;
   date: string;
-};
-const BlogCards: React.FC = () => {
+}
+const BlogCards: React.FC<BlogCardData> = () => {
   const [visibleCount, setVisibleCount] = useState(6);
   const isAllVisible = visibleCount >= BLOGS_CARDS_DATA_LIST.length;
   return (
@@ -20,7 +20,7 @@ const BlogCards: React.FC = () => {
       <div className="container max-w-[1140px] mx-auto relative z-10">
         <div className="grid lg:gap-10 gap-4 lg:grid-cols-3 sm:grid-cols-2 ">
           {BLOGS_CARDS_DATA_LIST.slice(0, visibleCount).map(
-            (data: BlogCardData, index: number) => (
+            (data, index) => (
               <div
                 key={index}
                 className="rounded-xl group hover:shadow-lg hover:shadow-off-blue-200 duration-300 lg:max-w-[353px] max-w-[450px] flex flex-col items-center w-full border-2 min-h-[417px] h-full py-[22px] max-lg:mx-auto pl-5 pr-[18px] bg-off-blue-300 border-off-blue-200"
