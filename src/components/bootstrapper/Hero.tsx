@@ -29,7 +29,7 @@ const Hero: React.FC = () => {
       <div className="container max-w-[1140px] md:px-5 sm:px-3 xl:px-0">
         <div className="md:pt-20 pt-10 lg:pb-24 pb-14 md:pb-[121px]">
            <PrimaryHeading className="mb-4">
-             The AI App <HeadingBox>Bootstrapper</HeadingBox>
+             The AI App<HeadingBox>Bootstrapper</HeadingBox>
           </PrimaryHeading>
           <Paragraph className="text-center lg:mb-[107px] lg:!leading-normal mt-4 mb-12 lg:!text-xl">
             Requirements to Application in minutes!

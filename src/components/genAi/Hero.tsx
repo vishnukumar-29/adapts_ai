@@ -29,7 +29,7 @@ const Hero = () => {
       />
       <div className="container max-w-[1164px] mx-auto">
         <PrimaryHeading className="my-4 !font-medium">
-          Faster Modernization&nbsp;<HeadingBox> with GenAI</HeadingBox>
+          Faster Modernization<HeadingBox> with GenAI</HeadingBox>
         </PrimaryHeading>
         <p className="max-w-[666px] text-alabaster mb-20 lg:mb-[127px] text-opacity-90 text-base md:text-xl !leading-normal text-center mx-auto font-normal">
           Legacy code to requirements to modern stack, saving 90% effort!

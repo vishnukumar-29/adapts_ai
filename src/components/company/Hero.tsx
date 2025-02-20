@@ -23,7 +23,7 @@ const Hero = () => {
       />
       <div className="container max-w-[1164px] mx-auto">
          <PrimaryHeading className="my-4">
-              There’s a Better Path to <HeadingBox> Modern Application</HeadingBox>
+              There’s a Better Path to<HeadingBox> Modern Application</HeadingBox>
         </PrimaryHeading>
         <p className="max-w-[666px] text-alabaster text-opacity-90 text-base md:text-xl !leading-normal text-center mx-auto font-normal">
           <span className="text-light-pink font-bold"> Our Mission:</span>{" "}
