@@ -8,28 +8,31 @@ import Image from "next/image";
 import Icons from "./common/Icons";
 
 const FastTrack = () => {
-  const [email, setEmail] = useState<string>("");
-  const [error, setError] = useState<string>("");
+const [email, setEmail] = useState<string>("");
+const [error, setError] = useState<string>("");
 
-  const handleEmailChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    setEmail(e.target.value);
-  };
+const handleEmailChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+  setEmail(e.target.value);
+  if (error) {
+    setError(""); // Clear error when user starts typing
+  }
+};
 
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
+const handleSubmit = (e: React.FormEvent) => {
+  e.preventDefault();
 
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-    if (!email) {
-      setError("Email is required");
-    } else if (!emailRegex.test(email)) {
-      setError("Please enter a valid email address");
-    } else {
-      setError("");
-      alert("Form submitted!");
-      setEmail("");
-    }
-  };
+  if (!email) {
+    setError("Email is required");
+  } else if (!emailRegex.test(email)) {
+    setError("Please enter a valid email address");
+  } else {
+    setError("");
+    alert("Form submitted!");
+    setEmail("");
+  }
+};
 
   return (
     <div className="mt-[100px] lg:mt-32 px-6 relative">

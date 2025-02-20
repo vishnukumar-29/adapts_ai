@@ -4,28 +4,31 @@ import Heading from '../common/Heading'
 import Cta from '../common/Cta'
 
 const Newsletter = () => {
-     const [email, setEmail] = useState<string>("");
-        const [error, setError] = useState<string>("");
-      
-        const handleEmailChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-          setEmail(e.target.value);
-        };
-      
-        const handleSubmit = (e: React.FormEvent) => {
-          e.preventDefault();
-      
-          const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      
-          if (!email) {
-            setError("Email is required");
-          } else if (!emailRegex.test(email)) {
-            setError("Please enter a valid email address");
-          } else {
-            setError("");
-            alert("Form submitted!");
-            setEmail("");
-          }
-        };
+   const [email, setEmail] = useState<string>("");
+   const [error, setError] = useState<string>("");
+   
+   const handleEmailChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+     setEmail(e.target.value);
+     if (error) {
+       setError(""); // Clear error when user starts typing
+     }
+   };
+   
+   const handleSubmit = (e: React.FormEvent) => {
+     e.preventDefault();
+   
+     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+   
+     if (!email) {
+       setError("Email is required");
+     } else if (!emailRegex.test(email)) {
+       setError("Please enter a valid email address");
+     } else {
+       setError("");
+       alert("Form submitted!");
+       setEmail("");
+     }
+   };
   return (
       <div className='px-5 relative'>
             <div className="absolute bg-ellipse rounded-full size-[140px] md:size-[199px] opacity-70 blur-[110px] left-0 bottom-0 pointer-events-none"></div>
