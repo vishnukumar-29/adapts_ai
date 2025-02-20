@@ -8,31 +8,37 @@ import Image from "next/image";
 import Icons from "./common/Icons";
 
 const FastTrack = () => {
-const [email, setEmail] = useState<string>("");
-const [error, setError] = useState<string>("");
+  const [email, setEmail] = useState<string>("");
+  const [error, setError] = useState<string>("");
 
-const handleEmailChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-  setEmail(e.target.value);
-  if (error) {
-    setError(""); // Clear error when user starts typing
-  }
-};
+  const handleEmailChange = (e: React.ChangeEvent<HTMLInputElement>) => {
+    const value = e.target.value;
+    setEmail(value);
+    
+    if (!value) {
+      setError("Email is required");
+    } else {
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(value)) {
+        setError("Enter a valid email ");
+      } else {
+        setError("");
+      }
+    }
+  };
 
-const handleSubmit = (e: React.FormEvent) => {
-  e.preventDefault();
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    
+    if (!email) {
+      setError("Email is required");
+      return;
+    }
 
-  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-
-  if (!email) {
-    setError("Email is required");
-  } else if (!emailRegex.test(email)) {
-    setError("Please enter a valid email address");
-  } else {
-    setError("");
     alert("Form submitted!");
     setEmail("");
-  }
-};
+    setError("");
+  };
 
   return (
     <div className="mt-[100px] lg:mt-32 px-6 relative">
@@ -53,10 +59,6 @@ const handleSubmit = (e: React.FormEvent) => {
       <div className="bg-ellipse absolute start-[-25%] bottom-[-70%] md:bottom-[-4%] md:start-[-8%] z-30 rounded-full  blur-[100px] max-md:blur-[150px] size-[200px]"></div>
       <div className="container max-w-[1140px] bg-[length:100%_100%] rounded-xl bg-track bg-no-repeat max-sm:!px-4 flex items-center py-[30px] sm:py-[74px] justify-center relative">
         <div className="absolute left-0 top-[4%] md:top-[34px]">
-          {/* <Icons
-            className="w-11 h-8 md:w-24 md:h-16 lg:w-[160px] lg:h-[115px]"
-            icon="fastTrackLeftVector"
-          /> */}
           <Icons
             className="w-11 h-8 md:w-24 md:h-16 lg:w-[160px] lg:h-[115px]"
             icon="formFirst"
@@ -91,12 +93,12 @@ const handleSubmit = (e: React.FormEvent) => {
                 className="px-4 py-[13px] w-full bg-baltic-sea placeholder-white border-white border max-sm:text-sm max-sm:placeholder:text-center max-sm:placeholder:!text-sm text-white rounded-md focus:outline-none"
               />
               {error && (
-                <p className=" text-rose-500 text-sm mt-4 text-left absolute -bottom-1 left-1 z-50 translate-y-full">
+                <p className=" text-rose-500 text-sm mt-4 text-left absolute bottom-[1px] left-1 z-50 translate-y-full">
                   {error}
                 </p>
               )}
             </div>
-            <Cta type="submit" className="w-full max-sm:mt-4 xl:min-w-[180px] text-nowrap max-sm:!text-sm sm:w-[194px]">
+            <Cta type="submit" className="w-full max-sm:mt-2 xl:min-w-[180px] text-nowrap max-sm:!text-sm sm:w-[194px]">
               Book A Demo!
             </Cta>
           </form>
