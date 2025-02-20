@@ -377,3 +377,18 @@ export const ENTERPRISE_CARD_DATA = [
     image : "/assets/images/enterprise/webp/support.webp",
   }
 ]
+//MEET LEADERS DATA 
+export const MEET_LEADERS_DATA_LIST = [
+  {
+    name: "Vivek Sheel",
+    position: "Founder | CEO",
+    image: "/assets/images/webp/leader-founder.webp",
+    linkedin: "https://www.linkedin.com/",
+  },
+  {
+    name: "Sharad Agrawal",
+    position: "Co-Founder | CPO",
+    image: "/assets/images/webp/leader-co-founder.webp",
+    linkedin: "https://www.linkedin.com/",
+  },
+];

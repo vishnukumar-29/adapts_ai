@@ -62,7 +62,7 @@ const Hero = () => {
                 className="absolute sm:top-[11px] top-[52%] -z-20 left-[143%] rotate-90 -translate-x-1/2 h-[57px] translate-y-full hidden lg:block xl:hidden"
               />
               <Image
-                src="/assets/images/webp/genai-hero-icon.png"
+                src="/assets/images/webp/genai-hero-icon.webp"
                 alt="right"
                 height={176}
                 width={135}
@@ -137,7 +137,7 @@ const Hero = () => {
               alt="circle"
               width={2}
               height={20}
-              className="absolute top-[-18%] left-1/2 -translate-x-1/2 pointer-events-none translate-y-full block lg:hidden"
+              className="absolute top-[-32%] sm:top-[-18%] left-1/2 -translate-x-1/2 pointer-events-none translate-y-full block lg:hidden"
             />
             <Paragraph className="!text-sm font-semibold">
               Architecture Design
