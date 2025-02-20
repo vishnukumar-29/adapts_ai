@@ -7,7 +7,7 @@ import HeadingBox from '../common/HeadingBox'
 
 const Hero = () => {
   return (
-    <div className="pt-[60px] lg:pb-[126px] relative z-10">
+    <div className="pt-9 lg:pt-12 lg:pb-[126px] relative z-10">
       <Image
         width={146}
         height={624}

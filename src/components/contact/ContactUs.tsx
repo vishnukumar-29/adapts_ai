@@ -99,7 +99,7 @@ const ContactUs: React.FC = () => {
           <div className="bg-off-white-100 border border-off-white-200 border-solid backdrop-blur-sm rounded-xl p-[21px_24px_20px_24px] w-full custom-lg:max-w-[460px] relative">
             <div className="absolute bg-ellipse rounded-full size-[140px] md:size-[199px] opacity-70 blur-[90px] bottom-[69px] right-[75px] pointer-events-none"></div>
             <form onSubmit={handleSubmit} className="flex flex-col gap-5">
-              <div className="flex flex-col gap-2">
+              <div className="flex flex-col gap-2 relative">
                 <label className="text-white text-base !leading-140 font-Inter font-normal">
                   Name <span className="text-red">*</span>
                 </label>
@@ -110,9 +110,9 @@ const ContactUs: React.FC = () => {
                   value={formData.name}
                   onChange={handleChange}
                 />
-                {errors.name && <p className="text-red text-sm">{errors.name}</p>}
+                {errors.name && <p className="text-red absolute -bottom-5 text-xs">{errors.name}</p>}
               </div>
-              <div className="flex flex-col gap-2">
+              <div className="flex flex-col gap-2 relative">
                 <label className="text-white text-base !leading-140 font-Inter font-normal">
                   Company name <span className="text-red">*</span>
                 </label>
@@ -123,9 +123,9 @@ const ContactUs: React.FC = () => {
                   value={formData.companyName}
                   onChange={handleChange}
                 />
-                {errors.companyName && <p className="text-red text-sm">{errors.companyName}</p>}
+                {errors.companyName && <p className="text-red absolute -bottom-5 text-xs">{errors.companyName}</p>}
               </div>
-              <div className="flex flex-col gap-2">
+              <div className="flex flex-col gap-2 relative">
                 <label className="text-white text-base !leading-140 font-Inter font-normal">
                   Email <span className="text-red">*</span>
                 </label>
@@ -136,7 +136,7 @@ const ContactUs: React.FC = () => {
                   value={formData.email}
                   onChange={handleChange}
                 />
-                {errors.email && <p className="text-red text-sm">{errors.email}</p>}
+                {errors.email && <p className="text-red absolute -bottom-5 text-xs">{errors.email}</p>}
               </div>
               <Cta type="submit" className="!mt-3">
                 Sign Up

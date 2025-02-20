@@ -34,7 +34,7 @@ const MeetLeaders = () => {
           Meet the <span> leaders</span>{" "}
         </Heading>
         <div className="flex  max-sm:flex-col sm:gap-x-8 max-sm:gap-y-7 md:gap-x-11 mb-16 md:mb-20 lg:mb-[140px] items-center justify-center">
-          <div className="border-2 flex flex-col items-center w-[411px] max-w-full justify-center border-off-blue-200 p-7 rounded-xl bg-opacity-10 bg-off-blue-100">
+          <div className="border-2 hover:shadow-lg hover:shadow-off-blue-200 duration-300 flex flex-col items-center w-[411px] max-w-full justify-center border-off-blue-200 p-7 rounded-xl bg-opacity-10 bg-off-blue-100">
             <Image
               className="rouned-full size-[130px] md:size-[151px]"
               src={"/assets/images/webp/leader-founder.png"}
@@ -48,14 +48,14 @@ const MeetLeaders = () => {
             <p className="text-center text-alabaster text-base md:text-lg font-normal mb-3.5 !leading-150">
               Founder | CEO
             </p>
-            <Link href="https://www.linkedin.com/" target="_blank">
+            <Link className="hover:scale-105 duration-300" href="https://www.linkedin.com/" target="_blank">
               <Icons
                 className="mx-auto flex items-center justify-center"
                 icon="linkdinMeet"
               />
             </Link>
           </div>
-          <div className="border-2  flex flex-col items-center w-[411px] max-w-full justify-center border-off-blue-200 p-7 rounded-xl bg-opacity-10 bg-off-blue-100">
+          <div className="border-2 hover:shadow-lg hover:shadow-off-blue-200 duration-300 flex flex-col items-center w-[411px] max-w-full justify-center border-off-blue-200 p-7 rounded-xl bg-opacity-10 bg-off-blue-100">
             <Image
               className="rouned-full size-[130px] md:size-[151px]"
               src={"/assets/images/webp/leader-co-founder.png"}
@@ -69,7 +69,7 @@ const MeetLeaders = () => {
             <p className="text-center text-alabaster text-base md:text-lg font-normal mb-3.5 !leading-150">
               Co-Founder | CPO
             </p>
-            <Link href="https://www.linkedin.com/" target="_blank">
+            <Link className="hover:scale-105 duration-300" href="https://www.linkedin.com/" target="_blank">
               <Icons
                 className="mx-auto flex items-center justify-center"
                 icon="linkdinMeet"

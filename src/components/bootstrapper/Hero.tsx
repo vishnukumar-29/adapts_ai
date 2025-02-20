@@ -11,7 +11,16 @@ import Link from "next/link";
 import PrimaryHeading from "../common/PrimaryHeading";
 import HeadingBox from "../common/HeadingBox";
 
-const Hero = () => {
+interface ArchitectureData {
+  title: string;
+  description: string;
+}
+
+interface SocialData {
+  url: string;
+  icon: string;
+}
+const Hero: React.FC = () => {
   return (
     <div className="relative z-10">
        <Image src="/assets/images/bootstrapper/webp/hero-left-bootom-ellipse.webp" alt="hero-bottom-left" className="pointer-events-none lg:-bottom-1/4 bottom-0 -left-[10%] absolute" width={604} height={177}/>
@@ -48,7 +57,7 @@ const Hero = () => {
                 height={50}
                 className="absolute sm:top-0 top-[62%] left-1/2 pointer-events-none -translate-x-1/2 translate-y-full block lg:hidden"
               />
-              {HERO_ARCHITECTURE_DATA_LIST.map((data, index) => (
+              {HERO_ARCHITECTURE_DATA_LIST.map((data: ArchitectureData, index: number) => (
                 <div
                   key={index}
                   className="border-2 relative z-10 px-1 max-w-[255px] flex-col w-full flex justify-center items-center min-h-14 sm:min-h-[76px] border-off-sky-blue rounded-full bg-light-sky-blue"
@@ -106,7 +115,7 @@ const Hero = () => {
                 width={154}
                 className="absolute pointer-events-none lg:block hidden -z-10 max-lg:-top-1/2 top-1/2 xl:-right-[65%] -right-1/2 -translate-y-1/2"
               />
-              {HERO_GIT_DATA_LIST.map((data, index) => (
+              {HERO_GIT_DATA_LIST.map((data: string, index: number) => (
                 <div
                   key={index}
                   className="border-2 border-dark-purple rounded-full max-w-[255px] flex-col w-full flex justify-center items-center min-h-14 sm:min-h-[76px] bg-light-sky-blue"
@@ -124,7 +133,7 @@ const Hero = () => {
             </div>
             <div className="relative z-30 border-gradient-color h-full sm:py-6 py-3 px-8 lg:px-[15px] bg-light-sky-blue after:!rounded-[99px] rounded-full after:border-2">
               <div className="flex lg:flex-col flex-row gap-2">
-                {HERO_SOCIAL_DATA_LIST.map((data, index) => (
+                {HERO_SOCIAL_DATA_LIST.map((data: SocialData, index: number) => (
                   <Link
                     target="blank"
                     href={data.url}

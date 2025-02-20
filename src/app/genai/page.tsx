@@ -5,6 +5,7 @@ import Faq from "@/components/Faq";
 import FastTrack from "@/components/FastTrack";
 import Hero from "@/components/genai/Hero";
 import Cards from "@/components/bootstrapper/Cards";
+import BackToTop from "@/components/common/BackToTop";
 
 export default function Home() {
   return (
@@ -17,6 +18,7 @@ export default function Home() {
       <FastTrack/>
       <Faq />
       <Footer />
+      <BackToTop/>
     </div>
   );
 }
