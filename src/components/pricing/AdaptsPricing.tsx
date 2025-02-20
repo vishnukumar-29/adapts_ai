@@ -2,7 +2,7 @@ import React from "react";
 import { PRICING_DATA } from "@/utils/helper";
 import Image from "next/image";
 
-type PricingItem = {
+interface PricingItem {
   icon: string;
   title: string;
 }
