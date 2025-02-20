@@ -37,7 +37,7 @@ const Newsletter = () => {
             className="md:mt-10 mt-8 max-w-[496px] mx-auto flex flex-col sm:flex-row items-start justify-center gap-4 sm:gap-6"
           >
             <div className="relative w-full sm:w-2/3">
-              <input required
+              <input 
                 type="email"
                 placeholder="you@example.com"
                 value={email}
