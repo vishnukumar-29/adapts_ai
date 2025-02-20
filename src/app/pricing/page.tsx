@@ -1,3 +1,4 @@
+import BackToTop from "@/components/common/BackToTop";
 import Footer from "@/components/common/Footer";
 import Navbar from "@/components/common/Navbar";
 import Faq from "@/components/Faq";
@@ -15,6 +16,7 @@ const page = () => {
       <AdaptsPricing />
       <Faq />
       <Footer />
+      <BackToTop/>
     </div>
   );
 };

@@ -1,5 +1,6 @@
 import Cards from "@/components/bootstrapper/Cards";
 import Hero from "@/components/bootstrapper/Hero";
+import BackToTop from "@/components/common/BackToTop";
 import Footer from "@/components/common/Footer";
 import Navbar from "@/components/common/Navbar";
 import Faq from "@/components/Faq";
@@ -17,6 +18,7 @@ export default function Home() {
       <FastTrack />
       <Faq />
       <Footer />
+      <BackToTop/>
     </div>
   );
 }
