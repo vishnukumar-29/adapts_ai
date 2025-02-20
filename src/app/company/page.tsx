@@ -1,3 +1,4 @@
+import BackToTop from "@/components/common/BackToTop";
 import Footer from "@/components/common/Footer";
 import Navbar from "@/components/common/Navbar";
 import Hero from "@/components/company/Hero";
@@ -17,6 +18,7 @@ export default function Home() {
       <FastTrack/>
       <Faq />
       <Footer />
+      <BackToTop/>
     </div>
   );
 }

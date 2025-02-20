@@ -24,7 +24,7 @@ const Hero = () => {
       />
       <div className="container max-w-[1164px] mx-auto">
         <PrimaryHeading className="my-4">
-          AdaptsAI <HeadingBox> Pricing</HeadingBox>
+          AdaptsAI<HeadingBox> Pricing</HeadingBox>
         </PrimaryHeading>
         <Paragraph className="!text-center text-base md:!text-xl !leading-normal mb-2 md:!mb-[10px]">
           Lightspeed modernization with enterprise quality

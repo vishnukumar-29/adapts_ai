@@ -1,3 +1,4 @@
+import BackToTop from "@/components/common/BackToTop";
 import Footer from "@/components/common/Footer";
 import Navbar from "@/components/common/Navbar";
 import ContactUs from "@/components/contact/ContactUs";
@@ -18,7 +19,8 @@ const page = () => {
       <OpenPositions/>
       <FastTrack />
       <Faq />
-      <Footer/>
+      <Footer />
+      <BackToTop/>
     </div>
   );
 };

@@ -4,7 +4,8 @@ import Navbar from "@/components/common/Navbar";
 import Faq from "@/components/Faq";
 import FastTrack from "@/components/FastTrack";
 import Hero from "@/components/genai/Hero";
-import Cards from "@/components/bootstrapper/Cards";
+import BackToTop from "@/components/common/BackToTop";
+import Cards from "@/components/genai/Cards";
 
 export default function Home() {
   return (
@@ -13,10 +14,11 @@ export default function Home() {
         <Navbar />
         <Hero/>
       </div>
-     <Cards/>
+      <Cards/>
       <FastTrack/>
       <Faq />
       <Footer />
+      <BackToTop/>
     </div>
   );
 }

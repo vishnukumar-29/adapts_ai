@@ -2,6 +2,7 @@ import BlogCards from "@/components/blog/BlogCards";
 import Featured from "@/components/blog/Featured";
 import Hero from "@/components/blog/Hero";
 import Newsletter from "@/components/blog/Newsletter";
+import BackToTop from "@/components/common/BackToTop";
 import Footer from "@/components/common/Footer";
 import Navbar from "@/components/common/Navbar";
 import Faq from "@/components/Faq";
@@ -20,6 +21,7 @@ export default function Home() {
       <FastTrack />
         <Faq />
       <Footer />
+      <BackToTop/>
     </div>
   );
 }
