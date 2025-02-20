@@ -37,7 +37,7 @@ const Hero = () => {
             Enterprise Needs
           </span>
         </h1>
-        <Paragraph className="text-center lg:mb-[60px] lg:!leading-150 mt-4 mb-12 lg:!text-xl">
+        <Paragraph className="text-center mb-24 md:mb-[120px] lg:mb-[160px] xl:mb-[200px] lg:!leading-150 mt-4 lg:!text-xl">
           Use AI with confidence and full control over your code
         </Paragraph>
       </div>
