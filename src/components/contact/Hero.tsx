@@ -24,7 +24,7 @@ const Hero = () => {
       />
       <div className="container max-w-[1164px] mx-auto">
          <PrimaryHeading className="my-4">
-                 Get in Touch With <HeadingBox>Our Team</HeadingBox>
+                 Get in Touch With<HeadingBox>Our Team</HeadingBox>
         </PrimaryHeading>
         <Paragraph className="!text-center text-base md:!text-xl !leading-normal">
           Our latest news, announcements, technology best practices, and more!
