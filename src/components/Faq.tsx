@@ -21,7 +21,7 @@ const Faq: React.FC<HeadingProps> = ({ className = "" }) => {
         height={199}
         alt="number img"
         className="absolute end-0 bottom-[-35%] md:hidden pointer-events-none "
-        src={"/assets/images/webp/tab-vactor.png"}
+        src={"/assets/images/webp/tab-vactor.webp"}
       />
       <div className={`xl:max-w-[1140px] mx-auto px-3 xl:px-0 ${className}`}>
         <Heading>

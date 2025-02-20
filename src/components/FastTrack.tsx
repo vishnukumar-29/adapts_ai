@@ -45,7 +45,7 @@ const FastTrack = () => {
         height={199}
         alt="number img"
         className="absolute end-0 top-[-57%] pointer-events-none md:hidden "
-        src={"/assets/images/webp/tab-vactor.png"}
+        src={"/assets/images/webp/tab-vactor.webp"}
       />
       <div className="bg-ellipse absolute start-[-25%] bottom-[-70%] md:bottom-[-4%] md:start-[-8%] z-30 rounded-full  blur-[100px] max-md:blur-[150px] size-[200px]"></div>
       <div className="container max-w-[1140px] bg-[length:100%_100%] bg-track bg-no-repeat max-sm:!px-4 flex items-center py-[30px] sm:py-[74px] justify-center relative">

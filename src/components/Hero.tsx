@@ -16,7 +16,7 @@ const Hero = () => {
   return (
     <div className="relative z-50">
       <Image
-        src="/assets/images/webp/hero-layer.png"
+        src="/assets/images/webp/hero-layer.webp"
         alt="circle"
         width={876}
         height={510}
