@@ -28,10 +28,9 @@ const Hero = () => {
         className="max-w-[146px] w-full h-[624px] z-10 pointer-events-none -rotate-[60deg] left-0 absolute -top-[70%]"
       />
       <div className="container max-w-[1164px] mx-auto">
-       
         <PrimaryHeading className="my-4 !font-medium">
-        Faster Modernization&nbsp;<HeadingBox> with GenAI</HeadingBox>
-          </PrimaryHeading>
+          Faster Modernization&nbsp;<HeadingBox> with GenAI</HeadingBox>
+        </PrimaryHeading>
         <p className="max-w-[666px] text-alabaster mb-20 lg:mb-[127px] text-opacity-90 text-base md:text-xl !leading-normal text-center mx-auto font-normal">
           Legacy code to requirements to modern stack, saving 90% effort!
         </p>
@@ -41,35 +40,35 @@ const Hero = () => {
         <div className="flex lg:flex-row flex-col gap-24  xl:mb-[122px] md:gap-[90px] lg:gap-16 xl:gap-20 items-center justify-between">
           <div className="relative z-30 border-gradient-color h-full py-5 px-8 lg:px-3.5 bg-off-blue-500 after:!rounded-[99px] rounded-full after:border-2">
             <div className="flex lg:flex-col flex-row gap-2">
-            <Image
-              src="/assets/images/webp/hero-logo.webp"
-              alt="circle"
-              width={106}
-              height={106}
-              className="mx-auto size-10 absolute sm:top-[80%] top-[85%]  left-1/2 -translate-x-1/2 translate-y-full lg:hidden z-10"
-            />
-            <Image
-              src="/assets/images/svg/hero-border-line-straight.svg"
-              alt="circle"
-              width={2}
-              height={20}
-              className="absolute sm:top-[10px] top-[16%] -z-20 left-1/2 -translate-x-1/2  translate-y-full block lg:hidden"
-            />
-            <Image
-              src="/assets/images/svg/hero-border-line-straight.svg"
-              alt="circle"
-              width={2}
-              height={15}
-              className="absolute sm:top-[11px] top-[52%] -z-20 left-[143%] rotate-90 -translate-x-1/2 h-[57px] translate-y-full hidden lg:block xl:hidden"
-            />
-            <Image
-              src="/assets/images/webp/genai-hero-icon.png"
-              alt="right"
-              height={176}
-              width={135}
-              sizes="100vw"
-              className="absolute min-w-[115px]  h-[200px] z-0 md:top-[54%] top-[90%] xl:block hidden lg:left-[75%] xl:left-[98%] -translate-y-1/2"
-            />
+              <Image
+                src="/assets/images/webp/hero-logo.webp"
+                alt="circle"
+                width={106}
+                height={106}
+                className="mx-auto size-10 absolute sm:top-[80%] top-[85%]  left-1/2 -translate-x-1/2 translate-y-full lg:hidden z-10"
+              />
+              <Image
+                src="/assets/images/svg/hero-border-line-straight.svg"
+                alt="circle"
+                width={2}
+                height={20}
+                className="absolute sm:top-[10px] top-[16%] -z-20 left-1/2 -translate-x-1/2  translate-y-full block lg:hidden"
+              />
+              <Image
+                src="/assets/images/svg/hero-border-line-straight.svg"
+                alt="circle"
+                width={2}
+                height={15}
+                className="absolute sm:top-[11px] top-[52%] -z-20 left-[143%] rotate-90 -translate-x-1/2 h-[57px] translate-y-full hidden lg:block xl:hidden"
+              />
+              <Image
+                src="/assets/images/webp/genai-hero-icon.png"
+                alt="right"
+                height={176}
+                width={135}
+                sizes="100vw"
+                className="absolute min-w-[115px]  h-[200px] z-0 md:top-[54%] top-[90%] xl:block hidden lg:left-[75%] xl:left-[98%] -translate-y-1/2"
+              />
 
               {AI_SOCIAL_DATA_LIST.map((data, index) => (
                 <Link
@@ -125,7 +124,7 @@ const Hero = () => {
               </div>
             ))}
           </div>
-          <div className="relative z-20 border-gradient-color bg-off-blue-500 after:!rounded-[99px] after:border-2 max-w-[200px] lg:max-w-[121px] h-[61px] text-center flex justify-center items-center w-full rounded-full">
+          <div className="relative z-20 border-gradient-color-hero bg-light-sky-blue after:!rounded-[99px] after:border-2 max-w-[200px] lg:max-w-[121px] min-h-14 sm:h-[61px] text-center flex justify-center items-center w-full rounded-full">
             <Image
               src="/assets/images/webp/hero-logo.webp"
               alt="circle"
