@@ -4,31 +4,20 @@ import Heading from '../common/Heading'
 import Cta from '../common/Cta'
 
 const Newsletter = () => {
-   const [email, setEmail] = useState<string>("");
-   const [error, setError] = useState<string>("");
-   
-   const handleEmailChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-     setEmail(e.target.value);
-     if (error) {
-       setError(""); // Clear error when user starts typing
-     }
-   };
-   
-   const handleSubmit = (e: React.FormEvent) => {
-     e.preventDefault();
-   
-     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-   
-     if (!email) {
-       setError("Email is required");
-     } else if (!emailRegex.test(email)) {
-       setError("Please enter a valid email address");
-     } else {
-       setError("");
-       alert("Form submitted!");
-       setEmail("");
-     }
-   };
+  const [email, setEmail] = useState<string>("");
+  const [error, setError] = useState<boolean>(false);
+
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+  const handleSubmit = (e: React.FormEvent) => {
+    e.preventDefault();
+    if (email && emailRegex.test(email)) {
+
+      setEmail("");
+      setError(false);
+      return;
+    }
+    setError(true);
+  };
   return (
       <div className='px-5 relative'>
             <div className="absolute bg-ellipse rounded-full size-[140px] md:size-[199px] opacity-70 blur-[110px] left-0 bottom-0 pointer-events-none"></div>
@@ -44,12 +33,17 @@ const Newsletter = () => {
                 type="email"
                 placeholder="you@example.com"
                 value={email}
-                onChange={handleEmailChange}
+               onChange={(e) => setEmail(e.target.value)}
                 className="px-4 py-[13px] w-full bg-baltic-sea lg:max-w-[324px] placeholder-white border-white border max-sm:text-sm max-sm:placeholder:text-center max-sm:placeholder:!text-sm text-white rounded-md focus:outline-none"
               />
-              {error && (
-                <p className="text-red text-sm mt-4 text-left absolute -bottom-1 left-1 z-50 translate-y-full">
-                  {error}
+              {error && !email && (
+                <p className=" text-rose-500 text-sm mt-4 text-left absolute bottom-0 left-1 z-50 translate-y-full">
+                  Email is required
+                </p>
+              )}
+              {error && !emailRegex.test(email) && email && (
+                <p className=" text-rose-500 text-sm mt-4 text-left absolute bottom-0 left-1 z-50 translate-y-full">
+                  Email is not valid
                 </p>
               )}
             </div>
