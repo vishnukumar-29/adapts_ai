@@ -1,5 +1,4 @@
 import React, { ReactNode } from "react";
-import Icons from "./Icons";
 
 interface PrimaryHeadingProps {
   children: ReactNode;
