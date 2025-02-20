@@ -48,7 +48,7 @@ const FastTrack = () => {
         src={"/assets/images/webp/tab-vactor.webp"}
       />
       <div className="bg-ellipse absolute start-[-25%] bottom-[-70%] md:bottom-[-4%] md:start-[-8%] z-30 rounded-full  blur-[100px] max-md:blur-[150px] size-[200px]"></div>
-      <div className="container max-w-[1140px] bg-[length:100%_100%] bg-track bg-no-repeat max-sm:!px-4 flex items-center py-[30px] sm:py-[74px] justify-center relative">
+      <div className="container max-w-[1140px] bg-[length:100%_100%] rounded-xl bg-track bg-no-repeat max-sm:!px-4 flex items-center py-[30px] sm:py-[74px] justify-center relative">
         <div className="absolute left-0 top-[4%] md:top-[34px]">
           {/* <Icons
             className="w-11 h-8 md:w-24 md:h-16 lg:w-[160px] lg:h-[115px]"
