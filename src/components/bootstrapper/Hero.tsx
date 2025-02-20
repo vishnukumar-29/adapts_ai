@@ -86,7 +86,7 @@ const Hero: React.FC = () => {
                 Architecture Design
               </Paragraph>
             </div>
-            <div className="flex lg:flex-col sm:flex-row flex-col xl:mr-12 max-lg:justify-center lg:max-w-[255px] sm:max-w-full max-w-[255px] relative z-10 w-full gap-3 sm:gap-1.5 md:gap-[13px]">
+            <div className="flex lg:flex-col sm:flex-row flex-col xl:mr-10 max-lg:justify-center lg:max-w-[255px] sm:max-w-full max-w-[255px] relative z-10 w-full gap-3 sm:gap-1.5 md:gap-[13px]">
                 <Image
                 src="/assets/images/webp/hero-logo.webp"
                 alt="circle"
@@ -111,9 +111,9 @@ const Hero: React.FC = () => {
               <Image
                 src="/assets/images/bootstrapper/webp/hero-social-icon-arrow.webp"
                 alt="left"
-                height={176}
-                width={154}
-                className="absolute pointer-events-none lg:block hidden -z-10 max-lg:-top-1/2 top-1/2 xl:-right-[65%] -right-1/2 -translate-y-1/2"
+                height={146}
+                width={174}
+                className="absolute pointer-events-none xl:h-[186px] lg:block hidden -z-10 max-lg:-top-1/2 top-1/2 xl:-right-[65%] -right-1/2 -translate-y-1/2"
               />
               {HERO_GIT_DATA_LIST.map((data: string, index: number) => (
                 <div
