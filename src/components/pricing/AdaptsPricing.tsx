@@ -14,9 +14,8 @@ const AdaptsPricing: React.FC = () => {
       <div className="container max-w-[1140px] xl:px-0 mx-auto">
         <div className="grid gap-x-10 gap-y-[15px] sm:grid-cols-2 justify-center">
           {PRICING_DATA.map((obj: PricingItem, index: number) => (
-            <div className="w-full">
+            <div key={index} className="w-full">
               <div
-                key={index}
                 className="p-[9px] md:h-[75px] hover:shadow-sm flex items-center rounded-xl border-[2px] border-skyblue group border-solid max-w-[550px] w-full bg-off-blue-300"
               >
                 <div className="flex gap-3 md:gap-5 items-center">
