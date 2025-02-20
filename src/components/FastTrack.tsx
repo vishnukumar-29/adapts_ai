@@ -9,35 +9,18 @@ import Icons from "./common/Icons";
 
 const FastTrack = () => {
   const [email, setEmail] = useState<string>("");
-  const [error, setError] = useState<string>("");
+  const [error, setError] = useState<boolean>(false);
 
-  const handleEmailChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const value = e.target.value;
-    setEmail(value);
-    
-    if (!value) {
-      setError("Email is required");
-    } else {
-      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-      if (!emailRegex.test(value)) {
-        setError("Enter a valid email ");
-      } else {
-        setError("");
-      }
-    }
-  };
-
+  const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    
-    if (!email) {
-      setError("Email is required");
+    if (email && emailRegex.test(email)) {
+
+      setEmail("");
+      setError(false);
       return;
     }
-
-    alert("Form submitted!");
-    setEmail("");
-    setError("");
+    setError(true);
   };
 
   return (
@@ -89,16 +72,24 @@ const FastTrack = () => {
                 type="email"
                 placeholder="you@example.com"
                 value={email}
-                onChange={handleEmailChange}
+                onChange={(e) => setEmail(e.target.value)}
                 className="px-4 py-[13px] w-full bg-baltic-sea placeholder-white border-white border max-sm:text-sm max-sm:placeholder:text-center max-sm:placeholder:!text-sm text-white rounded-md focus:outline-none"
               />
-              {error && (
-                <p className=" text-rose-500 text-sm mt-4 text-left absolute bottom-[1px] left-1 z-50 translate-y-full">
-                  {error}
+              {error && !email && (
+                <p className=" text-rose-500 text-sm mt-4 text-left absolute bottom-0 left-1 z-50 translate-y-full">
+                  Email is required
+                </p>
+              )}
+              {error && !emailRegex.test(email) && email && (
+                <p className=" text-rose-500 text-sm mt-4 text-left absolute bottom-0 left-1 z-50 translate-y-full">
+                  Email is not valid
                 </p>
               )}
             </div>
-            <Cta type="submit" className="w-full max-sm:mt-2 xl:min-w-[180px] text-nowrap max-sm:!text-sm sm:w-[194px]">
+            <Cta
+              type="submit"
+              className="w-full max-sm:mt-2 xl:min-w-[180px] text-nowrap max-sm:!text-sm sm:w-[194px]"
+            >
               Book A Demo!
             </Cta>
           </form>
