@@ -12,16 +12,18 @@ export default function Home() {
   return (
     <div>
       <div className="overflow-hidden">
-        <Navbar/>
-        <Hero />
+        <div className="bg-pricing-hero bg-center bg-cover bg-no-repeat">
+          <Navbar />
+          <Hero />
+        </div>
       </div>
       <Featured />
       <BlogCards />
       <Newsletter />
       <FastTrack />
-        <Faq />
+      <Faq />
       <Footer />
-      <BackToTop/>
+      <BackToTop />
     </div>
   );
 }

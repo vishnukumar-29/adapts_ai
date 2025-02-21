@@ -15,7 +15,7 @@ const Faq: React.FC<HeadingProps> = ({ className = "" }) => {
   };
 
   return (
-    <section className="py-[100px] md:py-[100px] lg:py-36 text-white relative ">
+    <section className="py-[100px] md:py-[100px] lg:py-[140px] text-white relative ">
       <Image
         width={199}
         height={199}
@@ -35,7 +35,7 @@ const Faq: React.FC<HeadingProps> = ({ className = "" }) => {
                 className=" rounded-lg mb-4 md:mb-6 last:mb-0 overflow-hidden">
                 <button
                   onClick={() => toggleAccordion(index)}
-                  className={`w-full flex justify-between items-center p-2.5 md:p-4 text-left bg-[#0b0b0b] transition-all duration-300 ease-linear ${
+                  className={`w-full flex justify-between items-center p-2.5 md:px-4 md:py-3.5 text-left bg-[#0b0b0b] transition-all duration-300 ease-linear ${
                     openIndex === index
                       ? "rounded-tl-lg rounded-tr-lg"
                       : "rounded-lg"
