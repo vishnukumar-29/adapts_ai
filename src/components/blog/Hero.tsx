@@ -1,12 +1,11 @@
 import Image from "next/image";
-import Icons from "../common/Icons";
+import HeadingBox from "../common/HeadingBox";
 import Paragraph from "../common/Paragraph";
 import PrimaryHeading from "../common/PrimaryHeading";
-import HeadingBox from "../common/HeadingBox";
 
 const Hero = () => {
   return (
-    <div className="pt-[50px] pb-24 sm:pb-[136px] relative">
+    <div className="pt-[50px] pb-24 sm:pb-[126px] relative">
       <Image
         width={646}
         height={240}
@@ -22,7 +21,7 @@ const Hero = () => {
         className="z-10 pointer-events-none right-[-5%] absolute -top-[80%]"
       />
       <div className="container xl:max-w-[1180px] mx-auto">
-         <PrimaryHeading className="my-4">
+         <PrimaryHeading className="mb-4">
              The AdaptsAI<HeadingBox>Blog</HeadingBox>
           </PrimaryHeading>
         <Paragraph className="!text-center text-base md:!text-xl md:!leading-normal">

@@ -24,7 +24,7 @@ const FastTrack = () => {
   };
 
   return (
-    <div className="mt-[100px] lg:mt-32 px-6 relative">
+    <div className="mt-[100px] lg:mt-[140px] px-6 relative">
       <Image
         className="absolute left-0 hidden bottom-0"
         src={"/assets/images/png/fast-track-left-ellipse.png"}

@@ -11,15 +11,17 @@ import React from "react";
 export default function Home() {
   return (
     <div className="">
-      <div className="overflow-hidden">
-        <Navbar />
-        <Hero/>
+      <div className="overflow-hidden ">
+        <div className="bg-pricing-hero bg-center bg-cover bg-no-repeat">
+          <Navbar />
+          <Hero />
+        </div>
       </div>
-      <Card/>
-      <FastTrack/>
+      <Card />
+      <FastTrack />
       <Faq />
       <Footer />
-      <BackToTop/>
+      <BackToTop />
     </div>
   );
 }
