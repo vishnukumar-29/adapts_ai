@@ -249,11 +249,11 @@ svg path {
 }
 
 ::-webkit-scrollbar {
-  @apply w-1 bg-nav-linear-rotated h-0;
+  @apply w-1.5 bg-nav-linear-rotated h-0;
 }
 
 ::-webkit-scrollbar-thumb {
-  @apply bg-main-linear;
+  @apply bg-button-linear-revert rounded-full;
 }
 
 @keyframes draw {

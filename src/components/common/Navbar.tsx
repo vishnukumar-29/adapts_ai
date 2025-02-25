@@ -39,7 +39,7 @@ const Navbar = () => {
         trigger={dropDown}
       />
 
-      <div className="p-3.5 sm:p-5 md:py-[23px] md:px-6  max-w-[1188px] bg-dark-black mx-auto text-alabaster flex justify-between w-full border border-solid border-transparent rounded-lg sm:rounded-xl border-gradient-white after:absolute after:inset-0 after:bg-nav-linear after:bg-origin-border after:rounded-sm sm:after:rounded-xl after:z-10 backdrop-blur-[50px] relative z-50">
+      <div className="p-3.5 sm:p-5 md:py-[23px] md:px-6  max-w-[1188px] bg-dark-black mx-auto text-alabaster flex justify-between w-full border-2 border-solid border-transparent rounded-lg sm:rounded-xl border-gradient-white after:absolute after:inset-0 after:bg-nav-linear after:bg-origin-border after:rounded-sm sm:after:rounded-xl after:z-10 backdrop-blur-[50px] relative z-50">
         <Link href="/">
           <Image
             width={228}
@@ -53,7 +53,7 @@ const Navbar = () => {
         </Link>
         <div className="flex items-center gap-4">
           <div
-            className={`flex items-center gap-3 xl:gap-4 max-xl:absolute max-xl:top-full max-xl:translate-y-3 max-xl:rounded-md max-xl:min-w-[300px] max-sm:w-full max-xl:py-6 max-xl:right-0 max-xl:flex-col max-xl:bg-main-linear max-xl:p-5 max-xl:z-10 max-xl:transition-all max-xl:duration-300 max-xl:ease-linear ${
+            className={`flex items-center gap-3 xl:gap-6 max-xl:absolute max-xl:top-full max-xl:translate-y-3 max-xl:rounded-md max-xl:min-w-[300px] max-sm:w-full max-xl:py-6 max-xl:right-0 max-xl:flex-col max-xl:bg-main-linear max-xl:p-5 max-xl:z-10 max-xl:transition-all max-xl:duration-300 max-xl:ease-linear ${
               mobileNavigation
                 ? "max-xl:translate-x-0"
                 : "max-xl:translate-x-[200%]"
@@ -97,7 +97,7 @@ const Navbar = () => {
               <Link
                 key={index}
                 href={`/${obj.toLowerCase().replace(/ /g, "-")}`}
-                className={`font-normal leading-normal text-xl xl:text-base relative after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-[1px] after:bg-button-linear hover:after:w-full after:transition-all after:ease-linear after:duration-300 ${
+                className={`font-normal leading-normal  text-xl xl:text-base relative after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-[1px] after:bg-button-linear hover:after:w-full after:transition-all after:ease-linear after:duration-300 ${
                   pathName.replace(/\//g, "") ===
                     obj.toLowerCase().replace(/ /g, "-") && "after:!w-full"
                 }`}>

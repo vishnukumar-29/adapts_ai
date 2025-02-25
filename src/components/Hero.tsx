@@ -20,7 +20,7 @@ const Hero = () => {
         alt="circle"
         width={876}
         height={510}
-        className="absolute opacity-30 -bottom-3 start-0 z-0 pointer-events-none"
+        className="absolute opacity-10 -bottom-3 start-0 z-0 pointer-events-none"
       />
       <div className="text-white pt-10 sm:pt-12 md:pt-16 pb-[100px] sm:pb-24 md:pb-28 lg:pb-36 xl:pb-[185px] max-w-[1180px] px-10 sm:px-5 mx-auto">
         <div className="relative">
