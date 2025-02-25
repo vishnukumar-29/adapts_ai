@@ -59,7 +59,7 @@ const Footer = () => {
                 key={i}
                 className="flex flex-col max-sm:w-[37%] gap-2 sm:gap-3"
               >
-                <h3 className="montserrat text-white font-semibold text-sm sm:text-base">
+                <h3 className="montserrat text-white font-semibold text-sm sm:text-base mb-2">
                   {obj.title}
                 </h3>
                 {obj.linkList.map((data, index) => (

@@ -79,7 +79,7 @@ const ContactUs: React.FC = () => {
   };
 
   return (
-    <div className="pt-24 lg:pt-[140px] container max-w-[1164px] xl:px-3 mx-auto">
+    <div className="container pt-20 md:pt-28 lg:pt-0 max-w-[1164px] xl:px-3 mx-auto">
       <div className="flex flex-row flex-wrap items-center justify-center">
         <div className="custom-lg:w-6/12 md:w-8/12 w-full">
           <Badge className="tracking-[2px] custom-lg:!ml-px !text-white w-max">
@@ -103,40 +103,55 @@ const ContactUs: React.FC = () => {
                 <label className="text-white text-base !leading-140 font-Inter font-normal">
                   Name <span className="text-red">*</span>
                 </label>
-                <input autoComplete="off"
+                <input
+                  autoComplete="off"
                   className="bg-transparent outline-none border-white border border-solid rounded p-[7px] text-white lg:text-base text-sm font-normal"
                   type="text"
                   name="name"
                   value={formData.name}
                   onChange={handleChange}
                 />
-                {errors.name && <p className="text-red absolute -bottom-5 text-xs">{errors.name}</p>}
+                {errors.name && (
+                  <p className="text-red absolute -bottom-5 text-xs">
+                    {errors.name}
+                  </p>
+                )}
               </div>
               <div className="flex flex-col gap-2 relative">
                 <label className="text-white text-base !leading-140 font-Inter font-normal">
                   Company name <span className="text-red">*</span>
                 </label>
-                <input autoComplete="off"
+                <input
+                  autoComplete="off"
                   className="bg-transparent outline-none border-white border border-solid rounded p-[7px] text-white lg:text-base text-sm font-normal"
                   type="text"
                   name="companyName"
                   value={formData.companyName}
                   onChange={handleChange}
                 />
-                {errors.companyName && <p className="text-red absolute -bottom-5 text-xs">{errors.companyName}</p>}
+                {errors.companyName && (
+                  <p className="text-red absolute -bottom-5 text-xs">
+                    {errors.companyName}
+                  </p>
+                )}
               </div>
               <div className="flex flex-col gap-2 relative">
                 <label className="text-white text-base !leading-140 font-Inter font-normal">
                   Email <span className="text-red">*</span>
                 </label>
-                <input autoComplete="off"
+                <input
+                  autoComplete="off"
                   className="bg-transparent outline-none border-white border border-solid rounded p-[7px] text-white lg:text-base text-sm font-normal"
                   type="text"
                   name="email"
                   value={formData.email}
                   onChange={handleChange}
                 />
-                {errors.email && <p className="text-red absolute -bottom-5 text-xs">{errors.email}</p>}
+                {errors.email && (
+                  <p className="text-red absolute -bottom-5 text-xs">
+                    {errors.email}
+                  </p>
+                )}
               </div>
               <Cta type="submit" className="!mt-3">
                 Sign Up
