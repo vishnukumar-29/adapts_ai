@@ -6,7 +6,7 @@ import Badge from '../common/Badge'
 
 const Featured = () => {
   return (
-    <div className="">
+    <div className="relative -z-10">
       <div className="container max-w-[1140px] xl:px-0 pb-12 md:pb-20">
         <div className="flex md:flex-row flex-col justify-between gap-[22px] items-center">
           <Image

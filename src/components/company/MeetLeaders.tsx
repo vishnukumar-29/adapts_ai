@@ -10,14 +10,14 @@ import { MEET_LEADERS_DATA_LIST } from "@/utils/helper";
 
 const MeetLeaders = () => {
   return (
-    <div className="relative pt-24 lg:pt-[140px]">
-      {["top-[-1%]", "top-[32%] rotate-180", "bottom-[-18%] md:bottom-[-30%]"].map((pos, index) => (
+    <div className="relative">
+      {["top-[-10%]", "top-[32%] rotate-180", "bottom-[-18%] md:bottom-[-30%]"].map((pos, index) => (
         <Image
           key={index}
-          width={199}
-          height={199}
+          width={300}
+          height={300}
           alt="vector decoration"
-          className={`absolute ${pos} max-md:hidden pointer-events-none ${index === 2 ? "end-0" : index === 1 ? "start-0" : "end-0"}`}
+          className={`absolute ${pos} max-md:hidden opacity-75  pointer-events-none ${index === 2 ? "end-0" : index === 1 ? "start-0" : "end-0"}`}
           src="/assets/images/webp/meet-vactor.webp"
         />
       ))}

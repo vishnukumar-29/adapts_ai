@@ -10,8 +10,8 @@ import FastTrack from "@/components/FastTrack";
 
 export default function Home() {
   return (
-    <div>
-      <div className="overflow-hidden">
+    <div className="overflow-hidden">
+      <div className="">
         <div className="bg-pricing-hero bg-center bg-cover bg-no-repeat">
           <Navbar />
           <Hero />

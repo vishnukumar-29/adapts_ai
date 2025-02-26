@@ -6,22 +6,15 @@ import HeadingBox from "../common/HeadingBox";
 
 const Hero = () => {
   return (
-    <div className="pt-[50px] lg:mb-3 relative z-10">
-      <Image
-        width={146}
-        height={624}
-        src="/assets/images/pricing/webp/gradient-left-layer.webp"
+    <div className="pt-[50px] pb-24 lg:pb-[140px] lg:mb-3 relative z-10">
+      <Image src="/assets/images/bootstrapper/webp/hero-top-right-ellipse.webp" alt="hero-top-right" className="pointer-events-none lg:top-[-20%] opacity-85 bottom-1/4 right-0 absolute" width={524} height={177}/>
+  <Image
+        width={546}
+        height={240}
+        src="/assets/images/blog/webp/left-blog-ellipse.webp"
         alt="gradient-left-layer"
-        className="max-w-[146px] w-full h-[624px] z-10 pointer-events-none rotate-[60deg] right-0 absolute -top-[70%]"
-      />
-      <Image
-        width={146}
-        height={624}
-        src="/assets/images/pricing/webp/gradient-right-layer.webp"
-        alt="gradient-left-layer"
-        className="max-w-[146px] w-full h-[624px] z-10 pointer-events-none -rotate-[60deg] left-0 absolute -top-[70%]"
-      />
-      <div className="container max-w-[1164px] mx-auto">
+        className="z-10 pointer-events-none opacity-85 left-[-10%] absolute -top-[40%]"
+      />      <div className="container max-w-[1164px] mx-auto">
          <PrimaryHeading className="my-4">
               There’s a Better Path to<HeadingBox> Modern Application</HeadingBox>
         </PrimaryHeading>
