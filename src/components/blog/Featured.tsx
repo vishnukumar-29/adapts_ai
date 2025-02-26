@@ -8,10 +8,10 @@ const Featured = () => {
   return (
     <div className="relative -z-10">
       <div className="container max-w-[1140px] xl:px-0 pb-12 md:pb-20">
-        <div className="flex md:flex-row flex-col justify-between gap-[22px] items-center">
+        <div className="flex md:flex-row flex-col gap-[22px] items-center">
           <Image
             src="/assets/images/blog/webp/featured-blog.webp"
-            className="rounded-xl lg:max-w-[363px] md:max-w-[360px] max-w-[580px] object-cover w-full h-[340px]"
+            className="rounded-xl lg:max-w-[363px] md:max-w-[360px] max-w-[580px] object-cover w-full h-[358px]"
             alt="fleatured-blog"
             width={363}
             height={358}
@@ -20,11 +20,11 @@ const Featured = () => {
             <Badge className="max-w-[104px] tracking-[2px] md:!ml-px !text-white">
               FEATURED
             </Badge>
-            <Paragraph className="font-semibold xl:!leading-121 lg:my-3.5 md:text-start text-center my-2.5 text-base lg:text-xl xl:!text-2xl">
+            <Paragraph className="font-semibold max-w-[685px] xl:!leading-121 lg:my-3.5 md:text-start text-center my-2.5 text-xl lg:text-2xl xl:!text-custom-2xl">
               Adapts AI Launches DevAssist: Empowering Developers with Real-Time
               Contextual Support
             </Paragraph>
-            <Paragraph className="lg:mb-[23px] !leading-160 mb-3 md:text-start text-center">
+            <Paragraph className="lg:mb-[23px] xl:!text-base max-w-[673px] !leading-160 mb-3 md:text-start text-center">
               In today’s fast-paced development environment, efficiency and
               accuracy are paramount. Adapts AI is proud to introduce DevAssist,
               an intelligent AI-powered assistant designed to provide developers
