@@ -3,7 +3,7 @@ import Icons from "./Icons";
 
 interface HeadingBoxProps {
   children: ReactNode;
-  className?: String;
+  className?: string;
 }
 
 const HeadingBox: React.FC<HeadingBoxProps> = ({
@@ -12,8 +12,8 @@ const HeadingBox: React.FC<HeadingBoxProps> = ({
 }) => {
   return (
     <span
-      className={`border-gradient-heading  inline-block pl-2 pe-2 max-sm:my-1 sm:pe-1  mx-1 relative ${className}`}>
-      {" "}
+      className={`relative inline-block pl-2 pe-2 max-sm:my-1 sm:pe-1 mx-1 ${className}`}
+    >
       <Icons
         className="absolute z-50 top-0 left-0 -translate-y-1/2 -translate-x-1/2"
         icon="headingBoxElapses"
@@ -30,7 +30,10 @@ const HeadingBox: React.FC<HeadingBoxProps> = ({
         className="absolute z-50 bottom-0 right-0 translate-y-1/2 translate-x-1/2"
         icon="headingBoxElapses"
       />
+
       <span className="inline-block text-gradient relative">{children}</span>
+
+      <span className="absolute inset-0 border-[2px] border-transparent animate-gradient-border rounded-md pointer-events-none" />
     </span>
   );
 };

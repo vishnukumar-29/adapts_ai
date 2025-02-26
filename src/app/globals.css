@@ -289,3 +289,19 @@ svg .wave-1-form-animatete-draw-1 {
     stroke-dashoffset: 0;
   }
 }
+@keyframes gradient-border {
+  0% {
+    border-image-source: linear-gradient(45deg, #ff00ff, #37ffff);
+  }
+  50% {
+    border-image-source: linear-gradient(135deg, #ffffff, #0000ff);
+  }
+  100% {
+    border-image-source: linear-gradient(45deg, #ff00ff, #00ffff);
+  }
+}
+
+.animate-gradient-border {
+  border-image-slice: 5;
+  animation: gradient-border 3s linear infinite;
+}
