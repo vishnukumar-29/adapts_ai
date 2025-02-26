@@ -24,11 +24,15 @@ svg path {
 .text-gradient {
   @apply bg-main-linear bg-clip-text text-transparent;
 }
+.text-gradient-nav {
+  @apply bg-white bg-clip-text text-transparent;
+}
+
 
 .border-gradient-white::after {
   content: "";
   position: absolute;
-  border: 1.5px solid transparent;
+  border: 2.8px solid transparent;
   -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
   mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: destination-out;
@@ -60,6 +64,19 @@ svg path {
   z-index: -1;
   pointer-events: none;
   @apply border-gradient-white absolute inset-0 bg-hero-btn-linear bg-origin-border z-10;
+}
+.border-gradient-color-blog-card:after {
+  content: "";
+  position: absolute;
+  border-radius: 12px;
+  border: 2px solid transparent;
+  -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+  z-index: -1;
+  pointer-events: none;
+  @apply  absolute inset-0 bg-architecture bg-origin-border z-10;
 }
 
 .border-gradient-heading::after {
@@ -256,17 +273,19 @@ svg path {
   @apply bg-button-linear-revert rounded-full;
 }
 
-@keyframes draw {
-  from {
-    stroke-dashoffset: 516.2769775390625px;
-  }
-  to {
-    stroke-dashoffset: 0;
-  }
-}
+
 
 svg .wave-1-form-animatete-draw-1 {
-  stroke-dasharray: 516.2769775390625px;
-  stroke-dashoffset: 516.2769775390625px;
-  animation: draw 3s linear infinite alternate;
+  stroke-dasharray: 300; 
+  stroke-dashoffset: 300;
+  animation: draw-wave 3s linear infinite; 
+}
+
+@keyframes draw-wave {
+  0% {
+    stroke-dashoffset: 300;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
 }

@@ -445,32 +445,35 @@ const Icons = ({
       </svg>
     ),
     formFirst: (
-      <svg
-        className={className}
-        width="160"
-        height="121"
-        viewBox="0 0 160 121"
-        fill="none"
-        xmlns="http://www.w3.org/2000/svg">
-        <path
-          d="M0 72.4299C13.6667 99.7633 46.6 143.03 69 97.4299M69 97.4299C74.3469 58.2673 77.4885 -7.1084 54.5012 3.05982C44.6218 7.4299 39.2943 18.5563 38.8647 29.3506C38.1865 46.3929 44.0844 71.655 69 97.4299ZM69 97.4299C75.6667 107.097 93.3 121.33 110.5 100.93M110.5 100.93C115.442 91.5664 122.17 73.8606 118.426 63.3024C116.453 57.7397 108.822 57.5386 105.589 62.4764C101.11 69.3164 99.4794 81.6442 110.5 100.93ZM110.5 100.93C115 109.43 131 124.63 159 117.43"
-          stroke="url(#paint0_linear_2001_2051)"
-          strokeWidth="3"
-          className="wave-1-form-animatete-draw-1"></path>
-        <defs>
-          <linearGradient
-            id="paint0_linear_2001_2051"
-            x1="0.272813"
-            y1="119.107"
-            x2="103.202"
-            y2="15.1595"
-            gradientUnits="userSpaceOnUse">
-            <stop stopColor="#DF2BFF"></stop>
-            <stop offset="1" stopColor="#00B7FF"></stop>
-          </linearGradient>
-        </defs>
-      </svg>
-    ),
+    <svg
+      className={className}
+      width="160"
+      height="121"
+      viewBox="0 0 160 121"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <path
+        d="M0 72.4299C13.6667 99.7633 46.6 143.03 69 97.4299M69 97.4299C74.3469 58.2673 77.4885 -7.1084 54.5012 3.05982C44.6218 7.4299 39.2943 18.5563 38.8647 29.3506C38.1865 46.3929 44.0844 71.655 69 97.4299ZM69 97.4299C75.6667 107.097 93.3 121.33 110.5 100.93M110.5 100.93C115.442 91.5664 122.17 73.8606 118.426 63.3024C116.453 57.7397 108.822 57.5386 105.589 62.4764C101.11 69.3164 99.4794 81.6442 110.5 100.93ZM110.5 100.93C115 109.43 131 124.63 159 117.43"
+        stroke="url(#paint0_linear_2001_2051)"
+        strokeWidth="3"
+        className="wave-1-form-animatete-draw-1"
+      ></path>
+      <defs>
+        <linearGradient
+          id="paint0_linear_2001_2051"
+          x1="0.272813"
+          y1="119.107"
+          x2="103.202"
+          y2="15.1595"
+          gradientUnits="userSpaceOnUse"
+        >
+          <stop stopColor="#DF2BFF"></stop>
+          <stop offset="1" stopColor="#00B7FF"></stop>
+        </linearGradient>
+      </defs>
+    </svg>
+  )
   };
 
   return icon && iconsList[icon];

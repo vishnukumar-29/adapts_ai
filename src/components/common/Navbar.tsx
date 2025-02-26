@@ -61,7 +61,7 @@ const Navbar = () => {
             <div className="relative">
               <button
                 onClick={() => setDropDown(!dropDown)}
-                className="flex items-center gap-x-1 font-normal leading-normal text-xl xl:text-base relative after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-[1px] after:bg-button-linear hover:after:w-full after:transition-all after:ease-linear after:duration-300">
+                className="flex items-center gap-x-1 font-normal text-gradient-nav hover:bg-main-linear leading-normal text-xl xl:text-base relative after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-[1px] after:bg-button-linear hover:after:w-full after:transition-all after:ease-linear after:duration-300">
                 The Platform
                 <Image
                   width={8.3}
@@ -97,9 +97,9 @@ const Navbar = () => {
               <Link
                 key={index}
                 href={`/${obj.toLowerCase().replace(/ /g, "-")}`}
-                className={`font-normal leading-normal  text-xl xl:text-base relative after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-[1px] after:bg-button-linear hover:after:w-full after:transition-all after:ease-linear after:duration-300 ${
+                className={`font-normal leading-normal text-gradient-nav hover:bg-main-linear text-xl xl:text-base relative after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-[1px] after:bg-button-linear hover:after:w-full after:transition-all after:ease-linear after:duration-300 ${
                   pathName.replace(/\//g, "") ===
-                    obj.toLowerCase().replace(/ /g, "-") && "after:!w-full"
+                    obj.toLowerCase().replace(/ /g, "-") && "after:!w-full bg-main-linear"
                 }`}>
                 {obj}
               </Link>

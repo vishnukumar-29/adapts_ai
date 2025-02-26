@@ -23,7 +23,7 @@ const BlogCards: React.FC = () => {
             (data: BlogCardData, index: number) => (
               <div
                 key={index}
-                className="rounded-xl group hover:shadow-lg hover:shadow-off-blue-200 duration-300 lg:max-w-[353px] max-w-[450px] flex flex-col items-center w-full border-2 min-h-[417px] h-full py-[22px] max-lg:mx-auto pl-5 pr-[18px] bg-off-blue-300 border-off-blue-200"
+                className="rounded-xl group hover:shadow-lg hover:shadow-off-blue-200 relative duration-300 lg:max-w-[353px] max-w-[450px] flex flex-col items-center w-full min-h-[417px] h-full py-[22px] max-lg:mx-auto pl-5 pr-[18px] bg-off-blue-300 border-gradient-color-blog-card"
               >
                 <Image
                   src={data.images}
