@@ -30,6 +30,7 @@ export default {
         "off-blue-400": "#407BFF3D",
         "off-blue-500": "#070d1a",
         skyblue: "#00B6FF",
+        sky: "#00B7FF",
         "dark-black": "#060606",
         "off-white": "#FAFAFA0A",
         "light-pink": "#C540E8",
@@ -80,6 +81,8 @@ export default {
           "linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
         "hero-btn-linear":
           "linear-gradient(298.31deg, #DF2BFF 44.17%, #00B7FF 35.1%)",
+        "btn-linear-p":
+          "linear-gradient(53.31deg, #DF2BFF 0.17%, #ffffff00 75.1%)",
         "button-linear":
           "linear-gradient(298.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
         "nav-linear":
