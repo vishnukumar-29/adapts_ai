@@ -9,9 +9,9 @@ import HeadingBox from "./common/HeadingBox";
 
 const Hero = () => {
   const HERO_CARD_LIST = [
-    "Complete bootstrapped app from requirements - ready to deploy.",
-    "Upgrade your legacy applications into secure modern tech stack.",
-    "Maintain and manage existing applications with AI-agents.",
+    "Reverse engineer application code into detailed specs and diagrams.",
+    "Up-to-date wiki for maintenance and modernization requirements.",
+    "Generate modern application with confidence of complete coverage.",
   ];
   return (
     <div className="relative z-50">
@@ -40,16 +40,17 @@ const Hero = () => {
           />
 
           <Badge className="max-w-[119px] sm:max-w-[157px]">
-            modernization
+            AI-POWERED modernization
           </Badge>
 
           <PrimaryHeading className="my-4">
-            Reduce Your App<HeadingBox>Modernization</HeadingBox> Efforts by 90%
+            Deconstructing Code to<HeadingBox>Modernize</HeadingBox> with
+            Confidence
           </PrimaryHeading>
 
           <Paragraph className="text-center max-sm:max-w-[360px] mx-auto">
-            Adapts.ai automates app modernization, saving you 90% of the effort
-            and time
+            Our GenAI-powered engine can save over 80% effort by understanding
+            your existing code and driving modernization.
           </Paragraph>
           <div className="mt-8 flex gap-4 items-center justify-center max-sm:flex-col max-sm:max-w-[340px] mx-auto max-sm:px-2">
             <Cta className="max-sm:w-full text-nowrap max-sm:!text-sm max-md:!py-3.5 max-md:h-[49px] ">

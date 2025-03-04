@@ -7,14 +7,15 @@ const Teams = () => {
   return (
     <div className="overflow-hidden text-white max-w-[1920px] mx-auto pb-8 md:pb-10 xl:pb-[120px] px-5">
       <Heading className="max-sm:max-w-[290px] mx-auto">
-        Built for Teams That <span>Lead the</span> Market
+        Trusted by leaders that <span>Prioritize</span> efficiency
       </Heading>
       <div className="relative w-full overflow-hidden">
         <div className="slide_container flex whitespace-nowrap mt-4 sm:mt-6 md:mt-8 xl:mt-10">
           {[...TEAMS_DATA_LISTS, ...TEAMS_DATA_LISTS].map((image, i) => (
             <div
               key={i}
-              className="mx-3.5 md:mx-[27px] flex items-center shrink-0">
+              className="mx-3.5 md:mx-[27px] flex items-center shrink-0"
+            >
               <Image
                 loading="lazy"
                 width={200}
