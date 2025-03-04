@@ -45,7 +45,7 @@ const Hero: React.FC = () => {
         height={177}
       />
       <div className="container max-w-[1140px] md:px-5 sm:px-3 xl:px-0">
-        <div className="md:pt-20 pt-10 lg:pb-24 pb-14 md:pb-[121px]">
+        <div className="pt-10 sm:pt-12 md:pt-16 pb-24 lg:pb-[140px]">
            <PrimaryHeading className="mb-4">
             Your Code <HeadingBox>Explained in Wiki</HeadingBox>
           </PrimaryHeading>
