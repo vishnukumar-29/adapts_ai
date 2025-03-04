@@ -6,6 +6,7 @@ import Cta from "./Cta";
 import Icons from "./Icons";
 import { usePathname } from "next/navigation";
 import LayerBlock from "./LayerBlock";
+import NavMenu from "./NavMenu";
 
 const Navbar = () => {
   const [mobileNavigation, setMobileNavigation] = useState(false);
@@ -39,7 +40,7 @@ const Navbar = () => {
         trigger={dropDown}
       />
 
-      <div className="p-3.5 sm:p-5 md:py-[23px] md:px-6  max-w-[1188px] bg-dark-black mx-auto text-alabaster flex justify-between w-full border-2 border-solid border-transparent rounded-lg sm:rounded-xl border-gradient-white after:absolute after:inset-0 after:bg-nav-linear after:bg-origin-border after:rounded-sm sm:after:rounded-xl after:z-10 backdrop-blur-[50px] relative z-50">
+      <div className="p-3.5  sm:p-5 md:py-[23px] md:px-6  max-w-[1188px] bg-dark-black mx-auto text-alabaster flex justify-between w-full rounded-lg sm:rounded-xl border-gradient-white after:absolute after:inset-0 after:bg-nav-linear after:bg-origin-border after:rounded-sm sm:after:rounded-xl after:z-10 backdrop-blur-[50px] relative z-50">
         <Link href="/">
           <Image
             width={228}
@@ -51,17 +52,17 @@ const Navbar = () => {
             className="max-md:w-[109px]"
           />
         </Link>
-        <div className="flex items-center gap-4">
+        <div className="flex items-center  gap-4">
           <div
-            className={`flex items-center gap-3 xl:gap-6 max-xl:absolute max-xl:top-full max-xl:translate-y-3 max-xl:rounded-md max-xl:min-w-[300px] max-sm:w-full max-xl:py-6 max-xl:right-0 max-xl:flex-col max-xl:bg-main-linear max-xl:p-5 max-xl:z-10 max-xl:transition-all max-xl:duration-300 max-xl:ease-linear ${
+            className={`flex items-center gap-3 max-md:min-h-[454px] xl:gap-6 max-xl:absolute max-xl:top-full max-xl:translate-y-3 max-xl:rounded-md max-xl:min-w-[300px] max-sm:w-full max-xl:py-6 max-xl:right-0 max-xl:flex-col max-xl:bg-main-linear max-xl:p-5 max-xl:z-10 max-xl:transition-all max-xl:duration-300 max-xl:ease-linear ${
               mobileNavigation
                 ? "max-xl:translate-x-0"
                 : "max-xl:translate-x-[200%]"
             }`}>
-            <div className="relative">
+            <div className="">
               <button
                 onClick={() => setDropDown(!dropDown)}
-                className="flex items-center gap-x-1 font-normal text-gradient-nav hover:bg-main-linear leading-normal text-xl xl:text-base relative after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-[3px] after:bg-button-linear hover:after:w-full after:transition-all after:ease-linear after:duration-300">
+                className="flex items-center gap-x-1 font-normal text-gradient-nav leading-normal text-xl xl:text-base relative after:rounded-full after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-0.5 after:bg-button-linear hover:after:w-full after:transition-all after:ease-linear after:duration-300">
                 The Platform
                 <Image
                   width={8.3}
@@ -76,12 +77,13 @@ const Navbar = () => {
                 />
               </button>
               <div
-                className={`bg-button-linear absolute p-3 rounded-xl top-full  flex flex-col gap-y-1 text-center transition-all ease-linear duration-300 z-10 ${
+                className={`w-full max-w-[834px] absolute p-3 rounded-xl xl:top-full max-xl:min-w-[455px] max-[450px]:min-w-[300px] max-sm:top-[10%] max-md:top-[16%] flex flex-col gap-y-1 text-center transition-all ease-linear right-4 max-sm:left-0 max-sm:right-0 xl:left-1/3 xl:-translate-x-1/2 duration-300 z-10 ${
                   !dropDown
                     ? "-translate-y-3 opacity-0 pointer-events-none"
                     : "translate-y-2 opacity-100"
-                }`}>
-                {NAV_LINKS_LIST.map((obj, index) => (
+                  }`}>
+                <NavMenu/>
+                {/* {NAV_LINKS_LIST.map((obj, index) => (
                   <Link
                     key={`${index}`}
                     href={`/${obj.toLowerCase().replace(/ /g, "-")}`}
@@ -90,16 +92,16 @@ const Navbar = () => {
                     }`}>
                     <span className="relative z-10"> {obj}</span>
                   </Link>
-                ))}
+                ))} */}
               </div>
             </div>
             {NAV_LINKS.map((obj, index) => (
               <Link
                 key={index}
                 href={`/${obj.toLowerCase().replace(/ /g, "-")}`}
-                className={`font-normal leading-normal text-gradient-nav hover:bg-main-linear text-xl xl:text-base relative after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-[3px] after:bg-button-linear hover:after:w-full after:transition-all after:ease-linear after:duration-300 ${
+                className={`font-normal leading-normal text-gradient-nav text-xl xl:text-base relative after:rounded-full after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-0.5 after:bg-button-linear hover:after:w-full after:transition-all after:ease-linear after:duration-300 ${
                   pathName.replace(/\//g, "") ===
-                    obj.toLowerCase().replace(/ /g, "-") && "after:!w-full bg-main-linear"
+                    obj.toLowerCase().replace(/ /g, "-") && "after:!w-full"
                 }`}>
                 {obj}
               </Link>

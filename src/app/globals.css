@@ -37,7 +37,8 @@ svg path {
   mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: destination-out;
   mask-composite: exclude;
-  z-index: -1;
+  z-index: -1; 
+  border-radius: 8px !important;
   pointer-events: none;
 }
 
@@ -64,6 +65,19 @@ svg path {
   z-index: -1;
   pointer-events: none;
   @apply border-gradient-white absolute inset-0 bg-hero-btn-linear bg-origin-border z-10;
+}
+.border-gradient-nav-menu:after {
+  content: "";
+  position: absolute;
+  border: 1.5px solid transparent;
+  -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+  z-index: -1;
+  border-radius: 12px;
+  pointer-events: none;
+  @apply border-gradient-white absolute inset-0 bg-ellipse bg-origin-border z-10;
 }
 .border-gradient-color-blog-card:after {
   content: "";
@@ -304,4 +318,36 @@ svg .wave-1-form-animatete-draw-1 {
 .animate-gradient-border {
   border-image-slice: 5;
   animation: gradient-border 3s linear infinite;
+}
+
+@keyframes button-gradient-border {
+  0% {
+    background: linear-gradient(298.31deg, #DF2BFF 0.17%, #00B7FF 75.1%);
+  }
+  50% {
+    background: linear-gradient(118.31deg, #FFFFFF 0.17%, #0000FF 75.1%);
+  }
+  100% {
+    background: linear-gradient(298.31deg, #DF2BFF 0.17%, #00B7FF 75.1%);
+  }
+}
+
+.animate-button-border {
+  position: relative;
+  padding: 2px;
+}
+
+.animate-button-border::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 99px; /* Ensure the border is rounded */
+  padding: 2px; /* Border thickness */
+  background: linear-gradient(298.31deg, #DF2BFF 0.17%, #00B7FF 75.1%);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+  transition: background 4s ease-in-out;
+  animation: button-gradient-border 6s linear infinite;
 }

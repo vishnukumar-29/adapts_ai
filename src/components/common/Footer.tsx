@@ -28,9 +28,8 @@ const Footer = () => {
               />
             </Link>
 
-            <p className="max-w-[365px] max-sm:text-sm mt-5 leading-160 max-sm:px-4 text-lavender-pinocchio">
-              Empowering businesses with intelligent AI solutions. Contact us |
-              Privacy Policy | Terms of Service.
+            <p className="max-w-[365px] max-sm:text-sm mt-5 leading-160 max-sm:px-4 text-alabaster/90">
+            Empowering software engineering teams with intelligent AI solutions.
             </p>
 
             <p className="mt-6 sm:mt-8 text-sm sm:text-base">Follow Us</p>
@@ -59,12 +58,12 @@ const Footer = () => {
                 key={i}
                 className="flex flex-col max-sm:w-[37%] gap-2 sm:gap-3"
               >
-                <h3 className="montserrat text-white font-semibold text-sm sm:text-base mb-2">
+                <h3 className="montserrat text-white font-semibold text-sm sm:text-base mb-1">
                   {obj.title}
                 </h3>
                 {obj.linkList.map((data, index) => (
                   <Link
-                    className="text-sm md:text-base text-mercury text-nowrap hover:text-off-blue-100 font-normal !leading-150 duration-300"
+                    className="text-sm md:text-base text-white/90 text-mercury text-nowrap hover:text-off-blue-100 font-normal !leading-150 duration-300"
                     key={index}
                     href={data.links || "#"}
                     {...(data.links &&
