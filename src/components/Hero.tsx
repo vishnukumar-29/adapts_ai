@@ -58,8 +58,7 @@ const Hero = () => {
             </Cta>
             <Cta
               variant="outline"
-              className="max-sm:w-full py-3.5 max-sm:!text-sm md:!py-[15px] hover:!text-white max-md:h-[49px] md:h-[51.37px] !flex items-center gap-x-2.5 relative justify-center"
-            >
+              className="max-sm:w-full py-3.5 max-sm:!text-sm md:!py-[15px] hover:!text-white max-md:h-[49px] md:h-[51.37px] !flex items-center gap-x-2.5 relative justify-center">
               Watch the Video
               {/* <span className="inline-block">
                 <Icons icon="videoPlay" />
@@ -101,17 +100,11 @@ const Hero = () => {
             {HERO_CARD_LIST.map((obj, index) => (
               <div
                 key={`${index}`}
-                className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 xl:mt-[1px]"
-              >
+                className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 xl:mt-[1px]">
                 <GradientCard
                   className={`h-full flex items-center justify-center bg-[#407BFF1A] ${
-                    index === 1
-                      ? "after:[animation-delay:2.5s]"
-                      : index === 2
-                      ? "after:[animation-delay:5s]"
-                      : ""
-                  }`}
-                >
+                    index === 1 ? "box-2" : index === 2 ? "box-3" : ""
+                  }`}>
                   {obj}
                 </GradientCard>
               </div>
