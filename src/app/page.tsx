@@ -18,7 +18,7 @@ export default function Home() {
       <TransformingSecure />
       <FastTrack />
        <Faq /> 
-     <Footer />
+      <Footer />
       <BackToTop /> 
     </div>
   );

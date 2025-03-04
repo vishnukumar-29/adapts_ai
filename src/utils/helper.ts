@@ -19,8 +19,25 @@ import {
   AZURE_PATH_LINK,
   GOOGLE_CLOUD_PATH_LINK,
   dOCKER_PATH_LINK,
+  BOOTSTRAPPER_PATH_LINK,
 } from "./const";
-import { headers } from "next/headers";
+
+// ================ NAV MENU LISTS =============================
+export const NAV_MENU_LIST = [
+  {
+    url: BOOTSTRAPPER_PATH_LINK,
+    image: "/assets/images/svg/code-wiki.svg",
+    title: "Code to Wiki",
+    description: "Reverse engineer code to detailed specifications and diagrams in a wiki.",
+  },
+  {
+    url: MODERNIZATION_PATH_LINK,
+    image: "/assets/images/svg/modernization.svg",
+    title: "Modernization",
+    description: "Generate modernized application code with confidence from the specifications.",
+  },
+]
+
 
 //===================SOCIAL MEDIA LISTS===================//
 export const SOCIAL_MEDIA_LIST = [
@@ -81,9 +98,8 @@ export const FOOTER_LINKS_LIST = [
   {
     title: "Use cases",
     linkList: [
-      { subtitle: "Software Bootstrapping", SOFTWARE_PATH_LINK },
+      { subtitle: "Code to Wiki", SOFTWARE_PATH_LINK },
       { subtitle: "App Modernization", links: MODERNIZATION_PATH_LINK },
-      { subtitle: "App Maintenance", links: MAINTENANCE_PATH_LINK },
       { subtitle: "Driving Quality", links: DRIVING_PATH_LINK },
     ],
   },

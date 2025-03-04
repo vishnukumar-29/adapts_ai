@@ -99,6 +99,7 @@ export default {
         "pricing-hero": "url('/assets/images/webp/hero-bg.webp')",
         "bootstrapper-hero":
           "url('/assets/images/bootstrapper/webp/bg-hero-bootstrapper.webp')",
+        "nav-menu-icon": "linear-gradient(53.31deg, rgba(223, 43, 255, 0.05) 0.17%, rgba(0, 183, 255, 0.05) 75.1%);"
       },
       borderRadius: {
         32: "32px",
