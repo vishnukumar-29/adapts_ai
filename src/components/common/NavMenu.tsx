@@ -6,7 +6,7 @@ import { NAV_MENU_LIST } from '@/utils/helper'
 
 const NavMenu = () => {
   return (
-    <div className='xl:min-h-[46vh] max-xl:py-10 max-sm:py-4 max-xl:min-w-[455px] max-[450px]:min-w-[300px] w-full max-w-[836px] flex bg-black justify-center items-center'>
+    <div className='py-10 max-sm:py-4 max-xl:min-w-[455px] max-[450px]:min-w-[300px] w-full max-w-[836px] flex bg-black justify-center items-center'>
           <div className="container max-w-[684px] xl:px-0">
               <div className='border-gradient-nav-menu shadow-menu-items rounded-xl xl:px-10 sm:p-8 p-4 xl:py-[30px] relative'>
                    <div className='xl:flex'>

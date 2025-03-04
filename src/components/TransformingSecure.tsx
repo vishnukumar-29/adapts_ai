@@ -222,7 +222,7 @@ const TransformingSecure = () => {
                       {(index === 1 || index === 3) && (
                         <span>{tab.gradientText}</span>
                       )}{" "}
-                      {index === 3 && <span className="!text-white">too</span>}
+                      {index === 3 && <span className="!text-white">too!</span>}
                     </Heading>
                     <Paragraph
                       className={`max-w-[580px] max-md:text-sm max-sm:mx-1 !leading-160 lg:max-w-[461px] max-lg:text-center max-lg:mx-auto ${
