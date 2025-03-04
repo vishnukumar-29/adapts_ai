@@ -62,7 +62,7 @@ const Navbar = () => {
             <div className="">
               <button
                 onClick={() => setDropDown(!dropDown)}
-                className="flex items-center gap-x-1 font-normal text-gradient-nav leading-normal text-xl xl:text-base relative after:rounded-full after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-0.5 after:bg-button-linear hover:after:w-full after:transition-all after:ease-linear after:duration-300">
+                className="flex items-center gap-x-1 font-normal text-gradient-nav leading-normal text-xl xl:text-base relative after:rounded-full after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-0.5 after:xl:bg-button-linear after:!bg-white hover:after:w-full after:transition-all after:ease-linear after:duration-300">
                 The Platform
                 <Image
                   width={8.3}
