@@ -51,7 +51,7 @@ const Faq: React.FC<HeadingProps> = ({ className = "" }) => {
                 </button>
                 <div
                   className={`transition-[max-height] duration-300 ease-in-out overflow-hidden ${
-                    openIndex === index ? "max-h-40" : "max-h-0"
+                    openIndex === index ? "max-h-44" : "max-h-0"
                   }`}
                 >
                   <div className="bg-off-black-300">

@@ -135,7 +135,7 @@ export const TAB_DATA_LIST = [
     description:
       "Connect your existing code repository and let our AI Agents reverse engineer detailed set of business requirements as well as domain specific logic. These detailed requirements are documented and can also be visualized in terms of current architecture, sequence diagrams and entity relationships.",
     imgSmall: "/assets/images/webp/tab-1.webp",
-    imgLarge: "/assets/images/webp/empty.webp",
+    imgLarge: "/assets/images/webp/data-code.webp",
   },
   {
     icon: "window",

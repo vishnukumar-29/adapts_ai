@@ -39,7 +39,7 @@ export default {
         red: "#C00F0C",
       },
       fontSize: {
-        "custom-xl": "64px",
+        "custom-xl": "62px",
         "custom-1xl": "28px",
         "custom-2xl": "32px",
         "custom-3xl": "40px",

@@ -39,7 +39,7 @@ const Hero = () => {
             className="absolute -bottom-3 left-1/2 max-sm:min-h-[165px] -translate-x-1/2 z-0 translate-y-1/2"
           />
 
-          <Badge className="max-w-[119px] sm:max-w-[157px]">
+          <Badge className="max-w-[170px] sm:max-w-[230px]">
             AI-POWERED modernization
           </Badge>
 
@@ -61,9 +61,9 @@ const Hero = () => {
               className="max-sm:w-full py-3.5 max-sm:!text-sm md:!py-[15px] hover:!text-white max-md:h-[49px] md:h-[51.37px] !flex items-center gap-x-2.5 relative justify-center"
             >
               Watch the Video
-              <span className="inline-block">
+              {/* <span className="inline-block">
                 <Icons icon="videoPlay" />
-              </span>
+              </span> */}
             </Cta>
           </div>
         </div>
@@ -103,7 +103,15 @@ const Hero = () => {
                 key={`${index}`}
                 className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 xl:mt-[1px]"
               >
-                <GradientCard className="h-full flex items-center justify-center bg-[#407BFF1A]">
+                <GradientCard
+                  className={`h-full flex items-center justify-center bg-[#407BFF1A] ${
+                    index === 1
+                      ? "after:[animation-delay:2.5s]"
+                      : index === 2
+                      ? "after:[animation-delay:5s]"
+                      : ""
+                  }`}
+                >
                   {obj}
                 </GradientCard>
               </div>

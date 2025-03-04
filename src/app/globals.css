@@ -300,7 +300,7 @@ svg path {
 
 .animate-gradient-border {
   border-image-slice: 5;
-  animation: gradient-border 3s linear infinite;
+  animation: gradient-border 1s linear infinite;
 }
 
 @keyframes button-gradient-border {
