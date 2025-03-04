@@ -7,7 +7,7 @@ import HeadingBox from "../common/HeadingBox";
 
 const Hero = () => {
   return (
-    <div className="pt-[50px] lg:mb-3 relative z-10">
+    <div className="pt-10 sm:pt-12 md:pt-16 lg:mb-3 relative z-10">
       <Image
         width={146}
         height={624}
@@ -23,7 +23,7 @@ const Hero = () => {
         height={177}
       />
       <div className="container max-w-[1164px] mx-auto">
-        <PrimaryHeading className="my-4">
+        <PrimaryHeading className="mb-4">
           AdaptsAI<HeadingBox> Pricing</HeadingBox>
         </PrimaryHeading>
         <Paragraph className="!text-center text-base md:!text-xl !leading-normal mb-2 md:!mb-[10px]">

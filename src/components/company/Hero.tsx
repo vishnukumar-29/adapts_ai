@@ -6,17 +6,24 @@ import HeadingBox from "../common/HeadingBox";
 
 const Hero = () => {
   return (
-    <div className="pt-[50px] pb-24 lg:pb-[140px] lg:mb-3 relative z-10">
-      <Image src="/assets/images/bootstrapper/webp/hero-top-right-ellipse.webp" alt="hero-top-right" className="pointer-events-none lg:top-[-20%] opacity-85 bottom-1/4 right-0 absolute" width={524} height={177}/>
-  <Image
+    <div className="pt-10 sm:pt-12 md:pt-16 pb-24 lg:pb-[140px] lg:mb-3 relative z-10">
+      <Image
+        src="/assets/images/bootstrapper/webp/hero-top-right-ellipse.webp"
+        alt="hero-top-right"
+        className="pointer-events-none lg:top-[-20%] opacity-85 bottom-1/4 right-0 absolute"
+        width={524}
+        height={177}
+      />
+      <Image
         width={546}
         height={240}
         src="/assets/images/blog/webp/left-blog-ellipse.webp"
         alt="gradient-left-layer"
         className="z-10 pointer-events-none opacity-85 left-[-10%] absolute -top-[40%]"
-      />      <div className="container max-w-[1164px] mx-auto">
-         <PrimaryHeading className="my-4">
-              There’s a Better Path to<HeadingBox> Modern Application</HeadingBox>
+      />{" "}
+      <div className="container max-w-[1164px] mx-auto">
+        <PrimaryHeading className="mb-4">
+          There’s a Better Path to<HeadingBox> Modern Application</HeadingBox>
         </PrimaryHeading>
         <p className="max-w-[666px] text-alabaster text-opacity-90 text-base md:text-xl !leading-normal text-center mx-auto font-normal">
           <span className="text-light-pink font-bold"> Our Mission:</span>{" "}

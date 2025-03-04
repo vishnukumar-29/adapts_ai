@@ -82,17 +82,18 @@ export const FaqData = [
     question:
       "Why don’t I just ask ChatGPT to write my tests? How is AdaptsAI different? ",
     faqanswer:
-      "While AdaptsAI generates production-ready code, we highly recommend having a developer review the application before going to production, particularly to address any company specific policy guidelines or functional requirements. This helps ensure your application is properly secured and can handle production workloads.",
+      "At AdaptsAI, we know that safeguarding your code is critical. That's why we have implemented robust security protocols to keep your work secure. Your code is solely used to create detailed functional and technical specifications along with other related documents, and nothing more. We deeply value your intellectual property and take your privacy seriously. Any code or files you upload are processed temporarily to generate the desired results, then automatically deleted—ensuring they are not stored or reused. Moreover, your code is never employed to train or improve any of our AI models.",
   },
   {
-    question: "Can I deploy and go to production without any developer? ",
+    question: "Are my codebases safe with AdaptsAI systems and processes?",
     faqanswer:
-      "While AdaptsAI generates production-ready code, we highly recommend having a developer review the application before going to production, particularly to address any company specific policy guidelines or functional requirements. This helps ensure your application is properly secured and can handle production workloads.",
+      "At AdaptsAI, we know that safeguarding your code is critical. That's why we have implemented robust security protocols to keep your work secure. Your code is solely used to create detailed functional and technical specifications along with other related documents, and nothing more. We deeply value your intellectual property and take your privacy seriously. Any code or files you upload are processed temporarily to generate the desired results, then automatically deleted—ensuring they are not stored or reused. Moreover, your code is never employed to train or improve any of our AI models.",
   },
   {
-    question: "What technologies does AdaptsAI use? ",
+    question:
+      "How does AdaptsAI ensure the accuracy and reliability of the generated wiki? ",
     faqanswer:
-      "While AdaptsAI generates production-ready code, we highly recommend having a developer review the application before going to production, particularly to address any company specific policy guidelines or functional requirements. This helps ensure your application is properly secured and can handle production workloads.",
+      "At AdaptsAI, we know that safeguarding your code is critical. That's why we have implemented robust security protocols to keep your work secure. Your code is solely used to create detailed functional and technical specifications along with other related documents, and nothing more. We deeply value your intellectual property and take your privacy seriously. Any code or files you upload are processed temporarily to generate the desired results, then automatically deleted—ensuring they are not stored or reused. Moreover, your code is never employed to train or improve any of our AI models.",
   },
 ];
 

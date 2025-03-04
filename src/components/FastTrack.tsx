@@ -59,8 +59,8 @@ const FastTrack = () => {
             Modernization Plans
           </Heading>
           <Paragraph className="text-alabaster max-w-[525px] mt-5 text-sm sm:text-base">
-            Bootstrap new apps, modernize existing apps or maintain existing
-            apps at blazing fast turnaround times.
+            Reverse engineer existing code to wiki, leading to high-confidence
+            modernization at blazing fast turnaround times.
           </Paragraph>
 
           <form
