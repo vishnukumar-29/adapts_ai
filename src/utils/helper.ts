@@ -130,15 +130,17 @@ export const FOOTER_LINKS_LIST = [
 export const TAB_DATA_LIST = [
   {
     icon: "robot",
-    title: "AI Chatbots don’t create enterprise-grade ",
+    gradientText:"AI Agents",
+    title: " generating high-fidelity wiki from code ",
     description:
-      "Bootstrap end to end application package including architecture, tests, infrastructure, and deployment code leveraging AdaptsAI’s patented engine. Your apps are secure by design and by default.",
+      "Connect your existing code repository and let our AI Agents reverse engineer detailed set of business requirements as well as domain specific logic. These detailed requirements are documented and can also be visualized in terms of current architecture, sequence diagrams and entity relationships.",
     imgSmall: "/assets/images/webp/tab-1.webp",
     imgLarge: "/assets/images/webp/empty.webp",
   },
   {
     icon: "window",
-    title: "Modernization Doesn’t Have to Mean Failure",
+     gradientText:"Succeed",
+    title: "Modernization projects can Complete and ",
     description:
       "Traditional app modernization often falls short because teams are forced to navigate poorly documented legacy code — an outdated maze that slows progress and drives up costs. It’s time to change the narrative.",
     imgSmall: "/assets/images/webp/tab-2.webp",
@@ -148,7 +150,8 @@ export const TAB_DATA_LIST = [
   },
   {
     icon: "folder",
-    title: "Protected from Legal Risks and IP liability ",
+         gradientText:"Protected",
+    title: " from Legal Risks and IP liability ",
     description:
       "AdaptsAI ensures IP protection by generating custom, original code with no direct replication of copyrighted material. Our LLM engine delivers unique, optimized solutions while maintaining high quality. Users can trust their codebases are free from IP risks, enabling secure, responsible AI innovation.",
     imgSmall: "/assets/images/webp/tab-3.webp",
@@ -156,7 +159,8 @@ export const TAB_DATA_LIST = [
   },
   {
     icon: "ai",
-    title: "AI generated apps need maintenance too!",
+     gradientText:"maintenance ",
+    title: "AI generated apps need",
     description:
       "Business applications demand ongoing maintenance to address new vulnerabilities, ensure reliability, and deliver updates or bug fixes.",
     imgSmall: "/assets/images/webp/tab-4.webp",

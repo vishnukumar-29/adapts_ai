@@ -286,20 +286,6 @@ svg path {
   @apply bg-button-linear-revert rounded-full;
 }
 
-svg .wave-1-form-animatete-draw-1 {
-  stroke-dasharray: 300;
-  stroke-dashoffset: 300;
-  animation: draw-wave 3s linear infinite;
-}
-
-@keyframes draw-wave {
-  0% {
-    stroke-dashoffset: 300;
-  }
-  100% {
-    stroke-dashoffset: 0;
-  }
-}
 @keyframes gradient-border {
   0% {
     border-image-source: linear-gradient(45deg, #ff00ff, #37ffff);
