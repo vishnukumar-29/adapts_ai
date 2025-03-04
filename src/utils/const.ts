@@ -25,5 +25,8 @@ export const JOIN_COMMUNITY_DISCORD_LINK =
 export const AWS_PATH_LINK = "https://aws.amazon.com/";
 export const AZURE_PATH_LINK = "https://azure.microsoft.com/en-us/get-started/azure-portal";
 export const GOOGLE_CLOUD_PATH_LINK = "https://cloud.google.com/";
-export const dOCKER_PATH_LINK="https://www.docker.com/"
+export const dOCKER_PATH_LINK = "https://www.docker.com/"
+export const APACHE_PATH_LINK = "https://id.apache.org/"
+export const GIT_AI_PATH_LINK = "https://github.com/"
+export const FOLDER_PATH_LINK ="/"
   

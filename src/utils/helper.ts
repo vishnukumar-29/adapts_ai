@@ -20,6 +20,9 @@ import {
   GOOGLE_CLOUD_PATH_LINK,
   dOCKER_PATH_LINK,
   BOOTSTRAPPER_PATH_LINK,
+  APACHE_PATH_LINK,
+  GIT_AI_PATH_LINK,
+  FOLDER_PATH_LINK,
 } from "./const";
 
 // ================ NAV MENU LISTS =============================
@@ -167,16 +170,20 @@ export const TAB_DATA_LIST = [
 // ================ BOOTSTRAPPER HERO DESIGN DATA =========================
 export const HERO_ARCHITECTURE_DATA_LIST = [
   {
-    title: "Business Requirements",
-    description:"Features, Business Flow"
+    title: "Technical Specification",
+    description:"Features, Requirements"
   },
    {
-    title: "Domain Specific Logic",
-    description:"Calculations, Protocols"
+    title: "Business/Domain Logic",
+    description:"Rules, Algorithm, Limits "
   },
     {
-    title: "Technical Needs",
-    description:"Cloud, Language, etc."
+    title: "Data Constructs",
+    description:"Data Flow, Data Model"
+  },
+     {
+    title: "Architecture Elements",
+    description:"Design, Sequence Diagrams"
   },
 ]
 
@@ -188,20 +195,16 @@ export const HERO_GIT_DATA_LIST = [
 // ==================== BOOTSTRAPPER SOCIAL DATA =========================
 export const HERO_SOCIAL_DATA_LIST=[
   {
-    icon: "/assets/images/bootstrapper/svg/aws-icon.svg",
-    url:AWS_PATH_LINK
+    icon: "/assets/images/bootstrapper/svg/apache.svg",
+    url:APACHE_PATH_LINK
   },
    {
-    icon: "/assets/images/bootstrapper/svg/azure-icon.svg",
-    url:AZURE_PATH_LINK
+    icon: "/assets/images/bootstrapper/svg/git-ai.svg",
+    url:GIT_AI_PATH_LINK
   },
     {
-    icon: "/assets/images/bootstrapper/svg/google-cloud.svg",
-    url:GOOGLE_CLOUD_PATH_LINK
-  },
-     {
-    icon: "/assets/images/bootstrapper/svg/docker-icon.svg",
-    url:dOCKER_PATH_LINK
+    icon: "/assets/images/bootstrapper/svg/git-folder.svg",
+    url:FOLDER_PATH_LINK
   },
 ]
 export const AI_SOCIAL_DATA_LIST=[
