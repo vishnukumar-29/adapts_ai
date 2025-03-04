@@ -130,15 +130,15 @@ export const FOOTER_LINKS_LIST = [
 export const TAB_DATA_LIST = [
   {
     icon: "robot",
-    title: "AI Chatbots don’t create enterprise-grade ",
+    title: "AI Agents generating high-fidelity wiki from code ",
     description:
-      "Bootstrap end to end application package including architecture, tests, infrastructure, and deployment code leveraging AdaptsAI’s patented engine. Your apps are secure by design and by default.",
+      "Connect your existing code repository and let our AI Agents reverse engineer detailed set of business requirements as well as domain specific logic. These detailed requirements are documented and can also be visualized in terms of current architecture, sequence diagrams and entity relationships.",
     imgSmall: "/assets/images/webp/tab-1.webp",
-    imgLarge: "/assets/images/webp/empty.webp",
+    imgLarge: "/assets/images/webp/data-code.webp",
   },
   {
     icon: "window",
-    title: "Modernization Doesn’t Have to Mean Failure",
+    title: "Modernization projects can Complete and Succeed",
     description:
       "Traditional app modernization often falls short because teams are forced to navigate poorly documented legacy code — an outdated maze that slows progress and drives up costs. It’s time to change the narrative.",
     imgSmall: "/assets/images/webp/tab-2.webp",
