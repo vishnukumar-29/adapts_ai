@@ -108,6 +108,7 @@ export default {
         "shadow-scroll":
           "4px 0px 4px 0px #FFFFFF40 inset, -4px 0px 4px 0px #FFFFFF40 inset",
         tab: "0px 4px 58.7px 0px #00DDFF26",
+        "menu-items": "0px 2px 38.7px 0px #00DDFF26"
       },
       backgroundSize: {
         full: "100% 100%",

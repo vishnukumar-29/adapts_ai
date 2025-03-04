@@ -33,7 +33,7 @@ const CustomCards: React.FC<CustomCardsProps> = ({ data }) => {
                   className={` lg:m-0 mx-auto ${index % 2 ? "lg:max-w-[461px] max-w-[580px]" : "lg:max-w-[515px] max-w-[580px]"}`}
                 >
                   <Heading className="max-w-[330px] md:max-w-[515px] mb-2.5 !font-bold md:mb-4 !text-xl max-lg:mx-auto lg:text-start md:!text-custom-2xl text-white !leading-140">
-                    {obj.title} <span>{obj.gradientTitle}</span>
+                   <span>{obj.gradientTitle}</span> {obj.title} 
                   </Heading>
                   <Paragraph className="opacity-80 max-w-[580px] max-md:!text-sm max-sm:mx-1 !leading-150 lg:max-w-[461px] max-lg:text-center max-lg:mx-auto">
                     {obj.about}

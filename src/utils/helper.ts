@@ -260,21 +260,21 @@ export const PRICING_DATA = [
 
 export const BOOTSTRAPPER_CARD_DATA = [
   {
-    title: "AI Agents transforming business spec to",
-    gradientTitle : "architecture",
-    about : "From business requirements to detailed architecture diagrams, our AI agents save several hours of your senior engineers and architects’ effort. Getting a massive head start for a new app or a new service development was never this easy.",
+    title: " a codebase has never been easier",
+    gradientTitle : "Ramping up",
+    about : "Accelerate onboarding with up-to-date wiki detailing business requirements, app logic, and dependencies—like a seasoned engineer’s insights. Our AI-Powered Onboarding Buddy helps new developers ramp up every step of the way like a true companion.",
     image : "/assets/images/bootstrapper/webp/architecture.webp",
   },
   {
-    title: "Streamline infrastructure creation with modular, ",
-    gradientTitle : "reusable components",
-    about: "The AdaptsAI engine, generates detailed infrastructure-as-code (IaC) that is easy to provision and deploy . You no longer need to build expertise at authoring IaC, in fact the generated IaC is based on industry best practices.",
+    title: " the Tribal Knowledge, ",
+    gradientTitle : "Rebuild and Democratize",
+    about: "Break the shackles from relying on individual’s tribal knowledge and democratize code knowledge across the team, reducing risks to Keeping the Lights On.  SME attritions are hard on the team but the impact can be lowered with the up-to-date architecture, sequence and data flow diagrams.",
     image : "/assets/images/bootstrapper/webp/infrastructure.webp",
   },
   {
-    title: "Secure, High-quality software - ",
-    gradientTitle : "fully documented",
-    about : "AdaptsAI’s agentic platform supercharges the entire process of generating detailed implementation per the requirements provided powered with robust foundational code structures, significantly reducing time to market. AdaptsAI incorporates best practices for security and quality, including automated tests that ensures generated code meets high standards, enhancing product integrity.",
+    title: " with high speed AI code generations  ",
+    gradientTitle : "Keep pace",
+    about : "The world is experiencing unprecedented volume of new code generation with the advent of GenAI revolution. AdaptsAI’s Code to Wiki solution, aides in building subject matter expertise for these unfamiliar codebases and empowers your team to keep pace with innovation.",
     image : "/assets/images/bootstrapper/webp/software.webp",
   }
 ]
