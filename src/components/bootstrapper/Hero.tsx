@@ -23,13 +23,31 @@ interface SocialData {
 const Hero: React.FC = () => {
   return (
     <div className="relative z-10">
-       <Image src="/assets/images/bootstrapper/webp/hero-left-bootom-ellipse.webp" alt="hero-bottom-left" className="pointer-events-none lg:-bottom-1/4 bottom-0 -left-[10%] absolute" width={604} height={177}/>
-          <Image src="/assets/images/bootstrapper/webp/hero-left-top-ellipse.webp" alt="hero-top-left" className="pointer-events-none top-0 -left-[10%] absolute" width={604} height={177}/>
-      <Image src="/assets/images/bootstrapper/webp/hero-top-right-ellipse.webp" alt="hero-top-right" className="pointer-events-none lg:top-[-20%] bottom-1/4 right-0 absolute" width={624} height={177}/>
+      <Image
+        src="/assets/images/bootstrapper/webp/hero-left-bootom-ellipse.webp"
+        alt="hero-bottom-left"
+        className="pointer-events-none lg:-bottom-1/4 bottom-0 -left-[10%] absolute"
+        width={604}
+        height={177}
+      />
+      <Image
+        src="/assets/images/bootstrapper/webp/hero-left-top-ellipse.webp"
+        alt="hero-top-left"
+        className="pointer-events-none top-0 -left-[10%] absolute"
+        width={604}
+        height={177}
+      />
+      <Image
+        src="/assets/images/bootstrapper/webp/hero-top-right-ellipse.webp"
+        alt="hero-top-right"
+        className="pointer-events-none lg:top-[-20%] bottom-1/4 right-0 absolute"
+        width={624}
+        height={177}
+      />
       <div className="container max-w-[1140px] md:px-5 sm:px-3 xl:px-0">
-        <div className="md:pt-20 pt-10 lg:pb-24 pb-14 md:pb-[121px]">
-           <PrimaryHeading className="mb-4">
-             The AI App<HeadingBox>Bootstrapper</HeadingBox>
+        <div className="pt-10 sm:pt-12 md:pt-16 lg:pb-24 pb-14 md:pb-[121px]">
+          <PrimaryHeading className="mb-4">
+            The AI App<HeadingBox>Bootstrapper</HeadingBox>
           </PrimaryHeading>
           <Paragraph className="text-center lg:mb-[107px] lg:!leading-normal mt-4 mb-12 lg:!text-xl">
             Requirements to Application in minutes!
@@ -57,18 +75,24 @@ const Hero: React.FC = () => {
                 height={50}
                 className="absolute sm:top-0 top-[62%] left-1/2 pointer-events-none -translate-x-1/2 translate-y-full block lg:hidden"
               />
-              {HERO_ARCHITECTURE_DATA_LIST.map((data: ArchitectureData, index: number) => (
-                <div
-                  key={index}
-                  className="border-2 relative z-10 px-1 max-w-[255px] flex-col w-full flex justify-center items-center min-h-14 sm:min-h-[76px] border-off-sky-blue rounded-full bg-light-sky-blue"
-                >
-                  <Paragraph className="!font-semibold max-md:!text-sm text-nowrap">{data.title}</Paragraph>
-                  <Paragraph className="text-nowrap max-md:!text-sm">{data.description}</Paragraph>
-                </div>
-              ))}
+              {HERO_ARCHITECTURE_DATA_LIST.map(
+                (data: ArchitectureData, index: number) => (
+                  <div
+                    key={index}
+                    className="border-2 relative z-10 px-1 max-w-[255px] flex-col w-full flex justify-center items-center min-h-14 sm:min-h-[76px] border-off-sky-blue rounded-full bg-light-sky-blue"
+                  >
+                    <Paragraph className="!font-semibold max-md:!text-sm text-nowrap">
+                      {data.title}
+                    </Paragraph>
+                    <Paragraph className="text-nowrap max-md:!text-sm">
+                      {data.description}
+                    </Paragraph>
+                  </div>
+                )
+              )}
             </div>
             <div className="relative z-20 border-gradient-color-hero bg-light-sky-blue after:!rounded-[99px] after:border-2 max-w-[200px] lg:max-w-[121px] min-h-14 sm:h-[61px] text-center flex justify-center items-center w-full rounded-full">
-             <Image
+              <Image
                 src="/assets/images/webp/hero-logo.webp"
                 alt="circle"
                 width={106}
@@ -87,7 +111,7 @@ const Hero: React.FC = () => {
               </Paragraph>
             </div>
             <div className="flex lg:flex-col sm:flex-row flex-col xl:mr-10 max-lg:justify-center lg:max-w-[255px] sm:max-w-full max-w-[255px] relative z-10 w-full gap-3 sm:gap-1.5 md:gap-[13px]">
-                <Image
+              <Image
                 src="/assets/images/webp/hero-logo.webp"
                 alt="circle"
                 width={106}
@@ -133,22 +157,24 @@ const Hero: React.FC = () => {
             </div>
             <div className="relative z-30 border-gradient-color h-full sm:py-6 py-3 px-8 lg:px-[15px] bg-light-sky-blue after:!rounded-[99px] rounded-full after:border-2">
               <div className="flex lg:flex-col flex-row gap-2">
-                {HERO_SOCIAL_DATA_LIST.map((data: SocialData, index: number) => (
-                  <Link
-                    target="blank"
-                    href={data.url}
-                    key={index}
-                    className="border-[1.08px] group bg-light-sky-blue border-dark-purple rounded-full w-[46px] h-[46px] flex justify-center items-center"
-                  >
-                    <Image
-                      src={data.icon}
-                      height={12}
-                      width={21}
-                      className="group-hover:scale-110 duration-300"
-                      alt={data.icon}
-                    />
-                  </Link>
-                ))}
+                {HERO_SOCIAL_DATA_LIST.map(
+                  (data: SocialData, index: number) => (
+                    <Link
+                      target="blank"
+                      href={data.url}
+                      key={index}
+                      className="border-[1.08px] group bg-light-sky-blue border-dark-purple rounded-full w-[46px] h-[46px] flex justify-center items-center"
+                    >
+                      <Image
+                        src={data.icon}
+                        height={12}
+                        width={21}
+                        className="group-hover:scale-110 duration-300"
+                        alt={data.icon}
+                      />
+                    </Link>
+                  )
+                )}
               </div>
             </div>
           </div>
