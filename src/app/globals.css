@@ -36,7 +36,7 @@ svg path {
   mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: destination-out;
   mask-composite: exclude;
-  z-index: -1; 
+  z-index: -1;
   border-radius: 8px !important;
   pointer-events: none;
 }
@@ -317,34 +317,43 @@ svg .wave-1-form-animatete-draw-1 {
   animation: gradient-border 1s linear infinite;
 }
 
-@keyframes button-gradient-border {
+@keyframes gradient-border-move {
   0% {
-    background: linear-gradient(298.31deg, #DF2BFF 0.17%, #00B7FF 75.1%);
-  }
-  50% {
-    background: linear-gradient(118.31deg, #FFFFFF 0.17%, #0000FF 75.1%);
+    background-position: 0% 50%;
   }
   100% {
-    background: linear-gradient(298.31deg, #DF2BFF 0.17%, #00B7FF 75.1%);
+    background-position: 200% 50%;
   }
 }
 
 .animate-button-border {
   position: relative;
-  padding: 2px;
+  display: inline-block;
+  padding: 12px 24px;
+  font-size: 16px;
+  color: white;
+  background: black;
+  border-radius: 50px;
+  overflow: hidden;
 }
 
 .animate-button-border::before {
   content: "";
   position: absolute;
   inset: 0;
-  border-radius: 99px; /* Ensure the border is rounded */
-  padding: 2px; /* Border thickness */
-  background: linear-gradient(298.31deg, #DF2BFF 0.17%, #00B7FF 75.1%);
-  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  border-radius: 50px;
+  padding: 1px; /* Border thickness */
+  background: linear-gradient(90deg, #df2bff, #00b7ff, #ffffff, #df2bff);
+  background-size: 200% 200%;
   mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
-  -webkit-mask-composite: destination-out;
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
   mask-composite: exclude;
-  transition: background 4s ease-in-out;
-  animation: button-gradient-border 6s linear infinite;
+  -webkit-mask-composite: destination-out;
+  animation: gradient-border-move 4s linear infinite;
+}
+.animate-button-border.box-2::after {
+  animation-delay: 20s !important;
+}
+.animate-button-border.box-2::after {
+  animation-delay: 30s !important;
 }
