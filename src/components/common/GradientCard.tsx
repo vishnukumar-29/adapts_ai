@@ -1,21 +1,29 @@
+"use client";
+
 import React, { ReactNode } from "react";
-import Paragraph from "./Paragraph";
 
 interface GradientCardProps {
   children: ReactNode;
-  className?: String;
+  className?: string;
+  isActive?: boolean; // Active card check
 }
 
 const GradientCard: React.FC<GradientCardProps> = ({
   children,
   className = "",
+  isActive = false,
 }) => {
   return (
-    <div
-      className={`px-6 lg:px-8 py-4 w-full lg:py-[22px] relative border-gradient-color rounded-[99px] after:!rounded-[99px] ${className}`}>
-      <Paragraph className="!text-white text-center max-sm:max-w-[360px] !text-opacity-100 ">
-        {children}
-      </Paragraph>
+    <div className={`relative rounded-[99px] overflow-hidden ${className}`}>
+      {isActive ? (
+        <div className="gradient-border">
+          <div className="card-content">{children}</div>
+        </div>
+      ) : (
+        <div className="border border-[#4e8cff] rounded-[99px]">
+          <div className="card-content">{children}</div>
+        </div>
+      )}
     </div>
   );
 };

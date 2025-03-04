@@ -28,7 +28,6 @@ svg path {
   @apply bg-white bg-clip-text text-transparent;
 }
 
-
 .border-gradient-white::after {
   content: "";
   position: absolute;
@@ -76,7 +75,7 @@ svg path {
   mask-composite: exclude;
   z-index: -1;
   pointer-events: none;
-  @apply  absolute inset-0 bg-architecture bg-origin-border z-10;
+  @apply absolute inset-0 bg-architecture bg-origin-border z-10;
 }
 
 .border-gradient-heading::after {
@@ -273,12 +272,10 @@ svg path {
   @apply bg-button-linear-revert rounded-full;
 }
 
-
-
 svg .wave-1-form-animatete-draw-1 {
-  stroke-dasharray: 300; 
+  stroke-dasharray: 300;
   stroke-dashoffset: 300;
-  animation: draw-wave 3s linear infinite; 
+  animation: draw-wave 3s linear infinite;
 }
 
 @keyframes draw-wave {
@@ -304,4 +301,52 @@ svg .wave-1-form-animatete-draw-1 {
 .animate-gradient-border {
   border-image-slice: 5;
   animation: gradient-border 3s linear infinite;
+}
+
+/* Register custom property for rotation */
+@property --border-angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+
+.gradient-border {
+  position: relative;
+  border-radius: 99px;
+  overflow: hidden; /* ensures the pseudo-element stays within the border */
+}
+
+.gradient-border::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: conic-gradient(
+    from var(--border-angle),
+    #DF2BFF 0%,
+    #00B7FF 100%
+  );
+  border-radius: inherit;
+  animation: rotate-border 4s linear infinite;
+  z-index: 0;
+}
+
+/* Inner card content with a solid background */
+.card-content {
+  position: relative;
+  z-index: 1;
+  border-radius: 99px;
+  background: #000; /* change this to your desired solid background color */
+  padding: 24px;  /* adjust padding as needed */
+}
+
+@keyframes rotate-border {
+  0% {
+    --border-angle: 0deg;
+  }
+  100% {
+    --border-angle: 360deg;
+  }
 }

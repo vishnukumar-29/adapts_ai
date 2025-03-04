@@ -1,4 +1,7 @@
+"use client";
+
 import Image from "next/image";
+import { useState, useEffect } from "react";
 import Badge from "./common/Badge";
 import Cta from "./common/Cta";
 import GradientCard from "./common/GradientCard";
@@ -13,6 +16,17 @@ const Hero = () => {
     "Upgrade your legacy applications into secure modern tech stack.",
     "Maintain and manage existing applications with AI-agents.",
   ];
+
+  const [activeCard, setActiveCard] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setActiveCard((prev) => (prev + 1) % HERO_CARD_LIST.length);
+    }, 3000);
+
+    return () => clearInterval(interval);
+  }, []);
+
   return (
     <div className="relative z-50">
       <Image
@@ -22,7 +36,7 @@ const Hero = () => {
         height={510}
         className="absolute opacity-60 bottom-[10%] start-0 z-0 pointer-events-none"
       />
-       <Image
+      <Image
         src="/assets/images/webp/right-ellipse-hero.webp"
         alt="circle"
         width={676}
@@ -51,13 +65,15 @@ const Hero = () => {
             Adapts.ai automates app modernization, saving you 90% of the effort
             and time
           </Paragraph>
+
           <div className="mt-8 flex gap-4 items-center justify-center max-sm:flex-col max-sm:max-w-[340px] mx-auto max-sm:px-2">
             <Cta className="max-sm:w-full text-nowrap max-sm:!text-sm max-md:!py-3.5 max-md:h-[49px] ">
               Book A Demo!
             </Cta>
             <Cta
               variant="outline"
-              className="max-sm:w-full py-3.5 max-sm:!text-sm md:!py-[15px] hover:!text-white max-md:h-[49px] md:h-[51.37px] !flex items-center gap-x-2.5 relative justify-center">
+              className="max-sm:w-full py-3.5 max-sm:!text-sm md:!py-[15px] hover:!text-white max-md:h-[49px] md:h-[51.37px] !flex items-center gap-x-2.5 relative justify-center"
+            >
               Watch the Video
               <span className="inline-block">
                 <Icons icon="videoPlay" />
@@ -65,6 +81,7 @@ const Hero = () => {
             </Cta>
           </div>
         </div>
+
         <div className="pt-14 mt-1 relative z-10 max-sm:-mx-2">
           <Image
             src="/assets/images/webp/hero-logo.webp"
@@ -75,37 +92,20 @@ const Hero = () => {
             className="mx-auto max-sm:size-16 max-lg:size-24 size-[106px] relative z-10"
           />
           <div className="flex flex-wrap pt-8 sm:pt-12 md:pt-16 lg:pt-20 relative justify-center gap-y-4 md:gap-y-6 z-0">
-            <Image
-              src="/assets/images/svg/hero-border-line-straight.svg"
-              alt="circle"
-              width={2}
-              height={8}
-              className="absolute top-0 left-1/2 -translate-x-1/2  max-sm:-translate-y-1/2 max-sm:-top-1"
-            />
-            <Image
-              src="/assets/images/svg/hero-border-line-straight.svg"
-              alt="circle"
-              width={2}
-              height={8}
-              className="absolute top-0 left-1/2 -translate-x-1/2 translate-y-full hidden sm:block lg:hidden"
-            />
-            <Image
-              src="/assets/images/svg/hero-border-line.svg"
-              alt="circle"
-              width={762}
-              height={81}
-              className="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] lg:w-[700px] xl:w-[762px] h-auto hidden sm:block"
-            />
             {HERO_CARD_LIST.map((obj, index) => (
               <div
-                key={`${index}`}
-                className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 xl:mt-[1px]">
-                <GradientCard className="h-full flex items-center justify-center bg-[#407BFF1A]">
+                key={index}
+                className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 xl:mt-[1px]"
+              >
+                <GradientCard
+                  isActive={activeCard === index}
+                  className="h-full flex items-center justify-center bg-[#407BFF1A] transition-all duration-500"
+                >
                   {obj}
                 </GradientCard>
               </div>
             ))}
-          </div>{" "}
+          </div>
         </div>
       </div>
     </div>
