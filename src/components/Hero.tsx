@@ -103,7 +103,15 @@ const Hero = () => {
                 key={`${index}`}
                 className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 xl:mt-[1px]"
               >
-                <GradientCard className="h-full flex items-center justify-center bg-[#407BFF1A]">
+                <GradientCard
+                  className={`h-full flex items-center justify-center bg-[#407BFF1A] ${
+                    index === 1
+                      ? "after:[animation-delay:2.5s]"
+                      : index === 2
+                      ? "after:[animation-delay:5s]"
+                      : ""
+                  }`}
+                >
                   {obj}
                 </GradientCard>
               </div>
