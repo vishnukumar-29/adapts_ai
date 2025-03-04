@@ -14,9 +14,9 @@ const Navbar = () => {
   const pathName = usePathname();
   useEffect(() => {
     if (dropDown || mobileNavigation) {
-      document.documentElement.classList.add("overflow-hidden");
+      document.documentElement.classList.add("max-xl:overflow-hidden");
     } else {
-      document.documentElement.classList.remove("overflow-hidden");
+      document.documentElement.classList.remove("max-xl:overflow-hidden");
     }
   }, [dropDown, mobileNavigation]);
 
@@ -77,7 +77,7 @@ const Navbar = () => {
                 />
               </button>
               <div
-                className={`w-full max-w-[834px] absolute p-3 rounded-xl xl:top-full max-xl:min-w-[455px] max-[450px]:min-w-[300px] max-sm:top-[10%] max-md:top-[16%] flex flex-col gap-y-1 text-center transition-all ease-linear right-4 max-sm:left-0 max-sm:right-0 xl:left-1/3 xl:-translate-x-1/2 duration-300 z-10 ${
+                className={`w-full max-w-[834px] absolute p-3 rounded-xl xl:top-14 max-xl:min-w-[455px] max-[450px]:min-w-[300px] max-sm:top-[10%] max-md:top-[16%] flex flex-col gap-y-1 text-center transition-all ease-linear right-4 max-sm:left-0 max-sm:right-0 xl:left-1/3 xl:-translate-x-1/2 duration-300 z-10 ${
                   !dropDown
                     ? "-translate-y-3 opacity-0 pointer-events-none"
                     : "translate-y-2 opacity-100"
