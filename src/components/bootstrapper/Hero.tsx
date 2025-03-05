@@ -27,15 +27,15 @@ const Hero: React.FC = () => {
         src="/assets/images/bootstrapper/webp/hero-top-right-ellipse.webp"
         alt="hero-top-right"
         className="pointer-events-none lg:top-[-20%] bottom-1/4 right-0 absolute"
-        width={624}
+        width={604}
         height={177}
       />
        <Image
-              width={646}
+              width={606}
               height={240}
               src="/assets/images/blog/webp/left-blog-ellipse.webp"
               alt="gradient-left-layer"
-              className="z-10 pointer-events-none left-[-6%] absolute -top-[80%]"
+              className="z-10 pointer-events-none left-[-6%] absolute -top-[26%]"
             />
       <div className="container max-w-[1140px] md:px-5 sm:px-3 xl:px-0">
         <div className="pt-10 sm:pt-12 md:pt-16 pb-24">
