@@ -33,7 +33,6 @@ const GradientCard: React.FC<GradientCardProps> = ({
       document.head.appendChild(style);
     }
 
-    // Function to start animation sequence
     const startAnimation = () => {
       const cards = document.querySelectorAll(".animated-card");
 
@@ -50,13 +49,11 @@ const GradientCard: React.FC<GradientCardProps> = ({
           duration: 4,
           ease: "none",
           onStart: () => {
-            // Reset previous card border angle
             if (i > 0) {
               gsap.set(cards[i - 1], { "--border-angle": "0deg" });
             }
           },
           onComplete: () => {
-            // Reset the last card when animation restarts
             if (i === cards.length - 1) {
               gsap.set(cards[i], { "--border-angle": "0deg" });
             }
@@ -73,8 +70,8 @@ const GradientCard: React.FC<GradientCardProps> = ({
       ref={cardRef}
       className={`animated-card px-6 lg:px-8 py-4 w-full lg:py-[22px] relative !p-6 rounded-[99px] after:!rounded-[99px] ${className}`}
       style={{
-        background: `linear-gradient(45deg, #172033, #172033 50%, #172033) padding-box,
-                    conic-gradient(from var(--border-angle), #9f52ff 80%, #13abff 86%, #a5b4fc 90%, #6366f1 94%, rgba(100, 116, 139, 0.48)) border-box`,
+        background: `linear-gradient(45deg, #070d1a, #070d1a 50%, #070d1a) padding-box,
+                    conic-gradient(from var(--border-angle), #3695ff 80%, #13abff 86%, #a5b4fc 90%, #6366f1 94%, rgba(100, 116, 139, 0.48)) border-box`,
         border: "3px solid transparent",
         borderRadius: "99px",
         padding: "1px",
