@@ -24,28 +24,21 @@ const Hero: React.FC = () => {
   return (
     <div className="relative z-10">
       <Image
-        src="/assets/images/bootstrapper/webp/hero-left-bootom-ellipse.webp"
-        alt="hero-bottom-left"
-        className="pointer-events-none lg:-bottom-1/4 bottom-0 -left-[10%] absolute"
-        width={604}
-        height={177}
-      />
-      <Image
-        src="/assets/images/bootstrapper/webp/hero-left-top-ellipse.webp"
-        alt="hero-top-left"
-        className="pointer-events-none top-0 -left-[10%] absolute"
-        width={604}
-        height={177}
-      />
-      <Image
         src="/assets/images/bootstrapper/webp/hero-top-right-ellipse.webp"
         alt="hero-top-right"
         className="pointer-events-none lg:top-[-20%] bottom-1/4 right-0 absolute"
         width={624}
         height={177}
       />
+       <Image
+              width={646}
+              height={240}
+              src="/assets/images/blog/webp/left-blog-ellipse.webp"
+              alt="gradient-left-layer"
+              className="z-10 pointer-events-none left-[-6%] absolute -top-[80%]"
+            />
       <div className="container max-w-[1140px] md:px-5 sm:px-3 xl:px-0">
-        <div className="pt-10 sm:pt-12 md:pt-16 pb-24 lg:pb-[140px]">
+        <div className="pt-10 sm:pt-12 md:pt-16 pb-24">
           <PrimaryHeading className="mb-4">
             Your Code <HeadingBox>Explained in Wiki</HeadingBox>
           </PrimaryHeading>
