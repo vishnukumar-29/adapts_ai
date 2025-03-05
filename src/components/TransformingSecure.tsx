@@ -211,7 +211,7 @@ const TransformingSecure = () => {
                       height={182}
                       sizes="100vw"
                       alt="number img"
-                      className="max-lg:mx-auto max-w-[145px] md:max-w-[217px] -mb-2 lg:max-w-[297px] w-full"
+                      className="max-lg:mx-auto max-w-[145px] md:max-w-[217px] -mb-2 max-md:h-[98px] lg:max-w-[297px] w-full"
                       src={tab.imgSmall}
                     />
                     <Heading className="max-w-[330px] md:max-w-[460px] mb-2.5 !font-bold md:mb-4 !text-xl max-lg:mx-auto lg:text-start md:!text-custom-2xl mobile-target-el">

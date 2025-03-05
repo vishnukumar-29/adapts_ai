@@ -33,14 +33,21 @@ const Navbar = () => {
         trigger={mobileNavigation}
       />
       <LayerBlock
-        className="!z-0"
+        className="!z-0 xl:hidden block"
+        onClick={() => {
+          setDropDown(false);
+        }}
+         trigger={mobileNavigation}
+      />
+        <LayerBlock
+        className="!z-0 xl:block hidden"
         onClick={() => {
           setDropDown(false);
         }}
         trigger={dropDown}
       />
 
-      <div className="p-3.5  sm:p-5 md:py-[23px] md:px-6  max-w-[1188px] bg-dark-black mx-auto text-alabaster flex justify-between w-full rounded-lg sm:rounded-xl border-gradient-white after:absolute after:inset-0 after:bg-nav-linear after:bg-origin-border after:rounded-sm sm:after:rounded-xl after:z-10 backdrop-blur-[50px] relative z-50">
+      <div className="p-3.5 sm:p-5 md:py-[23px] md:px-6  max-w-[1188px] bg-dark-black mx-auto text-alabaster flex justify-between w-full rounded-lg sm:rounded-xl border-gradient-white after:absolute after:inset-0 after:bg-nav-linear after:bg-origin-border after:rounded-sm sm:after:rounded-xl after:z-10 backdrop-blur-[50px] relative z-50">
         <Link href="/">
           <Image
             width={228}
