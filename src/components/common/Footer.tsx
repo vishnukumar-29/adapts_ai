@@ -55,14 +55,13 @@ const Footer = () => {
           </div>
           <div className="flex justify-between md:pt-0 flex-wrap gap-x-3 gap-y-6 sm:gap-6 relative z-30 md:gap-8 lg:gap-12 xl:gap-[92px]">
             {FOOTER_LINKS_LIST.map((obj, i) => (
-              <div
+              <ul
                 key={i}
                 className="flex flex-col max-sm:w-[37%] gap-2 sm:gap-3"
               >
-                <h3 className="montserrat text-white font-semibold text-sm sm:text-base mb-1">
+                <li className="montserrat text-white font-semibold text-sm sm:text-base mb-1">
                   {obj.title}
-                </h3>
-                <ul className="space-y-2 sm:space-y-3">
+                </li>
                   {obj.linkList.map((data, index) => (
                     <li key={index}>
                       <Link
@@ -79,8 +78,7 @@ const Footer = () => {
                       </Link>
                     </li>
                   ))}
-                </ul>
-              </div>
+              </ul>
             ))}
           </div>
         </div>
