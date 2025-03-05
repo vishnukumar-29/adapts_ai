@@ -6,18 +6,22 @@ import Cta from "../common/Cta";
 import Link from "next/link";
 import { MEET_LEADERS_DATA_LIST } from "@/utils/helper";
 
-
-
 const MeetLeaders = () => {
   return (
     <div className="relative">
-      {["top-[-10%]", "top-[32%] rotate-180", "bottom-[-18%] md:bottom-[-30%]"].map((pos, index) => (
+      {[
+        "top-[-10%]",
+        "top-[32%] rotate-180",
+        "bottom-[-18%] md:bottom-[-30%]",
+      ].map((pos, index) => (
         <Image
           key={index}
           width={300}
           height={300}
           alt="vector decoration"
-          className={`absolute ${pos} max-md:hidden opacity-75  pointer-events-none ${index === 2 ? "end-0" : index === 1 ? "start-0" : "end-0"}`}
+          className={`absolute ${pos} max-md:hidden opacity-75  pointer-events-none ${
+            index === 2 ? "end-0" : index === 1 ? "start-0" : "end-0"
+          }`}
           src="/assets/images/webp/meet-vactor.webp"
         />
       ))}
@@ -44,8 +48,15 @@ const MeetLeaders = () => {
               <p className="text-center text-alabaster text-base md:text-lg font-normal mb-3.5 !leading-150">
                 {leader.position}
               </p>
-              <Link className="hover:scale-105 duration-300" href={leader.linkedin} target="_blank">
-                <Icons className="mx-auto flex items-center justify-center" icon="linkdinMeet" />
+              <Link
+                className="hover:scale-105 duration-300"
+                href={leader.linkedin}
+                target="_blank"
+              >
+                <Icons
+                  className="mx-auto flex items-center justify-center"
+                  icon="linkdinMeet"
+                />
               </Link>
             </div>
           ))}
@@ -53,7 +64,9 @@ const MeetLeaders = () => {
         <Heading className="mb-7 md:mb-10 text-alabaster">
           Let’s build AdaptsAI <br /> <span>together!</span>
         </Heading>
-        <Cta className="mx-auto flex justify-center items-center">Open Positions</Cta>
+        <Cta className="mx-auto flex justify-center items-center">
+          Open Positions
+        </Cta>
       </div>
     </div>
   );

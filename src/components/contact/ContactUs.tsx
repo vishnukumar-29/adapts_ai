@@ -59,7 +59,10 @@ const ContactUs: React.FC = () => {
     let hasError = false;
 
     Object.keys(formData).forEach((key) => {
-      const error = validateField(key as keyof FormDataType, formData[key as keyof FormDataType]);
+      const error = validateField(
+        key as keyof FormDataType,
+        formData[key as keyof FormDataType]
+      );
       if (error) hasError = true;
       newErrors[key as keyof ErrorsType] = error;
     });
@@ -70,7 +73,6 @@ const ContactUs: React.FC = () => {
 
     console.log("Form Submitted Successfully", formData);
 
-    // Reset Form After Successful Submission
     setFormData({
       name: "",
       companyName: "",

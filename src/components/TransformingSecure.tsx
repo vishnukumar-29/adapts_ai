@@ -33,7 +33,7 @@ const TransformingSecure = () => {
   const width = percentages[activeIndex] || 0;
   useLayoutEffect(() => {
     let ctx = gsap.matchMedia();
-    const sections = gsap.utils.toArray(".scroll-parent"); // Select all sections
+    const sections = gsap.utils.toArray(".scroll-parent"); 
     const numSections = sections.length;
 
     ctx.add(
@@ -55,11 +55,11 @@ const TransformingSecure = () => {
           scrollTrigger: {
             trigger: !isScreenLarge ? ".parent-scroll" : ".large-screen-pin",
             start: !isScreenLarge ? "top 10%" : "top 2%",
-            end: `+=${numSections * 100}%`, // Scroll through all sections
+            end: `+=${numSections * 100}%`, 
             scrub: 2,
             snap: {
-              snapTo: 1 / (numSections - 1), // Snap to full sections
-              duration: 0.3, // Smooth snapping
+              snapTo: 1 / (numSections - 1), 
+              duration: 0.3,
               ease: "none",
             },
             pin: true,
@@ -115,8 +115,8 @@ const TransformingSecure = () => {
         });
       },
       {
-        root: null, // Observe within the viewport
-        threshold: 1, // Fully visible
+        root: null, 
+        threshold: 1, 
       }
     );
 

@@ -1,7 +1,6 @@
 import { ReactNode } from "react"; // ✅ ReactNode import karein
 import "./globals.css";
 
-// ✅ Metadata ka type define karna optional hai
 export const metadata = {
   title: "Adapts.ai",
   description:
@@ -28,7 +27,6 @@ export const metadata = {
   },
 };
 
-// ✅ `children` ko type define karein
 interface RootLayoutProps {
   children: ReactNode;
 }

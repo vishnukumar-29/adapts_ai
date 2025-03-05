@@ -29,7 +29,8 @@ const Footer = () => {
             </Link>
 
             <p className="max-w-[365px] max-sm:text-sm mt-5 leading-160 max-sm:px-4 text-alabaster/90">
-            Empowering software engineering teams with intelligent AI solutions.
+              Empowering software engineering teams with intelligent AI
+              solutions.
             </p>
 
             <p className="mt-6 sm:mt-8 text-sm sm:text-base">Follow Us</p>
@@ -61,21 +62,24 @@ const Footer = () => {
                 <h3 className="montserrat text-white font-semibold text-sm sm:text-base mb-1">
                   {obj.title}
                 </h3>
-                {obj.linkList.map((data, index) => (
-                  <Link
-                    className="text-sm md:text-base text-white/90 text-mercury text-nowrap hover:text-off-blue-100 font-normal !leading-150 duration-300"
-                    key={index}
-                    href={data.links || "#"}
-                    {...(data.links &&
-                      !data.links.startsWith("/") &&
-                      !data.links.startsWith("#") && {
-                        target: "_blank",
-                        rel: "noopener noreferrer",
-                      })}
-                  >
-                    {data.subtitle}
-                  </Link>
-                ))}
+                <ul className="space-y-2 sm:space-y-3">
+                  {obj.linkList.map((data, index) => (
+                    <li key={index}>
+                      <Link
+                        className="text-sm md:text-base text-white/90 text-mercury text-nowrap hover:text-off-blue-100 font-normal !leading-150 duration-300"
+                        href={data.links || "#"}
+                        {...(data.links &&
+                          !data.links.startsWith("/") &&
+                          !data.links.startsWith("#") && {
+                            target: "_blank",
+                            rel: "noopener noreferrer",
+                          })}
+                      >
+                        {data.subtitle}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
               </div>
             ))}
           </div>

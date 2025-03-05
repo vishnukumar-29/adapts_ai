@@ -20,6 +20,17 @@ const Navbar = () => {
     }
   }, [dropDown, mobileNavigation]);
 
+  useEffect(() => {
+    const handleResize = () => {
+      if (window.innerWidth >= 1280) {
+        setDropDown(false);
+      }
+    };
+
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
+
   const NAV_LINKS = ["Enterprise", "Pricing", "Company", "Blog", "Contact"];
   const NAV_LINKS_LIST = ["Bootstrapper", "GenAI"];
 
@@ -37,9 +48,9 @@ const Navbar = () => {
         onClick={() => {
           setDropDown(false);
         }}
-         trigger={mobileNavigation}
+        trigger={mobileNavigation}
       />
-        <LayerBlock
+      <LayerBlock
         className="!z-0 xl:block hidden"
         onClick={() => {
           setDropDown(false);
@@ -65,11 +76,13 @@ const Navbar = () => {
               mobileNavigation
                 ? "max-xl:translate-x-0"
                 : "max-xl:translate-x-[200%]"
-            }`}>
+            }`}
+          >
             <div className="">
               <button
                 onClick={() => setDropDown(!dropDown)}
-                className="flex items-center gap-x-1 font-normal text-gradient-nav leading-normal text-xl xl:text-base relative after:rounded-full after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-0.5 after:xl:bg-button-linear after:!bg-white hover:after:w-full after:transition-all after:ease-linear after:duration-300">
+                className="flex items-center gap-x-1 font-normal text-gradient-nav leading-normal text-xl xl:text-base relative after:rounded-full after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-0.5 after:xl:bg-button-linear after:!bg-white hover:after:w-full after:transition-all after:ease-linear after:duration-300"
+              >
                 The Platform
                 <Image
                   width={8.3}
@@ -84,22 +97,13 @@ const Navbar = () => {
                 />
               </button>
               <div
-                className={`w-full max-w-[834px] absolute p-3 rounded-xl xl:top-14 max-xl:min-w-[455px] max-[450px]:min-w-[300px] max-sm:top-[10%] max-md:top-[16%] flex flex-col gap-y-1 text-center transition-all ease-linear right-4 max-sm:left-0 max-sm:right-0 xl:left-1/3 xl:-translate-x-1/2 duration-300 z-10 ${
+                className={`w-full max-w-[834px] absolute p-3 rounded-xl xl:top-14 max-sm:min-w-full max-xl:min-w-[455px] max-[450px]:min-w-[300px] max-sm:top-[10%] max-md:top-[16%] flex flex-col gap-y-1 text-center transition-all ease-linear right-4 max-sm:left-0 max-sm:right-0 xl:left-1/3 xl:-translate-x-1/2 duration-300 z-10 ${
                   !dropDown
                     ? "-translate-y-3 opacity-0 pointer-events-none"
                     : "translate-y-2 opacity-100"
-                  }`}>
-                <NavMenu/>
-                {/* {NAV_LINKS_LIST.map((obj, index) => (
-                  <Link
-                    key={`${index}`}
-                    href={`/${obj.toLowerCase().replace(/ /g, "-")}`}
-                    className={`font-normal leading-normal text-xl xl:text-base border-b border-b-white border-solid pb-1 inline-block relative after:absolute after:top-0 after:left-0 after:w-full after:h-full after:bg-button-linear-revert after:z-0 after:opacity-0 hover:after:opacity-50 after:transition-all after:duration-300 after:ease-linear ${
-                      pathName === obj
-                    }`}>
-                    <span className="relative z-10"> {obj}</span>
-                  </Link>
-                ))} */}
+                }`}
+              >
+                <NavMenu />
               </div>
             </div>
             {NAV_LINKS.map((obj, index) => (
@@ -109,14 +113,16 @@ const Navbar = () => {
                 className={`font-normal leading-normal text-gradient-nav text-xl xl:text-base relative after:rounded-full after:absolute after:bottom-[-2px] after:left-0 after:w-0 after:h-0.5 after:xl:bg-button-linear after:!bg-white hover:after:w-full after:transition-all after:ease-linear after:duration-300 ${
                   pathName.replace(/\//g, "") ===
                     obj.toLowerCase().replace(/ /g, "-") && "after:!w-full"
-                }`}>
+                }`}
+              >
                 {obj}
               </Link>
             ))}
             <Cta className="mt-5 md:hidden w-full">Sign Up</Cta>
             <Cta
               variant="outline"
-              className="md:hidden w-full hover:!text-white">
+              className="md:hidden w-full hover:!text-white"
+            >
               Log In
             </Cta>
           </div>
@@ -132,7 +138,8 @@ const Navbar = () => {
             onClick={() => {
               setMobileNavigation(!mobileNavigation);
               setDropDown(false);
-            }}>
+            }}
+          >
             <Icons
               icon="hamburger"
               className={`scale-110 sm:scale-150 transition-all duration-300 ease-linear ${

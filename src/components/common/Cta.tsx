@@ -3,7 +3,7 @@ import React, { ReactNode, useState } from "react";
 
 interface CtaProps {
   children: ReactNode;
-  className?: string; // 🔹 Use 'string' instead of 'String'
+  className?: string; 
   type?: "button" | "reset" | "submit"; // 🔹 'reset' was repeated, corrected it
   variant?: "default" | "outline";
 }

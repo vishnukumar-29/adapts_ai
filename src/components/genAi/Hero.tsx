@@ -35,8 +35,6 @@ const Hero = () => {
           Legacy code to requirements to modern stack, saving 90% effort!
         </p>
 
-        {/* table */}
-
         <div className="flex lg:flex-row flex-col gap-24  xl:mb-[122px] md:gap-[90px] lg:gap-16 xl:gap-20 items-center justify-between">
           <div className="relative z-30 border-gradient-color h-full py-5 px-8 lg:px-3.5 bg-off-blue-500 after:!rounded-[99px] rounded-full after:border-2">
             <div className="flex lg:flex-col flex-row gap-2">
