@@ -33,7 +33,7 @@ const TransformingSecure = () => {
   const width = percentages[activeIndex] || 0;
   useLayoutEffect(() => {
     let ctx = gsap.matchMedia();
-    const sections = gsap.utils.toArray(".scroll-parent"); 
+    const sections = gsap.utils.toArray(".scroll-parent");
     const numSections = sections.length;
 
     ctx.add(
@@ -55,10 +55,10 @@ const TransformingSecure = () => {
           scrollTrigger: {
             trigger: !isScreenLarge ? ".parent-scroll" : ".large-screen-pin",
             start: !isScreenLarge ? "top 10%" : "top 2%",
-            end: `+=${numSections * 100}%`, 
+            end: `+=${numSections * 100}%`,
             scrub: 2,
             snap: {
-              snapTo: 1 / (numSections - 1), 
+              snapTo: 1 / (numSections - 1),
               duration: 0.3,
               ease: "none",
             },
@@ -115,8 +115,8 @@ const TransformingSecure = () => {
         });
       },
       {
-        root: null, 
-        threshold: 1, 
+        root: null,
+        threshold: 1,
       }
     );
 
@@ -142,13 +142,12 @@ const TransformingSecure = () => {
         <Heading className="max-w-[950px] px-5 text-center mx-auto mb-8 md:mb-12 lg:mb-[60px]">
           Transforming App Maintenance and <span>Modernization</span> with GenAI
         </Heading>
-        <div className="parent-scroll max-md:overflow-hidden min-h-screen min-[1900px]:flex flex-col justify-center items-center">
+        <div className="parent-scroll max-md:overflow-hidden min-h-screen  min-[1900px]:flex flex-col justify-center items-center large-screen-spacing-animation">
           <div className="flex flex-col items-center justify-between max-sm:overflow-hidden w-full">
             <div
               className={`flex w-full justify-between max-md:ps-5 px-5 xl:px-0 items-center max-w-[1140px] mx-auto relative max-sm:min-w-[500px] max-sm:overflow-visible max-sm:h-16 transition-all duration-300 ease-linear z-50 ${
                 activeIndex >= 2 ? "max-lg:-translate-x-36" : "translate-x-0"
-              }`}
-            >
+              }`}>
               <div
                 className={`h-[2px] max-sm:-translate-y-2 bg-[#407bff] rounded-full absolute bottom-[calc(0%_-_18px)] z-50 left-12 md:left-6 gradient-line`}
               />
@@ -156,15 +155,13 @@ const TransformingSecure = () => {
                 <div
                   id={`btn-tag-${index}`}
                   key={index}
-                  className="flex items-center relative"
-                >
+                  className="flex items-center relative">
                   <div
                     className={`before:pointer-events-none p-3 rounded-md border border-off-blue size-12 md:size-[58px] flex justify-center items-center transition-all duration-300 ease-in-out transform  ${
                       activeIndex === index
                         ? "before:absolute before:top-0 before:left-0 before:w-full before:h-full   before:bg-button-linear-revert before:rounded-md "
                         : "border-off-blue bg-[#0b0b0b] "
-                    }`}
-                  >
+                    }`}>
                     <Icons
                       className="relative z-[200]"
                       icon={tab.icon}
@@ -187,8 +184,7 @@ const TransformingSecure = () => {
                       activeIndex === index
                         ? "before:absolute before:top-0 before:left-0 before:w-full before:h-full before:bg-button-linear-revert before:rounded-full before:z-20 before:transition-all before:duration-300 before:ease-linear"
                         : "border-[#212121] border bg-off-black z-30 "
-                    }`}
-                  ></div>
+                    }`}></div>
                 </div>
               ))}
             </div>
@@ -203,8 +199,7 @@ const TransformingSecure = () => {
                 <div
                   key={index}
                   id={`slide-card-${index}`}
-                  className="flex max-lg:flex-col min-w-full max-w-[1140px] mx-auto min-h-[305px] lg:min-h-[470px]  scroll-parent "
-                >
+                  className="flex max-lg:flex-col min-w-full max-w-[1140px] mx-auto min-h-[305px] lg:min-h-[470px]  scroll-parent ">
                   <div className="lg:pr-10 xl:p-0">
                     <Image
                       width={297}
@@ -227,8 +222,7 @@ const TransformingSecure = () => {
                     <Paragraph
                       className={`max-w-[580px] max-md:text-sm max-sm:mx-1 !leading-160 lg:max-w-[461px] max-lg:text-center max-lg:mx-auto ${
                         readMore !== index && "max-lg:line-clamp-3"
-                      }`}
-                    >
+                      }`}>
                       {tab.description}
                     </Paragraph>
                     {readMore !== index && (
@@ -242,16 +236,14 @@ const TransformingSecure = () => {
                       <Paragraph
                         className={`max-w-[580px] max-md:text-sm max-sm:mx-1 mt-4 !leading-160 lg:max-w-[461px] max-lg:text-center max-lg:mx-auto  ${
                           readMore !== index && "max-lg:hidden"
-                        }`}
-                      >
+                        }`}>
                         {tab.descriptionSecond}
                       </Paragraph>
                     )}{" "}
                   </div>
                   <div
                     className="w-full lg:w-[55%] mt-8 md:mt-10 lg:mt-0 max-h-[396px] shadow-tab max-w-[614px] border-tab-content relative overflow-hidden rounded-xl mx-auto"
-                    style={{ aspectRatio: "16/11.15" }}
-                  >
+                    style={{ aspectRatio: "16/11.15" }}>
                     <Image
                       width={614}
                       height={396}
