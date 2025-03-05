@@ -34,14 +34,15 @@ const GradientCard: React.FC<GradientCardProps> = ({
     }
 
     if (cardRef.current) {
-      gsap.to(cardRef.current, {
+      const tl = gsap.timeline({ repeat: -1 });
+
+      // Each card animates for 4 seconds sequentially
+      tl.to(cardRef.current, {
         "--border-angle": "360deg",
         duration: 4,
-        repeat: -1,
-        transitionDelay:5,
         ease: "none",
-        delay: index * 4,
-      } as gsap.TweenVars);
+        delay: index * 4, // Stagger the start of each card
+      });
     }
   }, [index]);
 
@@ -51,8 +52,8 @@ const GradientCard: React.FC<GradientCardProps> = ({
       className={`px-6 lg:px-8 py-4 w-full lg:py-[22px] relative !p-6 rounded-[99px] after:!rounded-[99px] ${className}`}
       style={{
         background: `linear-gradient(45deg, #172033, #172033 50%, #172033) padding-box,
-                    conic-gradient(from var(--border-angle), rgba(100, 116, 139, 0.48) 80%, #6366f1 86%, #a5b4fc 90%, #6366f1 94%, rgba(100, 116, 139, 0.48)) border-box`,
-        border: "1px solid transparent",
+                    conic-gradient(from var(--border-angle), #9f52ff 80%, #13abff 86%, #a5b4fc 90%, #6366f1 94%, rgba(100, 116, 139, 0.48)) border-box`,
+        border: "3px solid transparent",
         borderRadius: "99px",
         padding: "1px",
         ["--border-angle" as any]: "0deg",

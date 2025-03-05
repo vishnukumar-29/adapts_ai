@@ -99,20 +99,35 @@ const Hero = () => {
               className="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] lg:w-[700px] xl:w-[762px] h-auto hidden sm:block"
             />
             <div className="flex table_parent">
-              {HERO_CARD_LIST.map((obj, index) => (
-                <div
-                  key={`${index}`}
-                  className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 xl:mt-[1px] table_data"
+              <div className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 xl:mt-[1px] table_data">
+                <GradientCard
+                  index={0}
+                  className="h-full flex items-center justify-center bg-[#407BFF1A]"
                 >
-                  <GradientCard
-                    className={`h-full flex items-center justify-center bg-[#407BFF1A] ${
-                      index === 1 ? "box-2" : index === 2 ? "box-3" : ""
-                    }`}
-                  >
-                    {obj}
-                  </GradientCard>
-                </div>
-              ))}
+                  Reverse engineer application code into detailed specs and
+                  diagrams.
+                </GradientCard>
+              </div>
+
+              <div className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 xl:mt-[1px] table_data">
+                <GradientCard
+                  index={1}
+                  className="h-full flex items-center justify-center bg-[#407BFF1A] box-2"
+                >
+                  Up-to-date wiki for maintenance and modernization
+                  requirements.
+                </GradientCard>
+              </div>
+
+              <div className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 xl:mt-[1px] table_data">
+                <GradientCard
+                  index={2}
+                  className="h-full flex items-center justify-center bg-[#407BFF1A] box-3"
+                >
+                  Generate modern application with confidence of complete
+                  coverage.
+                </GradientCard>
+              </div>
             </div>
           </div>
         </div>
