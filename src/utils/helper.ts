@@ -102,7 +102,7 @@ export const FOOTER_LINKS_LIST = [
   {
     title: "Use cases",
     linkList: [
-      { subtitle: "Code to Wiki", SOFTWARE_PATH_LINK },
+      { subtitle: "Code to Wiki", links:BOOTSTRAPPER_PATH_LINK },
       { subtitle: "App Modernization", links: MODERNIZATION_PATH_LINK },
       { subtitle: "Driving Quality", links: DRIVING_PATH_LINK },
     ],
