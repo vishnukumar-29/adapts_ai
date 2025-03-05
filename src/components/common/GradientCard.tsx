@@ -33,23 +33,45 @@ const GradientCard: React.FC<GradientCardProps> = ({
       document.head.appendChild(style);
     }
 
-    if (cardRef.current) {
-      const tl = gsap.timeline({ repeat: -1 });
+    // Function to start animation sequence
+    const startAnimation = () => {
+      const cards = document.querySelectorAll(".animated-card");
 
-      // Each card animates for 4 seconds sequentially
-      tl.to(cardRef.current, {
-        "--border-angle": "360deg",
-        duration: 4,
-        ease: "none",
-        delay: index * 4, // Stagger the start of each card
+      const tl = gsap.timeline({
+        repeat: -1,
+        onRepeat: () => {
+          tl.restart();
+        },
       });
-    }
-  }, [index]);
+
+      cards.forEach((card, i) => {
+        tl.to(card, {
+          "--border-angle": "360deg",
+          duration: 4,
+          ease: "none",
+          onStart: () => {
+            // Reset previous card border angle
+            if (i > 0) {
+              gsap.set(cards[i - 1], { "--border-angle": "0deg" });
+            }
+          },
+          onComplete: () => {
+            // Reset the last card when animation restarts
+            if (i === cards.length - 1) {
+              gsap.set(cards[i], { "--border-angle": "0deg" });
+            }
+          },
+        });
+      });
+    };
+
+    startAnimation();
+  }, []);
 
   return (
     <div
       ref={cardRef}
-      className={`px-6 lg:px-8 py-4 w-full lg:py-[22px] relative !p-6 rounded-[99px] after:!rounded-[99px] ${className}`}
+      className={`animated-card px-6 lg:px-8 py-4 w-full lg:py-[22px] relative !p-6 rounded-[99px] after:!rounded-[99px] ${className}`}
       style={{
         background: `linear-gradient(45deg, #172033, #172033 50%, #172033) padding-box,
                     conic-gradient(from var(--border-angle), #9f52ff 80%, #13abff 86%, #a5b4fc 90%, #6366f1 94%, rgba(100, 116, 139, 0.48)) border-box`,
