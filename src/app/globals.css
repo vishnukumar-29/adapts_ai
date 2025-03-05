@@ -375,3 +375,23 @@ svg path {
 .animate-button-border.box-2::after {
   animation-delay: 30s !important;
 }
+@media (min-height: 800px) and (min-width: 1024px) and (max-width: 1535px) {
+  .large-screen-spacing-animation {
+    @apply !min-h-[unset];
+  }
+}
+@media (min-height: 800px) and (min-width: 1536px) and (max-width: 1919px) {
+  .large-screen-spacing-animation {
+    @apply !min-h-[unset] mt-10;
+  }
+}
+@media (min-height: 800px) and (min-width: 1920px) {
+  .large-screen-spacing-animation {
+    @apply !min-h-[unset] mt-24;
+  }
+}
+@media (min-height: 1700px) and (min-width: 1920px) {
+  .large-screen-spacing-animation {
+    @apply !min-h-[unset] mt-24;
+  }
+}

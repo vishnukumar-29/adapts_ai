@@ -98,18 +98,18 @@ const Hero = () => {
               height={81}
               className="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] lg:w-[700px] xl:w-[762px] h-auto hidden sm:block"
             />
-            <div className="flex table_parent">
-              <div className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 xl:mt-[1px] table_data">
+            <div className="flex flex-col gap-4 sm:gap-0 sm:flex-row">
+              <div className="w-full sm:w-6/12 lg:w-4/12 sm:px-1 md:px-3 lg:px-4 relative z-10 xl:mt-[1px] table_data">
                 <GradientCard
                   index={0}
-                  className="h-full flex items-center justify-center bg-[#407BFF1A]"
+                  className="h-full !text-sm flex items-center justify-center bg-[#407BFF1A]"
                 >
                   Reverse engineer application code into detailed specs and
                   diagrams.
                 </GradientCard>
               </div>
 
-              <div className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 xl:mt-[1px] table_data">
+              <div className="w-full sm:w-6/12 lg:w-4/12 sm:px-1 md:px-3 lg:px-4 relative z-10 xl:mt-[1px] table_data">
                 <GradientCard
                   index={1}
                   className="h-full flex items-center justify-center bg-[#407BFF1A] box-2"
@@ -119,7 +119,7 @@ const Hero = () => {
                 </GradientCard>
               </div>
 
-              <div className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 xl:mt-[1px] table_data">
+              <div className="w-full sm:w-6/12 lg:w-4/12 sm:px-1 md:px-3 lg:px-4 relative z-10 xl:mt-[1px] table_data">
                 <GradientCard
                   index={2}
                   className="h-full flex items-center justify-center bg-[#407BFF1A] box-3"
