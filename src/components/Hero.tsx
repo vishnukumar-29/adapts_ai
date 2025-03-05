@@ -58,7 +58,8 @@ const Hero = () => {
             </Cta>
             <Cta
               variant="outline"
-              className="max-sm:w-full py-3.5 max-sm:!text-sm md:!py-[15px] hover:!text-white max-md:h-[49px] md:h-[51.37px] !flex items-center gap-x-2.5 relative justify-center">
+              className="max-sm:w-full py-3.5 max-sm:!text-sm md:!py-[15px] hover:!text-white max-md:h-[49px] md:h-[51.37px] !flex items-center gap-x-2.5 relative justify-center"
+            >
               Watch the Video
               {/* <span className="inline-block">
                 <Icons icon="videoPlay" />
@@ -97,19 +98,23 @@ const Hero = () => {
               height={81}
               className="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] lg:w-[700px] xl:w-[762px] h-auto hidden sm:block"
             />
-            {HERO_CARD_LIST.map((obj, index) => (
-              <div
-                key={`${index}`}
-                className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 xl:mt-[1px]">
-                <GradientCard
-                  className={`h-full flex items-center justify-center bg-[#407BFF1A] ${
-                    index === 1 ? "box-2" : index === 2 ? "box-3" : ""
-                  }`}>
-                  {obj}
-                </GradientCard>
-              </div>
-            ))}
-          </div>{" "}
+            <div className="flex table_parent">
+              {HERO_CARD_LIST.map((obj, index) => (
+                <div
+                  key={`${index}`}
+                  className="w-full sm:w-6/12 lg:w-4/12 sm:px-3 lg:px-4 relative z-10 xl:mt-[1px] table_data"
+                >
+                  <GradientCard
+                    className={`h-full flex items-center justify-center bg-[#407BFF1A] ${
+                      index === 1 ? "box-2" : index === 2 ? "box-3" : ""
+                    }`}
+                  >
+                    {obj}
+                  </GradientCard>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </div>
