@@ -11,18 +11,8 @@ const NavMenu = () => {
         <div className="border-gradient-nav-menu shadow-menu-items rounded-xl xl:px-10 sm:p-8 p-4 xl:py-[30px] relative">
           <div className="xl:flex">
             <div className="xl:max-w-[229px] max-xl:border-b border-white max-xl:mb-6 max-xl:pb-6 w-full">
-              <Link href="/">
-                <Image
-                  width={228}
-                  height={42}
-                  sizes="100vh"
-                  quality={100}
-                  src="/assets/images/svg/page-logo.svg"
-                  alt="page logo"
-                  className="max-md:w-[109px]"
-                />
-              </Link>
-              <Paragraph className="xl:max-w-[227px] !text-start mt-4">
+             <p className="font-bold lg:text-2xl text-start text-xl text-white !leading-150">Company</p>
+              <Paragraph className="xl:max-w-[227px] !text-start mt-1">
                 A GenAI platform for simplifying software maintenance and
                 modernization meeting industry quality standards.{" "}
               </Paragraph>

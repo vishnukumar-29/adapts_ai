@@ -50,11 +50,11 @@ const Faq: React.FC<HeadingProps> = ({ className = "" }) => {
                   <Icons icon={openIndex === index ? "minus" : "plus"} />
                 </button>
                 <div
-                  className={`transition-[max-height] duration-300 ease-in-out overflow-hidden ${
-                    openIndex === index ? "" : "max-h-0"
+                  className={`duration-300 grid overflow-hidden ${
+                    openIndex === index ? "grid-rows-[1fr]" : "grid-rows-[0fr]"
                   }`}
                 >
-                  <div className="bg-off-black-300">
+                  <div className="bg-off-black-300 overflow-hidden">
                     <div className="!font-Poppins text-xs sm:text-sm max-sm:pe-9 px-2.5 !leading-160 md:px-4 pb-2.5 md:pb-4 md:text-base max-w-[650px] lg:max-w-[797px] text-nobel-grey">
                       {item.faqanswer}
                     </div>
