@@ -1,3 +1,4 @@
+import React from "react";
 import BlogCards from "@/components/blog/BlogCards";
 import Featured from "@/components/blog/Featured";
 import Hero from "@/components/blog/Hero";
