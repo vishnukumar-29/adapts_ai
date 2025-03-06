@@ -63,7 +63,7 @@ const Cards = () => {
           ))}
         </div>
       </div>
-      <div className="w-[69px] blur-[110px] h-[199px] bg-button-linear-revert absolute top-[0%] z-10 left-0 pointer-events-none"></div>
+      <div className="w-[69px] blur-[110px] h-[199px] bg-button-linear-revert absolute top-[6%] z-10 left-0 pointer-events-none"></div>
       <div className="w-[69px] blur-[110px] h-[199px] bg-button-linear-revert absolute top-[35%] z-10 right-0 pointer-events-none"></div>
        <Image src="/assets/images/bootstrapper/webp/bootstrapper-img.webp" className="max-w-[1140px] lg:h-[424px] h-[360px] w-full lg:mt-[142px] md:mt-24 mt-16 rounded-xl xl:px-0 px-4 mx-auto" alt="bootatrapper" width={1140} height={424}/>
     </div>
