@@ -69,7 +69,16 @@ const Hero: React.FC = () => {
                 )}
               </div>
             </div>
-            <div className="flex flex-col lg:max-w-[255px] max-md:max-w-full  mx-auto items-center justify-center w-full relative z-10 gap-3 sm:gap-2 md:gap-[13px]">
+              <div className="border-[1.03px] rounded-full size-11 w-11 h-11 bg-off-black-bg flex justify-center items-center border-off-sky-blue">
+              <Image
+                        src="/assets/images/svg/circle-svg.svg"
+                        height={28}
+                        width={23}
+                        className="group-hover:scale-110 duration-300"
+                        alt="circle"
+                      />
+            </div>
+            <div className="flex flex-col lg:max-w-[255px] max-md:max-w-full  max-md:mx-auto items-center justify-center w-full relative z-10 gap-3 sm:gap-2 md:gap-[13px]">
               <Image
                 src="/assets/images/webp/hero-logo.webp"
                 alt="circle"
@@ -91,7 +100,7 @@ const Hero: React.FC = () => {
                 height={106}
                 className="mx-auto size-10 pointer-events-none absolute top-[90%] sm:top-[92%] left-1/2 -translate-x-1/2 translate-y-full md:hidden z-10"
               />
-              <Image
+              {/* <Image
                 src="/assets/images/bootstrapper/webp/bootstrapper-left-arrow.webp"
                 alt="circle"
                 width={270}
@@ -104,7 +113,7 @@ const Hero: React.FC = () => {
                 width={270}
                 height={267}
                 className=" pointer-events-none md:block hidden absolute top-1/2 bottom-1/2 -translate-y-1/2 left-[-16%] min-[840px]:left-[-10%] max-custom-lg:max-w-[260px] custom-lg:left-[-10%] lg:-left-full"
-              />
+              /> */}
               <Image
                 src="/assets/images/svg/hero-border-line-straight.svg"
                 alt="circle"
@@ -127,6 +136,15 @@ const Hero: React.FC = () => {
                   </div>
                 )
               )}
+            </div>
+            <div className="border-[1.03px] rounded-full size-11 w-11 h-11 bg-off-black-bg flex justify-center items-center border-off-sky-blue">
+              <Image
+                        src="/assets/images/svg/circle-svg.svg"
+                        height={28}
+                        width={23}
+                        className="group-hover:scale-110 duration-300"
+                        alt="circle"
+                      />
             </div>
             <div className="relative z-20 border-gradient-color-hero max-md:mx-auto bg-light-sky-blue after:!rounded-[99px] after:border-2 max-w-[230px] min-h-14 sm:h-[61px] flex justify-center px-4 items-center w-full rounded-full">
               <div className="flex">
