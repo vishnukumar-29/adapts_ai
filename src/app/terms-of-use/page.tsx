@@ -1,3 +1,4 @@
+import Footer from "@/components/common/Footer";
 import Navbar from "@/components/common/Navbar";
 import Hero from "@/components/terms-of-use/Hero";
 import TermsContent from "@/components/terms-of-use/TermsContent";
@@ -10,7 +11,8 @@ const page = () => {
         <Navbar />
         <Hero/>
           </div>
-          <TermsContent/>
+      <TermsContent />
+      <Footer/>
     </div>
   );
 };
