@@ -133,7 +133,7 @@ export const TAB_DATA_LIST = [
     gradientText:"AI Agents",
     title: " generating high-fidelity wiki from code ",
     description:
-      "Connect your existing code repository and let our AI Agents reverse engineer detailed set of business requirements as well as domain specific logic. These detailed requirements are documented and can also be visualized in terms of current architecture, sequence diagrams and entity relationships.",
+      "Connect your existing code repository and let our AI Agents reverse engineer it to detailed specifications, diagrams as well as domain specific logic. These detailed requirements are documented into a wiki with visualizations in terms of current architecture, sequence diagrams and entity relationships.",
     imgSmall: "/assets/images/webp/tab-1.webp",
     imgLarge: "/assets/images/webp/data-code.webp",
   },
@@ -403,7 +403,7 @@ export const ENTERPRISE_CARD_DATA = [
     title: "Enterprise Grade",
     gradientTitle: " Support",
     about:
-      "AdaptsAI offers 24/7 priority support, ensuring that businesses receive timely responses and expert guidance whenever needed. Our dedicated customer success team works closely with your organization to ensure seamless AI adoption with security audits, compliance alignment, and proactive maintenance. ",
+      "AdaptsAI offers 24/7 priority support, ensuring that businesses receive timely responses and expert guidance whenever needed powered by our dedicated customer success team. ",
     image: "/assets/images/enterprise/webp/support.webp",
   },
 ];
