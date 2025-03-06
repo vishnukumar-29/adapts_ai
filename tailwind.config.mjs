@@ -80,7 +80,7 @@ export default {
         "button-linear-revert":
           "linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
         "hero-btn-linear":
-          "linear-gradient(298.31deg, #DF2BFF 44.17%, #00B7FF 35.1%)",
+          "linear-gradient(88.42deg, #DF2BFF 1.47%, #00B7FF 41.46%);",
         "btn-linear-p":
           "linear-gradient(53.31deg, #DF2BFF 0.17%, #ffffff00 75.1%)",
         "button-linear":
