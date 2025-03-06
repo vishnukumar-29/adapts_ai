@@ -47,13 +47,13 @@ const GradientCard: React.FC<GradientCardProps> = ({
         className="absolute inset-0 rounded-[99px] border-animation"
         style={{
           background:
-            "linear-gradient(60deg, #bc5fff, #01b7ff, #ef4e7b, #a166ab, #5073b8, #bc5fff, #07b39b, #6fba82)",
+            "linear-gradient(100deg, #bc5fff, #01b7ff, #ef4e7b, #a166ab, #5073b8, #bc5fff, #07b39b, #6fba82)",
           backgroundSize: "300% 300%",
           zIndex: -1,
         }}
       ></div>
 
-      <div className="bg-[#070d1a] w-full h-full rounded-[99px] py-5 px-6 flex items-center justify-center relative z-10">
+      <div className="bg-[#070d1a] w-full h-full rounded-[99px] py-2 px-0 lg:py-5 lg:px-6 flex items-center justify-center relative z-10">
         <Paragraph className="!text-white px-6 lg:!px-0 lg:!py-0 py-4 text-center max-sm:max-w-[360px] !text-opacity-100">
           {children}
         </Paragraph>
