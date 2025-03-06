@@ -24,6 +24,7 @@ import {
   GIT_AI_PATH_LINK,
   FOLDER_PATH_LINK,
 } from "./const";
+import { Description } from "@mui/icons-material";
 
 // ================ NAV MENU LISTS =============================
 export const NAV_MENU_LIST = [
@@ -488,4 +489,31 @@ export const PRIVACY_PROCESS_DATA = [
   "To respond to user inquiries/offer support to users.",
   "To send administrative information to you.",
   "To fulfill and manage your orders.","To enable user-to-user communications."
+]
+
+export const TERMS_OF_USE_LIST = [
+  {
+    title: "License",
+    description:"Subject to these Terms, Company grants you a non-transferable, non-exclusive, revocable, limited license to use and access the Site solely for your own personal, noncommercial use. ",
+  },
+  {
+    title: "Certain Restrictions",
+    description:"he rights granted to you in these Terms are subject to the following restrictions: (a) you shall not license, sell, rent, lease, transfer, assign, distribute, host, or otherwise commercially exploit the Site, whether in whole or in part, or any content displayed on the Site; (b) you shall not modify, make derivative works of, disassemble, reverse compile or reverse engineer any part of the Site; (c) you shall not access the Site in order to build a similar or competitive website, product, or service; and (d) except as expressly stated herein, no part of the Site may be copied, reproduced, distributed, republished, downloaded, displayed, posted or transmitted in any form or by any means.  Unless otherwise indicated, any future release, update, or other addition to functionality of the Site shall be subject to these Terms.  All copyright and other proprietary notices on the Site (or on any content displayed on the Site) must be retained on all copies thereof. "
+  },
+  {
+    title: "Modification",
+    description:"Company reserves the right, at any time, to modify, suspend, or discontinue the Site (in whole or in part) with or without notice to you.  You agree that Company will not be liable to you or to any third party for any modification, suspension, or discontinuation of the Site or any part thereof. "
+  },
+  {
+    title: "No Support or Maintenance",
+    description: "You acknowledge and agree that Company will have no obligation to provide you with any support or maintenance in connection with the Site. "
+  },
+  {
+    title: "Ownership",
+    description:"Excluding any User Content that you may provide (defined below), you acknowledge that all the intellectual property rights, including copyrights, patents, trade marks, and trade secrets, in the Site and its content are owned by Company or Company’s suppliers.  Neither these Terms (nor your access to the Site) transfers to you or any third party any rights, title or interest in or to such intellectual property rights, except for the limited access rights expressly set forth in Section 2.1. Company and its suppliers reserve all rights not granted in these Terms.  There are no implied licenses granted under these Terms. "
+  },
+  {
+    title: "Feedback",
+    description:"If you provide Company with any feedback or suggestions regarding the Site (“Feedback”), you hereby assign to Company all rights in such Feedback and agree that Company shall have the right to use and fully exploit such Feedback and related information in any manner it deems appropriate.  Company will treat any Feedback you provide to Company as non-confidential and non-proprietary.  You agree that you will not submit to Company any information or ideas that you consider to be confidential or proprietary."
+  }
 ]
