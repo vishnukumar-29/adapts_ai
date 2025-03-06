@@ -46,7 +46,7 @@ const Hero: React.FC = () => {
             Code reverse engineered into detailed specifications and diagrams
           </Paragraph>
 
-          <div className="max-w-[755px] flex md:flex-row w-full max-md:gap-16 flex-col justify-between mx-auto">
+          <div className="max-w-[1050px] flex md:flex-row w-full max-md:gap-16 flex-col items-center justify-between mx-auto">
             <div className="relative z-30 mt-7 max-h-[199px] md:max-w-[76px] max-w-[200px] max-md:mx-auto border-gradient-color h-full sm:py-6 flex justify-center items-center py-3 px-8 md:px-[15px] bg-light-sky-blue after:!rounded-[99px] rounded-full after:border-2">
               <div className="flex md:flex-col flex-row gap-2">
                 {HERO_SOCIAL_DATA_LIST.map(
@@ -94,16 +94,16 @@ const Hero: React.FC = () => {
               <Image
                 src="/assets/images/bootstrapper/webp/bootstrapper-left-arrow.webp"
                 alt="circle"
-                width={110}
+                width={270}
                 height={267}
-                className=" pointer-events-none md:block hidden absolute top-1/2 bottom-1/2 -translate-y-1/2 -left-[4%] lg:-left-[40%]"
+                className=" pointer-events-none md:block hidden absolute top-1/2 bottom-1/2 -translate-y-1/2 right-[-16%] min-[840px]:right-[-10%] max-custom-lg:max-w-[260px] custom-lg:right-[-10%] lg:-right-full"
               />
               <Image
                 src="/assets/images/bootstrapper/webp/bootstrapper-right-arrow.webp"
                 alt="circle"
-                width={94}
-                height={200}
-                className=" pointer-events-none md:block hidden absolute top-1/2 bottom-1/2 -translate-y-1/2 right-0 lg:-right-[38%]"
+                width={270}
+                height={267}
+                className=" pointer-events-none md:block hidden absolute top-1/2 bottom-1/2 -translate-y-1/2 left-[-16%] min-[840px]:left-[-10%] max-custom-lg:max-w-[260px] custom-lg:left-[-10%] lg:-left-full"
               />
               <Image
                 src="/assets/images/svg/hero-border-line-straight.svg"
@@ -128,7 +128,7 @@ const Hero: React.FC = () => {
                 )
               )}
             </div>
-            <div className="relative z-20 border-gradient-color-hero max-md:mx-auto bg-light-sky-blue after:!rounded-[99px] after:border-2 max-w-[230px] md:mt-24 min-h-14 sm:h-[61px] flex justify-center px-4 items-center w-full rounded-full">
+            <div className="relative z-20 border-gradient-color-hero max-md:mx-auto bg-light-sky-blue after:!rounded-[99px] after:border-2 max-w-[230px] min-h-14 sm:h-[61px] flex justify-center px-4 items-center w-full rounded-full">
               <div className="flex">
                 <p className="!text-sm flex text-white font-Poppins font-semibold">
                   Developer Wiki with Onboarding Buddy{" "}
