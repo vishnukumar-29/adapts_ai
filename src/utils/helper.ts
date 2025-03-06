@@ -422,3 +422,70 @@ export const MEET_LEADERS_DATA_LIST = [
     linkedin: "https://www.linkedin.com/",
   },
 ];
+
+// PRIVACY SUMMARY
+export const PRIVACY_SUMMARY_POINTS_LIST = [
+  {
+    question: "What personal information do we process?",
+    answer:"When you visit, use, or navigate our Services, we may process personal information depending on how you interact with us and the Services, the choices you make, and the products and features you use. Learn more about ",
+    blueText:" personal information you "
+  },
+    {
+    question: "Do we process any sensitive personal information? ",
+    answer:"We do not process sensitive personal information.",
+  },
+      {
+    question: "Do we collect any information from third parties? ",
+    answer:"We do not collect any information from third parties.",
+  }, 
+      {
+    question: "In what situations and with which parties do we share personal information? ",
+    answer:"We may share information in specific situations and with specific third parties. Learn more about",
+    blueText:"when and with whom we share your personal information."
+  },
+       {
+    question: "How do we keep your information safe?",
+    answer:"We have organizational and technical processes and procedures in place to protect your personal information. However, no electronic transmission over the internet or information storage technology can be guaranteed to be 100% secure, so we cannot promise or guarantee that hackers, cybercriminals, or other unauthorized third parties will not be able to defeat our security and improperly collect, access, steal, or modify your information. Learn more about ",
+    blueText:"how we keep your information safe."
+  },
+        {
+    question: "What are your rights?",
+    answer:" Depending on where you are located geographically, the applicable privacy law may mean you have certain rights regarding your personal information. Learn more about",
+    blueText:"your privacy rights."
+  },
+         {
+           question: "How do you exercise your rights? ",
+          firstText:"The easiest way to exercise your rights is by",
+    answer:" or by contacting us. We will consider and act upon any request in accordance with applicable data protection laws.",
+    blueText:"submitting a data subject access request"
+  },
+]
+
+// /TABLE OF POLICY
+export const PRIVACY_TABLE_LIST = [
+  "What information do we collect?",
+  "What legal bases do we rely on to process your personal information?",
+  "When and with whom do we share your personal information? ",
+  "Is your information transferred internationally? ",
+  "How long do we keep your information?",
+  "How do we keep your information safe?",
+  "Do we collect infomation from minors? ",
+  "What are your privacy rights?",
+  "Controls for do-not-track features ",
+  "Do united states residents have specific privacy rights? ",
+  "Do we make updates to this notice?",
+  "How can you contact us about this notice? ",
+  "How can you review, update, or delete the data we collect from you?"
+]
+
+export const PRIVACY_INFORMATION_DATA = [
+  "names","usernames","passwords","debit/credit card numbers","email addresses","phone numbers"
+]
+
+export const PRIVACY_PROCESS_DATA = [
+  "To facilitate account creation and authentication and otherwise manage user accounts.",
+  "To deliver and facilitate delivery of services to the user.",
+  "To respond to user inquiries/offer support to users.",
+  "To send administrative information to you.",
+  "To fulfill and manage your orders.","To enable user-to-user communications."
+]

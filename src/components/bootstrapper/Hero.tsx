@@ -129,8 +129,8 @@ const Hero: React.FC = () => {
               )}
             </div>
             <div className="relative z-20 border-gradient-color-hero max-md:mx-auto bg-light-sky-blue after:!rounded-[99px] after:border-2 max-w-[230px] min-h-14 sm:h-[61px] flex justify-center px-4 items-center w-full rounded-full">
-              <div className="flex">
-                <p className="!text-sm flex text-white font-Poppins font-semibold">
+              <div className="flex ">
+                <p className="!text-sm flex items-center text-white font-Poppins font-semibold">
                   Developer Wiki with Onboarding Buddy{" "}
                   <Link
                     target="blank"
