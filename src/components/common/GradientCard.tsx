@@ -21,66 +21,45 @@ const GradientCard: React.FC<GradientCardProps> = ({
   const cardRef = useRef<HTMLDivElement>(null);
 
   useIsomorphicLayoutEffect(() => {
-    if (typeof window !== "undefined") {
-      const style = document.createElement("style");
-      style.innerHTML = `
-        @property --border-angle {
-          syntax: '<angle>';
-          inherits: false;
-          initial-value: 0deg;
-        }
-      `;
-      document.head.appendChild(style);
-    }
+    if (!cardRef.current) return;
 
-    const startAnimation = () => {
-      const cards = document.querySelectorAll(".animated-card");
+    const allCards = document.querySelectorAll(".animated-card");
 
-      const tl = gsap.timeline({
-        repeat: -1,
-        onRepeat: () => {
-          tl.restart();
-        },
+    const timeline = gsap.timeline({ repeat: -1 });
+
+    allCards.forEach((card, i) => {
+      const border = card.querySelector(".border-animation");
+      timeline.to(border, {
+        backgroundPosition: "300% 0%",
+        duration: 4,
+        ease: "linear",
+        delay: i * 4,
       });
-
-      cards.forEach((card, i) => {
-        tl.to(card, {
-          "--border-angle": "360deg",
-          duration: 4,
-          ease: "none",
-          onStart: () => {
-            if (i > 0) {
-              gsap.set(cards[i - 1], { "--border-angle": "0deg" });
-            }
-          },
-          onComplete: () => {
-            if (i === cards.length - 1) {
-              gsap.set(cards[i], { "--border-angle": "0deg" });
-            }
-          },
-        });
-      });
-    };
-
-    startAnimation();
+    });
   }, []);
 
   return (
     <div
       ref={cardRef}
-      className={`animated-card !p-0 lg:!p-6 w-full relative rounded-[99px] after:!rounded-[99px] ${className}`}
-      style={{
-        background: `linear-gradient(45deg, #070d1a, #070d1a 50%, #070d1a) padding-box,
-                    conic-gradient(from var(--border-angle), #3695ff 80%, #13abff 86%, #a5b4fc 90%, #6366f1 94%, rgba(100, 116, 139, 0.48)) border-box`,
-        border: "3px solid transparent",
-        borderRadius: "99px",
-        padding: "1px",
-        ["--border-angle" as any]: "0deg",
-      }}
+      className={`animated-card relative p-[3px] rounded-[99px] ${className}`}
     >
-      <Paragraph className="!text-white px-6 lg:!px-0 lg:!py-0 py-4 text-center max-sm:max-w-[360px] !text-opacity-100">
-        {children}
-      </Paragraph>
+      {/* Gradient Border Layer */}
+      <div
+        className="absolute inset-0 rounded-[99px] border-animation"
+        style={{
+          background:
+            "linear-gradient(60deg, #f79533, #01b7ff, #ef4e7b, #a166ab, #5073b8, #1098ad, #07b39b, #6fba82)",
+          backgroundSize: "300% 300%",
+          zIndex: -1,
+        }}
+      ></div>
+
+      {/* Inner Content */}
+      <div className="bg-[#070d1a] w-full h-full rounded-[99px] py-5 px-6 flex items-center justify-center relative z-10">
+        <Paragraph className="!text-white px-6 lg:!px-0 lg:!py-0 py-4 text-center max-sm:max-w-[360px] !text-opacity-100">
+          {children}
+        </Paragraph>
+      </div>
     </div>
   );
 };

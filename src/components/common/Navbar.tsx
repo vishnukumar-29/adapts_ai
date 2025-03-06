@@ -118,7 +118,7 @@ const Navbar = () => {
                 {obj}
               </Link>
             ))}
-            <Cta className="mt-5 md:hidden w-full">Sign Up</Cta>
+            <Cta className="mt-5 md:hidden w-full">Book a Demo</Cta>
             <Cta
               variant="outline"
               className="md:hidden w-full hover:!text-white"
@@ -127,8 +127,8 @@ const Navbar = () => {
             </Cta>
           </div>
 
-          <Cta className=" ml-4 min-[1100px]:ml-6 xl:ml-[46px] max-md:hidden">
-            Sign Up
+          <Cta className=" ml-4 min-[1100px]:ml-6 xl:ml-[26px] max-md:hidden">
+            Book a Demo
           </Cta>
           <Cta variant="outline" className="max-md:hidden hover:!text-white">
             Log In
