@@ -47,7 +47,7 @@ const GradientCard: React.FC<GradientCardProps> = ({
         className="absolute inset-0 rounded-[99px] border-animation"
         style={{
           background:
-            "linear-gradient(60deg, #bc5fff, #01b7ff, #ef4e7b, #a166ab, #5073b8, #bc5fff, #07b39b, #6fba82)",
+            "linear-gradient(100deg, #bc5fff, #01b7ff, #ef4e7b, #a166ab, #5073b8, #bc5fff, #07b39b, #6fba82)",
           backgroundSize: "300% 300%",
           zIndex: -1,
         }}
