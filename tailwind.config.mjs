@@ -29,6 +29,7 @@ export default {
         "off-blue-300": "#407BFF1A",
         "off-blue-400": "#407BFF3D",
         "off-blue-500": "#070d1a",
+        "off-black-bg":"#060C19",
         skyblue: "#00B6FF",
         sky: "#00B7FF",
         "dark-black": "#060606",
