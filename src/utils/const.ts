@@ -15,7 +15,7 @@ export const ABOUT_ADAPTSAI_PATH_LINK = "/";
 
 export const BLOG_PATH_LINK = "/blog";
 export const CONTACT_US_PATH_LINK = "/contact";
-export const PRIVACY_POLICY_PATH_LINK = "/";
+export const PRIVACY_POLICY_PATH_LINK = "/privacy";
 export const TERMS_OF_USE_PATH_LINK = "/";
 
 

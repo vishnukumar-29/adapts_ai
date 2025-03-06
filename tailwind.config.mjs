@@ -21,6 +21,7 @@ export default {
         "off-black": "#060606",
         "off-black-300": "#0c0c0c",
         "off-blue-100": "#407bff",
+        "light-white":"#CCCDCD",
         // add colors
         "off-sky-blue": "#22A2FF",
         "light-sky-blue": "#09101F",
@@ -29,7 +30,7 @@ export default {
         "off-blue-300": "#407BFF1A",
         "off-blue-400": "#407BFF3D",
         "off-blue-500": "#070d1a",
-        "off-black-bg":"#060C19",
+        "off-blue-text":"#1D63ED",
         skyblue: "#00B6FF",
         sky: "#00B7FF",
         "dark-black": "#060606",
@@ -68,6 +69,7 @@ export default {
       fontFamily: {
         Poppins: ["Poppins", "sans-serif"],
         Inter: ["Inter", "serif"],
+        Montserrat: ["Montserrat", "sans-serif"]
       },
       backgroundImage: {
         "price-rated": "linear-gradient(180deg, #0D0D0D 0%, #030403 100%)",
