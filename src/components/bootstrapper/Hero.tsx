@@ -30,13 +30,13 @@ const Hero: React.FC = () => {
         width={604}
         height={177}
       />
-       <Image
-              width={606}
-              height={240}
-              src="/assets/images/blog/webp/left-blog-ellipse.webp"
-              alt="gradient-left-layer"
-              className="z-10 pointer-events-none left-[-6%] absolute -top-[26%]"
-            />
+      <Image
+        width={606}
+        height={240}
+        src="/assets/images/blog/webp/left-blog-ellipse.webp"
+        alt="gradient-left-layer"
+        className="z-10 pointer-events-none left-[-6%] absolute -top-[26%]"
+      />
       <div className="container max-w-[1140px] md:px-5 sm:px-3 xl:px-0">
         <div className="pt-10 sm:pt-12 md:pt-16 pb-24">
           <PrimaryHeading className="mb-4">
@@ -69,7 +69,7 @@ const Hero: React.FC = () => {
                 )}
               </div>
             </div>
-              {/* <div className="border-[1.03px] rounded-full size-11 w-11 h-11 bg-off-black-bg flex justify-center items-center border-off-sky-blue">
+            {/* <div className="border-[1.03px] rounded-full size-11 w-11 h-11 bg-off-black-bg flex justify-center items-center border-off-sky-blue">
               <Image
                         src="/assets/images/svg/circle-svg.svg"
                         height={28}
@@ -80,7 +80,7 @@ const Hero: React.FC = () => {
             </div> */}
             <div className="flex flex-col lg:max-w-[255px] max-md:max-w-full  max-md:mx-auto items-center justify-center w-full relative z-10 gap-3 sm:gap-2 md:gap-[13px]">
               <Image
-                src="/assets/images/webp/hero-logo.webp"
+                src="/assets/images/bootstrapper/svg/bootstraper-hero-logo.svg"
                 alt="circle"
                 width={106}
                 height={106}
@@ -94,21 +94,21 @@ const Hero: React.FC = () => {
                 className="absolute top-[-56%] sm:top-[-50%] left-1/2 -translate-x-1/2 pointer-events-none translate-y-full block md:hidden"
               />
               <Image
-                src="/assets/images/webp/hero-logo.webp"
+                src="/assets/images/bootstrapper/svg/bootstraper-hero-logo.svg"
                 alt="circle"
                 width={106}
                 height={106}
                 className="mx-auto size-10 pointer-events-none absolute top-[90%] sm:top-[92%] left-1/2 -translate-x-1/2 translate-y-full md:hidden z-10"
               />
               <Image
-                src="/assets/images/bootstrapper/webp/bootstrapper-left-arrow.webp"
+                src="/assets/images/bootstrapper/svg/bootstrapper-left-arrow.svg"
                 alt="circle"
                 width={270}
                 height={267}
                 className=" pointer-events-none md:block hidden absolute top-1/2 bottom-1/2 -translate-y-1/2 right-[-16%] min-[840px]:right-[-10%] max-custom-lg:max-w-[260px] custom-lg:right-[-10%] lg:-right-full"
               />
               <Image
-                src="/assets/images/bootstrapper/webp/bootstrapper-right-arrow.webp"
+                src="/assets/images/bootstrapper/svg/bootstrapper-right-arrow.svg"
                 alt="circle"
                 width={270}
                 height={267}
