@@ -1,4 +1,5 @@
 
+import Footer from "@/components/common/Footer";
 import Navbar from "@/components/common/Navbar";
 import AllContent from "@/components/privacy/AllContent";
 import Content from "@/components/privacy/Content";
@@ -12,7 +13,8 @@ const page = () => {
         <Navbar />
         <Hero/>
       </div>
-    <AllContent/>
+      <AllContent />
+      <Footer/>
     </div>
   );
 };
