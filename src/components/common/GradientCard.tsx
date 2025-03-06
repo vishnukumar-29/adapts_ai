@@ -53,7 +53,7 @@ const GradientCard: React.FC<GradientCardProps> = ({
         }}
       ></div>
 
-      <div className="bg-[#070d1a] w-full h-full rounded-[99px] py-5 px-6 flex items-center justify-center relative z-10">
+      <div className="bg-[#070d1a] w-full h-full rounded-[99px] py-2 px-0 lg:py-5 lg:px-6 flex items-center justify-center relative z-10">
         <Paragraph className="!text-white px-6 lg:!px-0 lg:!py-0 py-4 text-center max-sm:max-w-[360px] !text-opacity-100">
           {children}
         </Paragraph>

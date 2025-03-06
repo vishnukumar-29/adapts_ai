@@ -31,16 +31,17 @@ export const NAV_MENU_LIST = [
     url: BOOTSTRAPPER_PATH_LINK,
     image: "/assets/images/svg/code-wiki.svg",
     title: "Code to Wiki",
-    description: "Reverse engineer code to detailed specifications and diagrams in a wiki.",
+    description:
+      "Reverse engineer code to detailed specifications and diagrams in a wiki.",
   },
   {
     url: MODERNIZATION_PATH_LINK,
     image: "/assets/images/svg/modernization.svg",
     title: "Modernization",
-    description: "Generate modernized application code with confidence from the specifications.",
+    description:
+      "Generate modernized application code with confidence from the specifications.",
   },
-]
-
+];
 
 //===================SOCIAL MEDIA LISTS===================//
 export const SOCIAL_MEDIA_LIST = [
@@ -102,7 +103,7 @@ export const FOOTER_LINKS_LIST = [
   {
     title: "Use cases",
     linkList: [
-      { subtitle: "Code to Wiki", links:BOOTSTRAPPER_PATH_LINK },
+      { subtitle: "Code to Wiki", links: BOOTSTRAPPER_PATH_LINK },
       { subtitle: "App Modernization", links: MODERNIZATION_PATH_LINK },
       { subtitle: "Driving Quality", links: DRIVING_PATH_LINK },
     ],
@@ -130,7 +131,7 @@ export const FOOTER_LINKS_LIST = [
 export const TAB_DATA_LIST = [
   {
     icon: "robot",
-    gradientText:"AI Agents",
+    gradientText: "AI Agents",
     title: " generating high-fidelity wiki from code ",
     description:
       "Connect your existing code repository and let our AI Agents reverse engineer it to detailed specifications, diagrams as well as domain specific logic. These detailed requirements are documented into a wiki with visualizations in terms of current architecture, sequence diagrams and entity relationships.",
@@ -139,7 +140,7 @@ export const TAB_DATA_LIST = [
   },
   {
     icon: "window",
-     gradientText:"Succeed",
+    gradientText: "Succeed",
     title: "Modernization projects can Complete and ",
     description:
       "Traditional app modernization often falls short because teams are forced to navigate poorly documented legacy code — an outdated maze that slows progress and drives up costs. It’s time to change the narrative.",
@@ -150,7 +151,7 @@ export const TAB_DATA_LIST = [
   },
   {
     icon: "folder",
-         gradientText:"Protected",
+    gradientText: "Protected",
     title: " from Legal Risks and IP liability ",
     description:
       "AdaptsAI ensures IP protection by generating custom, original code with no direct replication of copyrighted material. Our LLM engine delivers unique, optimized solutions while maintaining high quality. Users can trust their codebases are free from IP risks, enabling secure, responsible AI innovation.",
@@ -159,7 +160,7 @@ export const TAB_DATA_LIST = [
   },
   {
     icon: "ai",
-     gradientText:"maintenance ",
+    gradientText: "maintenance ",
     title: "AI generated apps need",
     description:
       "Business applications demand ongoing maintenance to address new vulnerabilities, ensure reliability, and deliver updates or bug fixes.",
@@ -170,119 +171,122 @@ export const TAB_DATA_LIST = [
   },
 ];
 
-
 // ================ BOOTSTRAPPER HERO DESIGN DATA =========================
 export const HERO_ARCHITECTURE_DATA_LIST = [
   {
     title: "Technical Specification",
-    description:"Features, Requirements"
+    description: "Features, Requirements",
   },
-   {
+  {
     title: "Business/Domain Logic",
-    description:"Rules, Algorithm, Limits "
+    description: "Rules, Algorithm, Limits ",
   },
-    {
+  {
     title: "Data Constructs",
-    description:"Data Flow, Data Model"
+    description: "Data Flow, Data Model",
   },
-     {
+  {
     title: "Architecture Elements",
-    description:"Design, Sequence Diagrams"
+    description: "Design, Sequence Diagrams",
   },
-]
+];
 
 // ==================== BOOTSTRAPPER HERO GIT DATA =========================
 export const HERO_GIT_DATA_LIST = [
-  "Infrastructure as Code ","Implementation","Test Suite"
-]
+  "Infrastructure as Code ",
+  "Implementation",
+  "Test Suite",
+];
 
 // ==================== BOOTSTRAPPER SOCIAL DATA =========================
-export const HERO_SOCIAL_DATA_LIST=[
+export const HERO_SOCIAL_DATA_LIST = [
   {
     icon: "/assets/images/bootstrapper/svg/apache.svg",
-    url:APACHE_PATH_LINK
+    url: APACHE_PATH_LINK,
   },
-   {
+  {
     icon: "/assets/images/bootstrapper/svg/git-ai.svg",
-    url:GIT_AI_PATH_LINK
+    url: GIT_AI_PATH_LINK,
   },
-    {
+  {
     icon: "/assets/images/bootstrapper/svg/git-folder.svg",
-    url:FOLDER_PATH_LINK
+    url: FOLDER_PATH_LINK,
   },
-]
-export const AI_SOCIAL_DATA_LIST=[
+];
+export const AI_SOCIAL_DATA_LIST = [
   {
     icon: "/assets/images/bootstrapper/svg/sub-version.svg",
-    url:AWS_PATH_LINK
+    url: AWS_PATH_LINK,
   },
-   {
+  {
     icon: "/assets/images/bootstrapper/svg/git-ai.svg",
-    url:AZURE_PATH_LINK
+    url: AZURE_PATH_LINK,
   },
-    {
+  {
     icon: "/assets/images/bootstrapper/svg/git-folder.svg",
-    url:GOOGLE_CLOUD_PATH_LINK
+    url: GOOGLE_CLOUD_PATH_LINK,
   },
-
-]
+];
 // ===============================PRICING DATA===============================
 export const PRICING_DATA = [
   {
     icon: "/assets/images/pricing/svg/glove-onboarding.svg",
-    title: "White glove onboarding and migration"
+    title: "White glove onboarding and migration",
   },
   {
     icon: "/assets/images/pricing/svg/automated-pull-request.svg",
-    title: "Automated pull request generation"
+    title: "Automated pull request generation",
   },
   {
-    icon: '/assets/images/pricing/svg/automated-migrations.svg',
-    title: "Automated migrations and modernizations"
+    icon: "/assets/images/pricing/svg/automated-migrations.svg",
+    title: "Automated migrations and modernizations",
   },
   {
     icon: "/assets/images/pricing/svg/deployment-custom.svg",
-    title: "Deployment to custom CI/CD setups"
+    title: "Deployment to custom CI/CD setups",
   },
   {
     icon: "/assets/images/pricing/svg/connect-unlimited.svg",
-    title: "Connect unlimited private repos"
+    title: "Connect unlimited private repos",
   },
   {
     icon: "/assets/images/pricing/svg/enterprise-usage.svg",
-    title: "Enterprise usage metrics"
+    title: "Enterprise usage metrics",
   },
   {
     icon: "/assets/images/pricing/svg/support.svg",
-    title: "24x7 Support via email, phone"
+    title: "24x7 Support via email, phone",
   },
   {
     icon: "/assets/images/pricing/svg/dedicated-icon.svg",
-    title: "Dedicated and secure cloud validation setup"
-  }
-]
+    title: "Dedicated and secure cloud validation setup",
+  },
+];
 
 export const BOOTSTRAPPER_CARD_DATA = [
   {
     title: " a codebase has never been easier",
-    gradientTitle : "Ramping up",
-    about : "Accelerate onboarding with up-to-date wiki detailing business requirements, app logic, and dependencies—like a seasoned engineer’s insights. Our AI-Powered Onboarding Buddy helps new developers ramp up every step of the way like a true companion.",
-    image : "/assets/images/bootstrapper/webp/architecture.webp",
+    gradientTitle: "Ramping up",
+    about:
+      "Accelerate onboarding with up-to-date wiki detailing business requirements, app logic, and dependencies—like a seasoned engineer’s insights. Our AI-Powered Onboarding Buddy helps new developers ramp up every step of the way like a true companion.",
+    image: "/assets/images/bootstrapper/webp/architecture.webp",
   },
   {
     title: " the Tribal Knowledge, ",
-    secondText:"Rebuild and ",
-    gradientTitle : "Democratize",
-    about: "Break the shackles from relying on individual’s tribal knowledge and democratize code knowledge across the team, reducing risks to Keeping the Lights On.  SME attritions are hard on the team but the impact can be lowered with the up-to-date architecture, sequence and data flow diagrams.",
-    image : "/assets/images/bootstrapper/webp/infrastructure.webp",
+    secondText: "Rebuild and ",
+    gradientTitle: "Democratize",
+    about:
+      "Break the shackles from relying on individual’s tribal knowledge and democratize code knowledge across the team, reducing risks to Keeping the Lights On.  SME attritions are hard on the team but the impact can be lowered with the up-to-date architecture, sequence and data flow diagrams.",
+    image: "/assets/images/bootstrapper/webp/infrastructure.webp",
   },
   {
     title: " with high speed AI code generations  ",
-    gradientTitle : "Keep pace",
-    about : "The world is experiencing unprecedented volume of new code generation with the advent of GenAI revolution. AdaptsAI’s Code to Wiki solution, aides in building subject matter expertise for these unfamiliar codebases and empowers your team to keep pace with innovation.",
-    image : "/assets/images/bootstrapper/webp/software.webp",
-  }
-]
+    gradientTitle: "Keep pace",
+    about:
+      "The world is experiencing unprecedented volume of new code generation with the advent of GenAI revolution. AdaptsAI’s Code to Wiki solution, aides in building subject matter expertise for these unfamiliar codebases and empowers your team to keep pace with innovation.",
+    image: "/assets/images/bootstrapper/webp/software.webp",
+  },
+];
 
 // ======================== BLOG CARD DATA ============================
 export const BLOGS_CARDS_DATA_LIST = [
@@ -291,85 +295,88 @@ export const BLOGS_CARDS_DATA_LIST = [
     title: "How to submit request using DevCopilot",
     authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
     authorName: "Vivek Sheel",
-    date:"September 20, 2024 "
+    date: "September 20, 2024 ",
   },
-   {
+  {
     images: "/assets/images/blog/webp/blog-card-img-2.webp",
     title: "How to submit request using DevCopilot",
     authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
     authorName: "Vivek Sheel",
-    date:"September 20, 2024 "
+    date: "September 20, 2024 ",
   },
-    {
+  {
     images: "/assets/images/blog/webp/blog-card-img-3.webp",
     title: "How to submit request using DevCopilot",
     authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
     authorName: "Vivek Sheel",
-    date:"September 20, 2024 "
+    date: "September 20, 2024 ",
   },
-     {
+  {
     images: "/assets/images/blog/webp/blog-card-img-1.webp",
     title: "How to submit request using DevCopilot",
     authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
     authorName: "Vivek Sheel",
-    date:"September 20, 2024 "
+    date: "September 20, 2024 ",
   },
-      {
+  {
     images: "/assets/images/blog/webp/blog-card-img-1.webp",
     title: "How to submit request using DevCopilot",
     authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
     authorName: "Vivek Sheel",
-    date:"September 20, 2024 "
+    date: "September 20, 2024 ",
   },
-       {
+  {
     images: "/assets/images/blog/webp/blog-card-img-1.webp",
     title: "How to submit request using DevCopilot",
     authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
     authorName: "Vivek Sheel",
-    date:"September 20, 2024 "
+    date: "September 20, 2024 ",
   },
-         {
+  {
     images: "/assets/images/blog/webp/blog-card-img-2.webp",
     title: "How to submit request using DevCopilot",
     authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
     authorName: "Vivek Sheel",
-    date:"September 20, 2024 "
+    date: "September 20, 2024 ",
   },
-    {
+  {
     images: "/assets/images/blog/webp/blog-card-img-3.webp",
     title: "How to submit request using DevCopilot",
     authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
     authorName: "Vivek Sheel",
-    date:"September 20, 2024 "
+    date: "September 20, 2024 ",
   },
-     {
+  {
     images: "/assets/images/blog/webp/blog-card-img-1.webp",
     title: "How to submit request using DevCopilot",
     authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
     authorName: "Vivek Sheel",
-    date:"September 20, 2024 "
+    date: "September 20, 2024 ",
   },
-]
+];
 export const GENAI_CARD_DATA = [
   {
     title: "Generate high-fidelity requirements from",
-    gradientTitle : "legacy code",
-    about : "Connect your legacy code repository and let AdaptsAI engine extract detailed set of business requirements as well as domain specific logic. Our engine doesn’t require additional documentation but can comprehensively reverse engineer any and all technical and domain specific requirements from existing code. The detailed requirements are documented and can also be visualized in terms of current architecture of your application - showcasing dependencies between different code components and entities.",
-    image : "/assets/images/genAi/webp/legacy.webp",
+    gradientTitle: "legacy code",
+    about:
+      "Connect your legacy code repository and let AdaptsAI engine extract detailed set of business requirements as well as domain specific logic. Our engine doesn’t require additional documentation but can comprehensively reverse engineer any and all technical and domain specific requirements from existing code. The detailed requirements are documented and can also be visualized in terms of current architecture of your application - showcasing dependencies between different code components and entities.",
+    image: "/assets/images/genAi/webp/legacy.webp",
   },
   {
     title: "Review and Approve the PRD and",
-    gradientTitle : "Technical needs",
-    about: "The business requirements and domain specific logic/calculations are editable for you to review, modify and approve. You can refine the feature descriptions, any technical or domain related details to align with your project requirements - including output cloud infrastructure preference and code language for frontend and backend.",
-    image : "/assets/images/genAi/webp/technical.webp",
+    gradientTitle: "Technical needs",
+    about:
+      "The business requirements and domain specific logic/calculations are editable for you to review, modify and approve. You can refine the feature descriptions, any technical or domain related details to align with your project requirements - including output cloud infrastructure preference and code language for frontend and backend.",
+    image: "/assets/images/genAi/webp/technical.webp",
   },
   {
     title: "Time for some AI magic to modernize",
-    gradientTitle : " your application",
-    about : "Once you approve and submit, unleash the power of AdaptsAI’s patented GenAI engine, to generate modern enterprise-grade architecture tech stack, infrastructure as code as reusable components, detailed implementation and automated tests along with full code documentation into your preferred code repository system like GitHub, Bitbucket, GitLab etc. AdaptsAI incorporates best practices for security and quality, ensuring generated code meets high standards, including engineering fundamentals integrity.",
-    image : "/assets/images/genAi/webp/application.webp",
-  }
-]
+    gradientTitle: " your application",
+    about:
+      "Once you approve and submit, unleash the power of AdaptsAI’s patented GenAI engine, to generate modern enterprise-grade architecture tech stack, infrastructure as code as reusable components, detailed implementation and automated tests along with full code documentation into your preferred code repository system like GitHub, Bitbucket, GitLab etc. AdaptsAI incorporates best practices for security and quality, ensuring generated code meets high standards, including engineering fundamentals integrity.",
+    image: "/assets/images/genAi/webp/application.webp",
+  },
+];
 export const ENTERPRISE_CARD_DATA = [
   {
     title: "Your code is never shared or used for",
@@ -407,7 +414,7 @@ export const ENTERPRISE_CARD_DATA = [
     image: "/assets/images/enterprise/webp/support.webp",
   },
 ];
-//MEET LEADERS DATA 
+//MEET LEADERS DATA
 export const MEET_LEADERS_DATA_LIST = [
   {
     name: "Vivek Sheel",
@@ -427,39 +434,45 @@ export const MEET_LEADERS_DATA_LIST = [
 export const PRIVACY_SUMMARY_POINTS_LIST = [
   {
     question: "What personal information do we process?",
-    answer:"When you visit, use, or navigate our Services, we may process personal information depending on how you interact with us and the Services, the choices you make, and the products and features you use. Learn more about ",
-    blueText:" personal information you "
+    answer:
+      "When you visit, use, or navigate our Services, we may process personal information depending on how you interact with us and the Services, the choices you make, and the products and features you use. Learn more about ",
+    blueText: " personal information you ",
   },
-    {
+  {
     question: "Do we process any sensitive personal information? ",
-    answer:"We do not process sensitive personal information.",
+    answer: "We do not process sensitive personal information.",
   },
-      {
+  {
     question: "Do we collect any information from third parties? ",
-    answer:"We do not collect any information from third parties.",
-  }, 
-      {
-    question: "In what situations and with which parties do we share personal information? ",
-    answer:"We may share information in specific situations and with specific third parties. Learn more about",
-    blueText:"when and with whom we share your personal information."
+    answer: "We do not collect any information from third parties.",
   },
-       {
+  {
+    question:
+      "In what situations and with which parties do we share personal information? ",
+    answer:
+      "We may share information in specific situations and with specific third parties. Learn more about",
+    blueText: "when and with whom we share your personal information.",
+  },
+  {
     question: "How do we keep your information safe?",
-    answer:"We have organizational and technical processes and procedures in place to protect your personal information. However, no electronic transmission over the internet or information storage technology can be guaranteed to be 100% secure, so we cannot promise or guarantee that hackers, cybercriminals, or other unauthorized third parties will not be able to defeat our security and improperly collect, access, steal, or modify your information. Learn more about ",
-    blueText:"how we keep your information safe."
+    answer:
+      "We have organizational and technical processes and procedures in place to protect your personal information. However, no electronic transmission over the internet or information storage technology can be guaranteed to be 100% secure, so we cannot promise or guarantee that hackers, cybercriminals, or other unauthorized third parties will not be able to defeat our security and improperly collect, access, steal, or modify your information. Learn more about ",
+    blueText: "how we keep your information safe.",
   },
-        {
+  {
     question: "What are your rights?",
-    answer:" Depending on where you are located geographically, the applicable privacy law may mean you have certain rights regarding your personal information. Learn more about",
-    blueText:"your privacy rights."
+    answer:
+      " Depending on where you are located geographically, the applicable privacy law may mean you have certain rights regarding your personal information. Learn more about",
+    blueText: "your privacy rights.",
   },
-         {
-           question: "How do you exercise your rights? ",
-          firstText:"The easiest way to exercise your rights is by",
-    answer:" or by contacting us. We will consider and act upon any request in accordance with applicable data protection laws.",
-    blueText:"submitting a data subject access request"
+  {
+    question: "How do you exercise your rights? ",
+    firstText: "The easiest way to exercise your rights is by",
+    answer:
+      " or by contacting us. We will consider and act upon any request in accordance with applicable data protection laws.",
+    blueText: "submitting a data subject access request",
   },
-]
+];
 
 // /TABLE OF POLICY
 export const PRIVACY_TABLE_LIST = [
@@ -475,17 +488,23 @@ export const PRIVACY_TABLE_LIST = [
   "Do united states residents have specific privacy rights? ",
   "Do we make updates to this notice?",
   "How can you contact us about this notice? ",
-  "How can you review, update, or delete the data we collect from you?"
-]
+  "How can you review, update, or delete the data we collect from you?",
+];
 
 export const PRIVACY_INFORMATION_DATA = [
-  "names","usernames","passwords","debit/credit card numbers","email addresses","phone numbers"
-]
+  "names",
+  "usernames",
+  "passwords",
+  "debit/credit card numbers",
+  "email addresses",
+  "phone numbers",
+];
 
 export const PRIVACY_PROCESS_DATA = [
   "To facilitate account creation and authentication and otherwise manage user accounts.",
   "To deliver and facilitate delivery of services to the user.",
   "To respond to user inquiries/offer support to users.",
   "To send administrative information to you.",
-  "To fulfill and manage your orders.","To enable user-to-user communications."
-]
+  "To fulfill and manage your orders.",
+  "To enable user-to-user communications.",
+];

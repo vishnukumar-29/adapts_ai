@@ -1,3 +1,6 @@
+"use client";
+
+import { useEffect, useState } from "react";
 import Image from "next/image";
 import Badge from "./common/Badge";
 import Cta from "./common/Cta";
@@ -6,6 +9,9 @@ import Icons from "./common/Icons";
 import Paragraph from "./common/Paragraph";
 import PrimaryHeading from "./common/PrimaryHeading";
 import HeadingBox from "./common/HeadingBox";
+import dynamic from "next/dynamic";
+import HeroLottie from "../../public/assets/json/Hero-lottie.json";
+import Lottie from "lottie-react";
 
 const Hero = () => {
   const HERO_CARD_LIST = [
@@ -79,7 +85,7 @@ const Hero = () => {
               alt="circle"
               width={2}
               height={8}
-              className="absolute top-0 left-1/2 -translate-x-1/2  max-sm:-translate-y-1/2 max-sm:-top-1"
+              className="absolute block sm:hidden top-0 left-1/2 -translate-x-1/2  max-sm:-translate-y-1/2 max-sm:-top-1"
             />
             <Image
               src="/assets/images/svg/hero-border-line-straight.svg"
@@ -88,13 +94,17 @@ const Hero = () => {
               height={8}
               className="absolute top-0 left-1/2 -translate-x-1/2 translate-y-full hidden sm:block lg:hidden"
             />
-            <Image
+            {/* <Image
               src="/assets/images/svg/hero-border-line.svg"
               alt="circle"
               width={762}
               height={81}
               className="absolute top-0 left-1/2 -translate-x-1/2 w-[500px] lg:w-[700px] xl:w-[762px] h-auto hidden sm:block"
-            />
+            /> */}
+
+            <div className="absolute -top-[20px] lg:-top-[30px] xl:-top-[40px] left-1/2 -translate-x-1/2 w-[500px] lg:w-[700px] xl:w-[762px] h-auto hidden sm:block">
+              <Lottie animationData={HeroLottie} className="" loop />
+            </div>
             <div className="flex flex-col gap-4 sm:gap-0 sm:flex-row">
               <div className="w-full sm:w-6/12 lg:w-4/12 sm:px-1 md:px-3 lg:px-4 relative z-10 xl:mt-[1px] table_data">
                 <GradientCard
