@@ -236,16 +236,20 @@ export const HERO_SOCIAL_DATA_LIST = [
 ];
 export const AI_SOCIAL_DATA_LIST = [
   {
-    icon: "/assets/images/bootstrapper/svg/sub-version.svg",
+    icon: "/assets/images/bootstrapper/svg/aws-icon.svg",
     url: AWS_PATH_LINK,
   },
   {
-    icon: "/assets/images/bootstrapper/svg/git-ai.svg",
+    icon: "/assets/images/bootstrapper/svg/azure-icon.svg",
     url: AZURE_PATH_LINK,
   },
   {
-    icon: "/assets/images/bootstrapper/svg/git-folder.svg",
+    icon: "/assets/images/bootstrapper/svg/google-cloud.svg",
     url: GOOGLE_CLOUD_PATH_LINK,
+  },
+   {
+    icon: "/assets/images/bootstrapper/svg/docker-icon.svg",
+    url: dOCKER_PATH_LINK,
   },
 ];
 // ===============================PRICING DATA===============================
