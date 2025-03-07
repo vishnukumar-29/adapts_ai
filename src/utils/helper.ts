@@ -39,6 +39,9 @@ import {
   CONTROL_PATH_LINK,
   PRIVACY_RIGHT_PATH_LINK,
   COLLECT_PATH_LINK,
+  PRIVACY_CONTENT_PATH,
+  INFO_SAME_PATH_LINK,
+  PRIVAY_RIGHT_PRIVACY_PATH_LINK,
 } from "./const";
 import { Description } from "@mui/icons-material";
 import path from "path";
@@ -471,18 +474,21 @@ export const PRIVACY_SUMMARY_POINTS_LIST = [
     answer:
       "We may share information in specific situations and with specific third parties. Learn more about",
     blueText: "when and with whom we share your personal information.",
+    link:PRIVACY_CONTENT_PATH
   },
   {
     question: "How do we keep your information safe?",
     answer:
       "We have organizational and technical processes and procedures in place to protect your personal information. However, no electronic transmission over the internet or information storage technology can be guaranteed to be 100% secure, so we cannot promise or guarantee that hackers, cybercriminals, or other unauthorized third parties will not be able to defeat our security and improperly collect, access, steal, or modify your information. Learn more about ",
     blueText: "how we keep your information safe.",
+    link:INFO_SAME_PATH_LINK
   },
   {
     question: "What are your rights?",
     answer:
       " Depending on where you are located geographically, the applicable privacy law may mean you have certain rights regarding your personal information. Learn more about",
     blueText: "your privacy rights.",
+    link:PRIVAY_RIGHT_PRIVACY_PATH_LINK
   },
   {
     question: "How do you exercise your rights? ",

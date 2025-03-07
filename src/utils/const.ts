@@ -32,6 +32,9 @@ export const FOLDER_PATH_LINK ="/"
 export const PERSONAL_INFORMATION_PATH_LINK = "https://adapts.ai/privacy-policy#personalinfo";
 export const SUBMITTING_PATH_LINK = "https://app.termly.io/notify/0fb6ff4a-017b-40e4-bfc2-13ede10cf4c2";
 export const SHARE_PATH_LINK = "https://adapts.ai/privacy-policy#whoshare"
+export const PRIVACY_CONTENT_PATH = "https://adapts.ai/privacy-policy#whoshare"
+export const INFO_SAME_PATH_LINK = "https://adapts.ai/privacy-policy#infosafe"
+export const PRIVAY_RIGHT_PRIVACY_PATH_LINK="https://adapts.ai/privacy-policy#privacyrights"
 
 export const INFORMATION_PATH_LINK = "#information";
 export const PROCESS_PATH_LINK = "#process";
