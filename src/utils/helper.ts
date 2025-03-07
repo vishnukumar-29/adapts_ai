@@ -287,7 +287,20 @@ export const PRICING_DATA = [
     title: "Dedicated and secure cloud validation setup",
   },
 ];
-
+export const HERO_GENAI_DATA_LIST = [
+  {
+    title: "Business Requirements",
+    description:"Features, Business Flow"
+  },
+  {
+    title: "Domain Specific Logic",
+    description:"Calculations, Protocols"
+  },
+  {
+    title: "Technical Needs",
+    description:"Cloud, Language, etc."
+   },
+ ]
 export const BOOTSTRAPPER_CARD_DATA = [
   {
     title: " a codebase has never been easier",

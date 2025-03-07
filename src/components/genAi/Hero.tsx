@@ -5,6 +5,7 @@ import {
   HERO_GIT_DATA_LIST,
   HERO_SOCIAL_DATA_LIST,
   AI_SOCIAL_DATA_LIST,
+  HERO_GENAI_DATA_LIST,
 } from "@/utils/helper";
 import Image from "next/image";
 import Link from "next/link";
@@ -57,15 +58,15 @@ const Hero = () => {
                 alt="circle"
                 width={2}
                 height={15}
-                className="absolute sm:top-[11px] top-[52%] -z-20 left-[143%] rotate-90 -translate-x-1/2 h-[57px] translate-y-full hidden lg:block xl:hidden"
+                className="absolute sm:top-[11px] top-[52%] w-14 -z-20 right-[-130%] rotate-90 -translate-x-1/2 h-[57px] translate-y-full hidden lg:block xl:hidden"
               />
               <Image
                 src="/assets/images/webp/genai-hero-icon.webp"
                 alt="right"
                 height={176}
-                width={135}
+                width={155}
                 sizes="100vw"
-                className="absolute min-w-[115px]  h-[200px] z-0 md:top-[54%] top-[90%] xl:block hidden lg:left-[75%] xl:left-[98%] -translate-y-1/2"
+                className="absolute min-w-[115px] h-[200px] z-0 md:top-[54%] top-[90%] xl:block hidden lg:left-[75%] xl:left-[98%] -translate-y-1/2"
               />
 
               {HERO_SOCIAL_DATA_LIST.map((data, index) => (
@@ -86,11 +87,11 @@ const Hero = () => {
               ))}
             </div>
           </div>
-          <div className="flex lg:flex-col xl:ms-7 custom-lg:flex-row flex-col lg:max-w-[255px] custom-lg:max-w-full max-w-[255px] max-lg:justify-center w-full relative z-10 gap-3 sm:gap-2 md:gap-[13px]">
+          <div className="flex lg:flex-col xl:ms-7 md:flex-row flex-col lg:max-w-[255px] md:max-w-full max-w-[255px] max-lg:justify-center w-full relative z-10 gap-3 sm:gap-2 md:gap-[13px]">
             <Image
               src="/assets/images/bootstrapper/webp/architecture-left-arrow.webp"
               alt="left"
-              height={176}
+              height={186}
               width={135}
               className="absolute pointer-events-none -z-10 lg:top-1/2 top-[10%] lg:block hidden -right-1/2  -translate-y-1/2"
             />
@@ -106,9 +107,9 @@ const Hero = () => {
               alt="circle"
               width={2}
               height={50}
-              className="absolute top-[79%] left-1/2 pointer-events-none -translate-x-1/2 translate-y-full block lg:hidden"
+              className="absolute top-[72%] md:top-[9%] left-1/2 pointer-events-none -translate-x-1/2 translate-y-full block lg:hidden"
             />
-            {HERO_ARCHITECTURE_DATA_LIST.map((data, index) => (
+            {HERO_GENAI_DATA_LIST.map((data, index) => (
               <div
                 key={index}
                 className="border-2 relative z-30 px-1 max-w-[255px] flex-col w-full flex justify-center items-center min-h-[76px] border-off-sky-blue rounded-full bg-off-blue-500"
