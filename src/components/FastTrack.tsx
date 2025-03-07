@@ -6,6 +6,7 @@ import Heading from "./common/Heading";
 import Paragraph from "./common/Paragraph";
 import Cta from "./common/Cta";
 import Image from "next/image";
+
 import Icons from "./common/Icons";
 
 const Lottie = dynamic(() => import("lottie-react"), { ssr: false });
