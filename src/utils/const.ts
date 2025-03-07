@@ -4,10 +4,10 @@ export const FACEBOOK_PATH_LINK = "http://facebook.com/";
 export const TWITTER_PATH_LINK = "https://twitter.com/";
 
 export const SOFTWARE_PATH_LINK = "/";
-export const MODERNIZATION_PATH_LINK = "/genai";
+export const MODERNIZATION_PATH_LINK = "/modernize";
 export const MAINTENANCE_PATH_LINK = "/";
 export const DRIVING_PATH_LINK = "/";
-export const BOOTSTRAPPER_PATH_LINK = "/bootstrapper";
+export const BOOTSTRAPPER_PATH_LINK = "/code2wiki";
 
 export const ENTERPRISE_PATH_LINK = "/enterprise";
 export const PRICING_PATH_LINK = "/pricing";
