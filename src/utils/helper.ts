@@ -10,7 +10,7 @@ import {
   DRIVING_PATH_LINK,
   ENTERPRISE_PATH_LINK,
   PRICING_PATH_LINK,
-  ABOUT_ADAPTSAI_PATH_LINK,
+  ABOUT_PATH_LINK,
   BLOG_PATH_LINK,
   CONTACT_US_PATH_LINK,
   PRIVACY_POLICY_PATH_LINK,
@@ -114,7 +114,7 @@ export const FOOTER_LINKS_LIST = [
     linkList: [
       { subtitle: "Enterprise", links: ENTERPRISE_PATH_LINK },
       { subtitle: "Pricing", links: PRICING_PATH_LINK },
-      { subtitle: "About AdaptsAI", links: ABOUT_ADAPTSAI_PATH_LINK },
+      { subtitle: "About", links: ABOUT_PATH_LINK },
     ],
   },
   {

@@ -58,16 +58,16 @@ const Navbar = () => {
         trigger={dropDown}
       />
 
-      <div className="p-3.5 sm:p-5 md:py-[23px] md:px-6  max-w-[1188px] bg-dark-black mx-auto text-alabaster flex justify-between w-full rounded-lg sm:rounded-xl border-gradient-white after:absolute after:inset-0 after:bg-nav-linear after:bg-origin-border after:rounded-sm sm:after:rounded-xl after:z-10 backdrop-blur-[50px] relative z-50">
-        <Link href="/">
+      <div className="p-3.5 sm:p-5 md:py-[23px] md:px-6  max-w-[1188px] bg-dark-black mx-auto text-alabaster flex justify-between w-full rounded-lg sm:rounded-xl border-gradient-white after:absolute after:inset-0 after:bg-nav-linear after:bg-origin-border after:rounded-sm sm:after:rounded-xl after:z-10 backdrop-blur-[50px] relative z-50 items-center">
+        <Link className="min-h-10" href="/">
           <Image
-            width={228}
+            width={190}
             height={42}
             sizes="100vh"
             quality={100}
             src="/assets/images/svg/page-logo.svg"
             alt="page logo"
-            className="max-md:w-[109px]"
+            className="max-md:w-[190px]"
           />
         </Link>
         <div className="flex items-center  gap-4">
