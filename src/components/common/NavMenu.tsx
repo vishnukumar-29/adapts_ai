@@ -8,10 +8,10 @@ const NavMenu = () => {
   return (
     <div className="py-10 max-sm:py-4 max-sm:min-w-full max-xl:min-w-[455px] max-[450px]:min-w-[300px] w-full max-w-[836px] flex bg-black justify-center items-center">
       <div className="container max-w-[684px] xl:px-0">
-        <div className="border-gradient-nav-menu shadow-menu-items rounded-xl xl:px-10 sm:p-8 p-4 xl:py-[30px] relative">
+        <div className="border-gradient-nav-menu shadow-menu-items bg-white/10 rounded-xl xl:px-10 sm:p-8 p-4 xl:py-[30px] relative">
           <div className="xl:flex">
             <div className="xl:max-w-[229px] max-xl:border-b border-white max-xl:mb-6 max-xl:pb-6 w-full">
-             <p className="font-bold lg:text-2xl text-start text-xl text-white !leading-150">Company</p>
+             <p className="font-bold lg:text-2xl text-start text-xl text-white !leading-150">The Platform</p>
               <Paragraph className="xl:max-w-[227px] !text-start mt-1">
                 A GenAI platform for simplifying software maintenance and
                 modernization meeting industry quality standards.{" "}

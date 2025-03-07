@@ -76,7 +76,8 @@ svg path {
   z-index: -1;
   border-radius: 12px;
   pointer-events: none;
-  @apply border-gradient-white absolute inset-0 bg-ellipse bg-origin-border z-10;
+  background: linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%);
+  @apply border-gradient-white absolute inset-0  bg-origin-border z-10;
 }
 .border-gradient-color-blog-card:after {
   content: "";

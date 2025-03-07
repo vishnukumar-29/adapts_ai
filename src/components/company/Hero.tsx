@@ -26,7 +26,7 @@ const Hero = () => {
           There’s a Better Path to<HeadingBox> Modern Application</HeadingBox>
         </PrimaryHeading>
         <p className="max-w-[666px] text-alabaster text-opacity-90 text-base md:text-xl !leading-normal text-center mx-auto font-normal">
-          <span className="text-light-pink font-bold"> Our Mission:</span>{" "}
+         Our Mission:
           Empower organizations to accelerate innovation by automating
           maintenance and modernization of existing systems.
         </p>
