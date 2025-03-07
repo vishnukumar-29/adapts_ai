@@ -47,7 +47,10 @@ const Content = () => {
         </p>
         <ul className="flex flex-col gap-4">
           {PRIVACY_SUMMARY_POINTS_LIST.map((data, index) => (
-            <li className="font-Poppins ml-6 list-disc font-semibold !leading-normal sm:text-base text-sm text-light-white">
+            <li
+              key={index} 
+              className="font-Poppins ml-6 list-disc font-semibold !leading-normal sm:text-base text-sm text-light-white"
+            >
               {data.question}{" "}
               {index === 6 && (
                 <span className="font-normal">{data.firstText}</span>
