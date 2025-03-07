@@ -12,7 +12,7 @@ import dynamic from "next/dynamic";
 import heroLottie from "../../public/assets/json/heroLottie.json";
 import Lottie from "lottie-react";
 
-// const Lottie = dynamic(() => import("lottie-react"), { ssr: false });
+const Lottie = dynamic(() => import("lottie-react"), { ssr: false });
 
 const Hero = () => {
   const HERO_CARD_LIST = [
