@@ -24,7 +24,7 @@ const TermsContent = () => {
       <div className="!w-[199px] max-sm:!w-20 blur-[160px] h-[199px] bg-button-linear-revert absolute bottom-[38%] z-10 !left-[-10%] pointer-events-none"></div>
        <div className="!w-[199px] max-sm:!w-20 blur-[160px] h-[199px] bg-button-linear-revert absolute bottom-[10%] z-10 !left-[-10%] pointer-events-none"></div>
             <div className="w-[69px] blur-[100px] max-sm:!w-20 h-[199px] bg-button-linear-revert absolute top-[32%] z-10 right-0 pointer-events-none"></div>
-      <div className="container max-w-[760px] w-full px-3 xl:px-0">
+      <div className="container max-w-[760px] w-full px-6 xl:px-0">
           <p className='font-Poppins font-normal text-lg !leading-normal text-white sm:text-xl'>Last updated: <span className='text-light-white'>June 06, 2024</span> </p>
           <p className='!leading-140 font-semibold sm:text-xl text-lg font-Montserrat text-white my-4'>Website Terms of Use V1</p>
           <Paragraph className="!font-Montserrat !text-light-white pb-5 mb:pb-8 lg:pb-11">The website located at www.adapts.ai (the “Site”) is a copyrighted work belonging to VerifyAI Inc (“Company”, “us”, “our”, and “we”).  Certain features of the Site may be subject to additional guidelines, terms, or rules, which will be posted on the Site in connection with such features.  All such additional terms, guidelines, and rules are incorporated by reference into these Terms. </Paragraph>

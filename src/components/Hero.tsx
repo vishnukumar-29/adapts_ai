@@ -11,7 +11,9 @@ import PrimaryHeading from "./common/PrimaryHeading";
 import HeadingBox from "./common/HeadingBox";
 import dynamic from "next/dynamic";
 import HeroLottie from "../../public/assets/json/Hero-lottie.json";
-import Lottie from "lottie-react";
+
+const Lottie = dynamic(() => import("lottie-react"), { ssr: false });
+
 
 const Hero = () => {
   const HERO_CARD_LIST = [
