@@ -68,15 +68,15 @@ const Content = () => {
               {index === 6 && (
                 <span className="font-normal">{data.firstText}</span>
               )}{" "}
-            { index === 6 && (
-                <a href={data.link}
+            { index === 6 && data.link && (
+                <Link href={data.link}
                   target="blank" className="!text-off-blue-text cursor-pointer font-normal">
     submitting a data subject access request,
-  </a>
+  </Link>
 )}
               <span className="font-normal">{data.answer}</span>{" "}
              {data.link && (
-  <Link href={data.link} className={`text-off-blue-text ${index === 6 ? "hidden" : ""}`}>
+  <Link target="blank" href={data.link} className={`text-off-blue-text ${index === 6 ? "hidden" : ""}`}>
     {data.blueText}
   </Link>
 )}

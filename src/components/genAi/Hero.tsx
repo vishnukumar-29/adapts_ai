@@ -68,7 +68,7 @@ const Hero = () => {
                 className="absolute min-w-[115px]  h-[200px] z-0 md:top-[54%] top-[90%] xl:block hidden lg:left-[75%] xl:left-[98%] -translate-y-1/2"
               />
 
-              {AI_SOCIAL_DATA_LIST.map((data, index) => (
+              {HERO_SOCIAL_DATA_LIST.map((data, index) => (
                 <Link
                   target="blank"
                   href={data.url}
@@ -86,7 +86,7 @@ const Hero = () => {
               ))}
             </div>
           </div>
-          <div className="flex lg:flex-col xl:ms-7 sm:flex-row flex-col lg:max-w-[255px] sm:max-w-full max-w-[255px] max-lg:justify-center w-full relative z-10 gap-3 sm:gap-2 md:gap-[13px]">
+          <div className="flex lg:flex-col xl:ms-7 custom-lg:flex-row flex-col :max-w-[255px] custom-lg:max-w-full max-w-[255px] max-lg:justify-center w-full relative z-10 gap-3 sm:gap-2 md:gap-[13px]">
             <Image
               src="/assets/images/bootstrapper/webp/architecture-left-arrow.webp"
               alt="left"
@@ -99,14 +99,14 @@ const Hero = () => {
               alt="circle"
               width={106}
               height={106}
-              className="mx-auto size-10 pointer-events-none absolute sm:top-[80%] top-[96%] left-1/2 -translate-x-1/2 translate-y-full lg:hidden z-10"
+              className="mx-auto size-10 pointer-events-none absolute top-[96%] left-1/2 -translate-x-1/2 translate-y-full lg:hidden z-10"
             />
             <Image
               src="/assets/images/svg/hero-border-line-straight.svg"
               alt="circle"
               width={2}
               height={50}
-              className="absolute sm:top-0 top-[72%] left-1/2 pointer-events-none -translate-x-1/2 translate-y-full block lg:hidden"
+              className="absolute top-[78%] left-1/2 pointer-events-none -translate-x-1/2 translate-y-full block lg:hidden"
             />
             {HERO_ARCHITECTURE_DATA_LIST.map((data, index) => (
               <div
@@ -188,7 +188,7 @@ const Hero = () => {
           </div>
           <div className="relative z-30 border-gradient-color h-full py-5 px-8 lg:px-3.5 bg-off-blue-500 after:!rounded-[99px] rounded-full after:border-2">
             <div className="flex lg:flex-col flex-row gap-2">
-              {HERO_SOCIAL_DATA_LIST.map((data, index) => (
+              {AI_SOCIAL_DATA_LIST.map((data, index) => (
                 <Link
                   target="blank"
                   href={data.url}
