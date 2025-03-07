@@ -72,7 +72,7 @@ const Navbar = () => {
         </Link>
         <div className="flex items-center  gap-4">
           <div
-            className={`flex items-center gap-3 max-md:min-h-[454px] xl:gap-6 max-xl:absolute max-xl:top-full max-xl:translate-y-3 max-xl:rounded-md max-xl:min-w-[300px] max-sm:w-full max-xl:py-6 max-xl:right-0 max-xl:flex-col max-xl:bg-main-linear max-xl:p-5 max-xl:z-10 max-xl:transition-all max-xl:duration-300 max-xl:ease-linear ${
+            className={`flex items-center gap-3 max-md:min-h-[454px] xl:gap-6 max-xl:absolute max-xl:top-full max-xl:translate-y-3 max-sm:!bg-dark-black max-xl:rounded-md max-xl:min-w-[300px] max-sm:w-full max-xl:py-6 max-xl:right-0 max-xl:flex-col xl:bg-none sm:bg-main-linear max-xl:p-5 max-xl:z-10 max-xl:transition-all max-xl:duration-300 max-xl:ease-linear ${
               mobileNavigation
                 ? "max-xl:translate-x-0"
                 : "max-xl:translate-x-[200%]"
@@ -97,7 +97,7 @@ const Navbar = () => {
                 />
               </button>
               <div
-                className={`w-full max-w-[834px] absolute p-3 rounded-xl xl:top-14 max-sm:min-w-full max-xl:min-w-[455px] max-[450px]:min-w-[300px] max-sm:top-[10%] max-md:top-[16%] flex flex-col gap-y-1 text-center transition-all ease-linear right-4 max-sm:left-0 max-sm:right-0 xl:left-1/3 xl:-translate-x-1/2 duration-300 z-10 ${
+                className={`w-full max-w-[834px] absolute p-3 rounded-xl xl:top-14 max-sm:min-w-full max-xl:min-w-[355px] max-[450px]:min-w-[300px] max-sm:top-[10%] max-md:top-[16%] flex flex-col gap-y-1 text-center transition-all ease-linear right-4 max-sm:left-0 max-sm:right-0 xl:left-1/3 xl:-translate-x-1/2 duration-300 z-10 ${
                   !dropDown
                     ? "-translate-y-3 opacity-0 pointer-events-none"
                     : "translate-y-2 opacity-100"

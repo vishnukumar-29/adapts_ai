@@ -23,8 +23,25 @@ import {
   APACHE_PATH_LINK,
   GIT_AI_PATH_LINK,
   FOLDER_PATH_LINK,
+  PERSONAL_INFORMATION_PATH_LINK,
+  SUBMITTING_PATH_LINK,
+  INFORMATION_PATH_LINK,
+  PROCESS_PATH_LINK,
+  WHEN_PATH_LINK,
+  TRANSFERRED_PATH_LINK,
+  LEGAL_PATH_LINK,
+  KEEP_PATH_LINK,
+  SAFE_PATH_LINK,
+  REVIEW_PATH_LINK,
+  NOTICE_PATH_LINK,
+  UPDATE_PATH_LINK,
+  RIGHT_PATH_LINK,
+  CONTROL_PATH_LINK,
+  PRIVACY_RIGHT_PATH_LINK,
+  COLLECT_PATH_LINK,
 } from "./const";
 import { Description } from "@mui/icons-material";
+import path from "path";
 
 // ================ NAV MENU LISTS =============================
 export const NAV_MENU_LIST = [
@@ -437,7 +454,8 @@ export const PRIVACY_SUMMARY_POINTS_LIST = [
     question: "What personal information do we process?",
     answer:
       "When you visit, use, or navigate our Services, we may process personal information depending on how you interact with us and the Services, the choices you make, and the products and features you use. Learn more about ",
-    blueText: " personal information you ",
+    blueText: "personal information you disclose to us ",
+    link:PERSONAL_INFORMATION_PATH_LINK
   },
   {
     question: "Do we process any sensitive personal information? ",
@@ -472,24 +490,68 @@ export const PRIVACY_SUMMARY_POINTS_LIST = [
     answer:
       " or by contacting us. We will consider and act upon any request in accordance with applicable data protection laws.",
     blueText: "submitting a data subject access request",
+    link:SUBMITTING_PATH_LINK
   },
 ];
 
 // /TABLE OF POLICY
 export const PRIVACY_TABLE_LIST = [
-  "What information do we collect?",
-  "What legal bases do we rely on to process your personal information?",
-  "When and with whom do we share your personal information? ",
-  "Is your information transferred internationally? ",
-  "How long do we keep your information?",
-  "How do we keep your information safe?",
-  "Do we collect infomation from minors? ",
-  "What are your privacy rights?",
-  "Controls for do-not-track features ",
-  "Do united states residents have specific privacy rights? ",
-  "Do we make updates to this notice?",
-  "How can you contact us about this notice? ",
-  "How can you review, update, or delete the data we collect from you?",
+  {
+    title: "What information do we collect?",
+   path:INFORMATION_PATH_LINK
+  },
+  {
+    title: " how do we process your information?",
+    path: PROCESS_PATH_LINK
+  },
+   {
+    title: " What legal bases do we rely on to process your personal information?",
+    path: LEGAL_PATH_LINK
+  },
+    {
+    title: "When and with whom do we share your personal information? ",
+    path: WHEN_PATH_LINK
+  },
+   {
+    title: "Is your information transferred internationally? ",
+    path: TRANSFERRED_PATH_LINK
+  },
+   {
+    title: " How long do we keep your information?",
+    path: KEEP_PATH_LINK
+  },
+    {
+    title: " How do we keep your information safe?",
+    path: SAFE_PATH_LINK
+  },
+  {
+    title: "  Do we collect infomation from minors? ",
+    path: COLLECT_PATH_LINK
+  },
+   {
+    title: "What are your privacy rights?",
+    path: PRIVACY_RIGHT_PATH_LINK
+  },
+   {
+    title: " Controls for do-not-track features ",
+    path: CONTROL_PATH_LINK
+  },
+   {
+    title: " Do united states residents have specific privacy rights? ",
+    path: RIGHT_PATH_LINK
+  },
+   {
+    title: "Do we make updates to this notice?",
+    path: UPDATE_PATH_LINK
+  },
+   {
+    title: " How can you contact us about this notice? ",
+      path:NOTICE_PATH_LINK
+    },
+  {
+    title: " How can you review, update, or delete the data we collect from you?",
+    path: REVIEW_PATH_LINK
+  }
 ];
 
 export const PRIVACY_INFORMATION_DATA = [

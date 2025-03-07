@@ -55,7 +55,7 @@ svg path {
   @apply border-gradient-white absolute inset-0 bg-hero-btn-linear bg-origin-border z-10;
 }
 .border-gradient-nav-menu:after {
-  content: "";
+   content: "";
   position: absolute;
   border: 1.5px solid transparent;
   -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
@@ -65,7 +65,8 @@ svg path {
   z-index: -1;
   border-radius: 12px;
   pointer-events: none;
-  @apply border-gradient-white absolute inset-0 bg-ellipse bg-origin-border z-10;
+   background: linear-gradient(53.31deg, #DF2BFF 0.17%, #00B7FF 75.1%);
+  @apply border-gradient-white absolute inset-0  bg-origin-border z-10;
 }
 .border-gradient-color-blog-card:after {
   content: "";
@@ -320,8 +321,7 @@ svg path {
 
 .animate-gradient-border {
   border-image-slice: 5;
-  animation: gradient-border 1s linear;
-  animation-iteration-count: 1;
+  animation: gradient-border 1s linear infinite;
 }
 
 @keyframes gradient-border-move {
