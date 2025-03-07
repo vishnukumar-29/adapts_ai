@@ -36,7 +36,7 @@ const Hero = () => {
         </p>
 
         <div className="flex lg:flex-row flex-col gap-24  xl:mb-[122px] md:gap-[90px] lg:gap-16 xl:gap-20 items-center justify-between">
-          <div className="relative z-30 border-gradient-color h-full py-5 px-8 lg:px-3.5 bg-off-blue-500 after:!rounded-[99px] rounded-full after:border-2">
+          <div className="relative z-30 border-gradient-nav-menu h-full py-5 px-8 lg:px-3.5 bg-off-blue-500 after:!rounded-[99px] rounded-full ">
             <div className="flex lg:flex-col flex-row gap-2">
               <Image
                 src="/assets/images/webp/hero-logo.webp"
@@ -86,7 +86,7 @@ const Hero = () => {
               ))}
             </div>
           </div>
-          <div className="flex lg:flex-col xl:ms-7 custom-lg:flex-row flex-col :max-w-[255px] custom-lg:max-w-full max-w-[255px] max-lg:justify-center w-full relative z-10 gap-3 sm:gap-2 md:gap-[13px]">
+          <div className="flex lg:flex-col xl:ms-7 custom-lg:flex-row flex-col lg:max-w-[255px] custom-lg:max-w-full max-w-[255px] max-lg:justify-center w-full relative z-10 gap-3 sm:gap-2 md:gap-[13px]">
             <Image
               src="/assets/images/bootstrapper/webp/architecture-left-arrow.webp"
               alt="left"
@@ -106,7 +106,7 @@ const Hero = () => {
               alt="circle"
               width={2}
               height={50}
-              className="absolute top-[78%] left-1/2 pointer-events-none -translate-x-1/2 translate-y-full block lg:hidden"
+              className="absolute top-[79%] left-1/2 pointer-events-none -translate-x-1/2 translate-y-full block lg:hidden"
             />
             {HERO_ARCHITECTURE_DATA_LIST.map((data, index) => (
               <div
@@ -122,7 +122,7 @@ const Hero = () => {
               </div>
             ))}
           </div>
-          <div className="relative z-20 border-gradient-color-hero bg-light-sky-blue after:!rounded-[99px] after:border-2 max-w-[200px] lg:max-w-[121px] min-h-14 sm:h-[61px] text-center flex justify-center items-center w-full rounded-full">
+          <div className="relative z-20 border-gradient-color-hero bg-light-sky-blue after:!rounded-[99px] after:border-2 max-w-[200px]  lg:max-w-[121px] min-h-14 sm:h-[61px] text-center flex justify-center items-center w-full rounded-full">
             <Image
               src="/assets/images/webp/hero-logo.webp"
               alt="circle"
@@ -141,7 +141,7 @@ const Hero = () => {
               Architecture Design
             </Paragraph>
           </div>
-          <div className="flex lg:flex-col sm:flex-row flex-col max-lg:justify-center lg:max-w-[255px] sm:max-w-full max-w-[255px] relative z-10 w-full gap-3 sm:gap-1.5 md:gap-[13px]">
+          <div className="flex lg:flex-col sm:flex-row  flex-col max-lg:justify-center lg:max-w-[255px] sm:max-w-full max-w-[255px] relative z-10 w-full gap-3 sm:gap-1.5 md:gap-[13px]">
             <Image
               src="/assets/images/webp/hero-logo.webp"
               alt="circle"
@@ -186,7 +186,7 @@ const Hero = () => {
               </div>
             ))}
           </div>
-          <div className="relative z-30 border-gradient-color h-full py-5 px-8 lg:px-3.5 bg-off-blue-500 after:!rounded-[99px] rounded-full after:border-2">
+          <div className="relative z-30 border-gradient-nav-menu after:!rounded-[99px] h-full py-5 px-8 lg:px-3.5 bg-off-blue-500  rounded-full ">
             <div className="flex lg:flex-col flex-row gap-2">
               {AI_SOCIAL_DATA_LIST.map((data, index) => (
                 <Link
