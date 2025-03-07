@@ -11,7 +11,7 @@ export const BOOTSTRAPPER_PATH_LINK = "/bootstrapper";
 
 export const ENTERPRISE_PATH_LINK = "/enterprise";
 export const PRICING_PATH_LINK = "/pricing";
-export const ABOUT_ADAPTSAI_PATH_LINK = "/";
+export const ABOUT_PATH_LINK = "/";
 
 export const BLOG_PATH_LINK = "/blog";
 export const CONTACT_US_PATH_LINK = "/contact";
