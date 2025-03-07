@@ -1,4 +1,4 @@
-import Icons from "../common/Icons";
+
 import Paragraph from "../common/Paragraph";
 import {
   HERO_ARCHITECTURE_DATA_LIST,
@@ -37,7 +37,7 @@ const Hero = () => {
         </p>
 
         <div className="flex lg:flex-row flex-col gap-24  xl:mb-[122px] md:gap-[90px] lg:gap-16 xl:gap-20 items-center justify-between">
-          <div className="relative z-30 border-gradient-nav-menu h-full py-5 px-8 lg:px-3.5 bg-off-blue-500 after:!rounded-[99px] rounded-full ">
+          <div className="relative z-30 border-gradient-heading h-full py-5 px-8 lg:px-3.5 bg-off-blue-500 after:!rounded-[99px] rounded-full ">
             <div className="flex lg:flex-col flex-row gap-2">
               <Image
                 src="/assets/images/webp/hero-logo.webp"
@@ -187,7 +187,7 @@ const Hero = () => {
               </div>
             ))}
           </div>
-          <div className="relative z-30 border-gradient-nav-menu after:!rounded-[99px] h-full py-5 px-8 lg:px-3.5 bg-off-blue-500  rounded-full ">
+          <div className="relative z-30 border-gradient-heading after:!rounded-[99px] h-full py-5 px-8 lg:px-3.5 bg-off-blue-500  rounded-full ">
             <div className="flex lg:flex-col flex-row gap-2">
               {AI_SOCIAL_DATA_LIST.map((data, index) => (
                 <Link
