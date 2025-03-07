@@ -3,7 +3,7 @@ import React from 'react'
 
 const TableContent = () => {
   return (
-    <div className="sticky lg:min-w-[369px] w-full top-0">
+    <div className="sticky lg:min-w-[369px] w-full top-[50px] h-fit">
       <h3 className="font-bold max-w-[369px] text-2xl text-white !leading-121 font-Montserrat">
         Table of content
       </h3>

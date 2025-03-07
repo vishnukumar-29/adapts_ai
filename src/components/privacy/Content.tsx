@@ -1,7 +1,13 @@
 import React from "react";
 import Paragraph from "../common/Paragraph";
 import Link from "next/link";
-import { PRIVACY_INFORMATION_DATA, PRIVACY_PROCESS_DATA, PRIVACY_SUMMARY_POINTS_LIST } from "@/utils/helper";
+import {
+  PRIVACY_INFORMATION_DATA,
+  PRIVACY_PROCESS_DATA,
+  PRIVACY_SUMMARY_POINTS_LIST,
+  PRIVACY_PERSONAL_DATA,
+  WITH_WHOM_PERSONAL_DATA,
+} from "@/utils/helper";
 
 const Content = () => {
   return (
@@ -48,7 +54,7 @@ const Content = () => {
         <ul className="flex flex-col gap-4">
           {PRIVACY_SUMMARY_POINTS_LIST.map((data, index) => (
             <li
-              key={index} 
+              key={index}
               className="font-Poppins ml-6 list-disc font-semibold !leading-normal sm:text-base text-sm text-light-white"
             >
               {data.question}{" "}
@@ -111,9 +117,6 @@ const Content = () => {
         <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
           2. HOW DO WE PROCESS YOUR INFORMATION?
         </h3>
-        <p className="font-bold text-lg sm:text-xl mt-4 sm:mt-8 text-white !leading-121 font-Montserrat">
-          Personal information you disclose to us
-        </p>
         <p className="sm:text-base text-sm pt-4 font-Poppins font-normal text-light-white">
           <span className="text-white">In Short:</span> We process your
           information to provide, improve, and administer our Services,
@@ -135,6 +138,308 @@ const Content = () => {
             </li>
           ))}
         </ul>
+      </div>
+      <div className="pt-10">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+          3. WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR PERSONAL
+          INFORMATION?
+        </h3>
+
+        <p className="sm:text-base text-sm pt-4 font-Poppins font-normal text-light-white">
+          <span className="text-white">In Short:</span> We only process your
+          personal information when we believe it is necessary and we have a
+          valid legal reason (i.e., legal basis) to do so under applicable law,
+          like with your consent, to comply with laws, to provide you with
+          services to enter into or fulfill our contractual obligations, to
+          protect your rights, or to fulfill our legitimate business interests.
+        </p>
+        <p className="sm:text-base text-sm pb-4 font-Poppins font-normal pt-4 text-light-white">
+          If you are located in the EU or UK, this section applies to you.
+        </p>
+        <p className="sm:text-base text-sm pb-4 font-Poppins font-normal text-light-white">
+          The General Data Protection Regulation (GDPR) and UK GDPR require us
+          to explain the valid legal bases we rely on in order to process your
+          personal information. As such, we may rely on the following legal
+          bases to process your personal information:
+        </p>
+        <ul className="pb-6">
+          {PRIVACY_PERSONAL_DATA.map((data: string, index) => {
+            const boldText = data.split(".")[0] + ".";
+            const remainingText = data.slice(boldText.length).trim();
+
+            return (
+              <li
+                key={index}
+                className="sm:text-base list-disc ml-6 text-sm font-normal font-Poppins text-light-white !leading-normal"
+              >
+                <span className="font-bold">{boldText}</span> {remainingText}
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+      <div className="pt-10">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+          4. WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?
+        </h3>
+
+        <p className="sm:text-base text-sm pt-4 font-Poppins font-normal text-light-white">
+          <span className="text-white">In Short:</span> We may share information
+          in specific situations described in this section and/or with the
+          following third parties.
+        </p>
+        <p className="sm:text-base text-sm pb-4 font-Poppins font-normal pt-4 text-light-white">
+          We may need to share your personal information in the following
+          situations:
+        </p>
+        <ul className="pb-6">
+          {WITH_WHOM_PERSONAL_DATA.map((data: string, index) => {
+            const boldText = data.split(".")[0] + ".";
+            const remainingText = data.slice(boldText.length).trim();
+
+            return (
+              <li
+                key={index}
+                className="sm:text-base list-disc ml-6 text-sm font-normal font-Poppins text-light-white !leading-normal"
+              >
+                <span className="font-bold">{boldText}</span> {remainingText}
+              </li>
+            );
+          })}
+        </ul>
+      </div>
+      <div className="pt-10">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+          5. IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?
+        </h3>
+
+        <p className="sm:text-base text-sm pt-4 font-Poppins font-normal text-light-white">
+          <span className="text-white">In Short:</span> We may transfer, store,
+          and process your information in countries other than your own.
+        </p>
+        <p className="sm:text-base text-sm pb-4 font-Poppins font-normal pt-4 text-light-white">
+          Our servers are located in the United States. If you are accessing our
+          Services from outside the United States, please be aware that your
+          information may be transferred to, stored, and processed by us in our
+          facilities and by those third parties with whom we may share your
+          personal information (see "
+          <span className="text-off-blue-text font-normal">
+            WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?
+          </span>
+          " above), in the United States, and other countries.
+        </p>
+      </div>
+      <div className="pt-10">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+          6. HOW LONG DO WE KEEP YOUR INFORMATION?
+        </h3>
+
+        <p className="sm:text-base text-sm pt-4 font-Poppins font-normal text-light-white">
+          <span className="text-white">In Short:</span> We keep your information
+          for as long as necessary to fulfill the purposes outlined in this
+          privacy notice unless otherwise required by law.
+        </p>
+        <p className="sm:text-base text-sm pb-4 font-Poppins font-normal pt-4 text-light-white">
+          We will only keep your personal information for as long as it is
+          necessary for the purposes set out in this privacy notice, unless a
+          longer retention period is required or permitted by law (such as tax,
+          accounting, or other legal requirements). No purpose in this notice
+          will require us keeping your personal information for longer than the
+          period of time in which users have an account with us.
+        </p>
+        <p className="sm:text-base text-sm pb-4 font-Poppins font-normal text-light-white">
+          When we have no ongoing legitimate business need to process your
+          personal information, we will either delete or anonymize such
+          information, or, if this is not possible (for example, because your
+          personal information has been stored in backup archives), then we will
+          securely store your personal information and isolate it from any
+          further processing until deletion is possible.
+        </p>
+      </div>
+      <div className="pt-10">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+          7. HOW DO WE KEEP YOUR INFORMATION SAFE?
+        </h3>
+
+        <p className="sm:text-base text-sm pt-4 font-Poppins font-normal text-light-white">
+          <span className="text-white">In Short:</span> We aim to protect your
+          personal information through a system of organizational and technical
+          security measures.
+        </p>
+        <p className="sm:text-base text-sm pb-4 font-Poppins font-normal pt-4 text-light-white">
+          We have implemented appropriate technical and organizational security
+          measures designed to protect the security of any personal information
+          we process. However, despite our safeguards and efforts to secure your
+          information, no electronic transmission over the Internet or
+          information storage technology can be guaranteed to be 100% secure, so
+          we cannot promise or guarantee that hackers, cybercriminals, or other
+          unauthorized third parties will not be able to defeat our security and
+          improperly collect, access, steal, or modify your information.
+          Although we will do our best to protect your personal information,
+          transmission of personal information to and from our Services is at
+          your own risk. You should only access the Services within a secure
+          environment.
+        </p>
+      </div>
+      <div className="pt-10">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+          8. DO WE COLLECT INFORMATION FROM MINORS?
+        </h3>
+
+        <p className="sm:text-base text-sm pt-4 font-Poppins font-normal text-light-white">
+          <span className="text-white">In Short:</span> We do not knowingly
+          collect data from or market to children under 18 years of age.
+        </p>
+        <p className="sm:text-base text-sm pb-4 font-Poppins font-normal pt-4 text-light-white">
+          We do not knowingly solicit data from or market to children under 18
+          years of age. By using the Services, you represent that you are at
+          least 18 or that you are the parent or guardian of such a minor and
+          consent to such minor dependent’s use of the Services. If we learn
+          that personal information from users less than 18 years of age has
+          been collected, we will deactivate the account and take reasonable
+          measures to promptly delete such data from our records. If you become
+          aware of any data we may have collected from children under age 18,
+          please contact us at{" "}
+          <span className="text-off-blue-text font-normal">
+            inquiries@adapts.ai
+          </span>
+          .
+        </p>
+      </div>
+      <div className="pt-10">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+          9. WHAT ARE YOUR PRIVACY RIGHTS?
+        </h3>
+
+        <p className="sm:text-base text-sm pt-4 font-Poppins font-normal text-light-white">
+          <span className="text-white">In Short:</span> You may review, change,
+          or terminate your account at any time.
+        </p>
+        <p className="sm:text-base text-sm pb-4 font-Poppins font-normal pt-4 text-light-white">
+          If you are located in the EEA or UK and you believe we are unlawfully
+          processing your personal information, you also have the right to
+          complain to your local data protection supervisory authority. You can
+          find their contact details here:
+          <span className="text-off-blue-text font-normal">
+            https://ec.europa.eu/justice/data-protection/bodies/authorities/index_en.htm
+          </span>
+          .
+        </p>
+        <p className="sm:text-base text-sm pb-4 font-Poppins font-normal text-light-white">
+          If you are located in Switzerland, the contact details for the data
+          protection authorities are available here:
+          <span className="text-off-blue-text font-normal">
+            https://www.edoeb.admin.ch/edoeb/en/home.html
+          </span>
+          .
+        </p>
+      </div>
+      <div className="pt-10">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+          10. CONTROLS FOR DO-NOT-TRACK FEATURES
+        </h3>
+
+        <p className="sm:text-base text-sm pt-4 font-Poppins font-normal text-light-white">
+          Most web browsers and some mobile operating systems and mobile
+          applications include a Do-Not-Track ("DNT") feature or setting you can
+          activate to signal your privacy preference not to have data about your
+          online browsing activities monitored and collected. No uniform
+          technology standard for recognizing and implementing DNT signals has
+          been finalized. As such, we do not currently respond to DNT browser
+          signals or any other mechanism that automatically communicates your
+          choice not to be tracked online. If a standard for online tracking is
+          adopted that we must follow in the future, we will inform you about
+          that practice in a revised version of this privacy notice.
+        </p>
+      </div>
+      <div className="pt-10">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+          11. DO UNITED STATES RESIDENTS HAVE SPECIFIC PRIVACY RIGHTS?
+        </h3>
+
+        <p className="sm:text-base text-sm pt-4 font-Poppins font-normal text-light-white">
+          <span className="text-white">In Short:</span> Yes, if you are a
+          resident of California, you are granted specific rights regarding
+          access to your personal information.
+        </p>
+        <p className="sm:text-base text-sm pb-4 font-Poppins font-normal pt-4 text-light-white">
+          California Civil Code Section 1798.83, also known as the "Shine The
+          Light" law, permits our users who are California residents to request
+          and obtain from us, once a year and free of charge, information about
+          categories of personal information (if any) we disclosed to third
+          parties for direct marketing purposes and the names and addresses of
+          all third parties with which we shared personal information in the
+          immediately preceding calendar year. If you are a California resident
+          and would like to make such a request, please submit your request in
+          writing to us using the contact information provided below.
+        </p>
+        <p className="sm:text-base text-sm pb-4 font-Poppins font-normal text-light-white">
+          If you are under 18 years of age, reside in California, and have a
+          registered account with the Services, you have the right to request
+          removal of unwanted data that you publicly post on the Services. To
+          request removal of such data, please contact us using the contact
+          information provided below, and include the email address associated
+          with your account and a statement that you reside in California. We
+          will make sure the data is not publicly displayed on the Services, but
+          please be aware that the data may not be completely or comprehensively
+          removed from all our systems (e.g., backups, etc.).
+        </p>
+      </div>
+      <div className="pt-10">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+          12. DO WE MAKE UPDATES TO THIS NOTICE?
+        </h3>
+
+        <p className="sm:text-base text-sm pt-4 font-Poppins font-normal text-light-white">
+          <span className="text-white">In Short:</span> Yes, we will update this
+          notice as necessary to stay compliant with relevant laws.
+        </p>
+        <p className="sm:text-base text-sm pb-4 font-Poppins font-normal pt-4 text-light-white">
+          We may update this privacy notice from time to time. The updated
+          version will be indicated by an updated "Revised" date and the updated
+          version will be effective as soon as it is accessible. If we make
+          material changes to this privacy notice, we may notify you either by
+          prominently posting a notice of such changes or by directly sending
+          you a notification. We encourage you to review this privacy notice
+          frequently to be informed of how we are protecting your information.
+        </p>
+      </div>
+      <div className="pt-10">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+          13. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?
+        </h3>
+
+        <p className="sm:text-base text-sm pt-4 font-Poppins font-normal text-light-white">
+          <span className="text-white">In Short:</span> Yes, we will update this
+          notice as necessary to stay compliant with relevant laws.
+        </p>
+        <p className="sm:text-base text-sm pb-4 font-Poppins font-normal pt-4 text-light-white">
+          If you have questions or comments about this notice, you may email us
+          at
+          <span className="text-off-blue-text font-normal">
+            inquiries@adapts.ai
+          </span>
+          . or by post to:
+        </p>
+        <p className="sm:text-base text-sm pt-4 font-Poppins font-normal text-light-white">
+          VerifyAI Inc <br /> 1234 AI Street <br /> Innovation City, CA 12345{" "}
+          <br />
+          United States
+        </p>
+      </div>
+      <div className="pt-10">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+          14. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM
+          YOU?
+        </h3>
+        <p className="sm:text-base text-sm pb-4 font-Poppins font-normal pt-4 text-light-white">
+          Based on the applicable laws of your country, you may have the right
+          to request access to the personal information we collect from you,
+          change that information, or delete it in some circumstances. To
+          request to review, update, or delete your personal information, please
+          submit a request form by clicking 
+          <span className="text-off-blue-text font-normal">here.</span>.
+        </p>
       </div>
     </div>
   );
