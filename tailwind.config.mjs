@@ -85,7 +85,7 @@ export default {
         "hero-btn-linear":
           "linear-gradient(88.42deg, #DF2BFF 1.47%, #00B7FF 41.46%);",
         "btn-linear-p":
-          "linear-gradient(53.31deg, #DF2BFF 0.17%, #ffffff00 75.1%)",
+          "linear-gradient(71.41deg, #DF2BFF 12.59%, #00B7FF 100.67%)",
         "button-linear":
           "linear-gradient(298.31deg, #DF2BFF 0.17%, #00B7FF 75.1%)",
         "nav-linear":
