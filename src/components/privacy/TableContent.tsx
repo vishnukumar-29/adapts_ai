@@ -1,5 +1,10 @@
 import { PRIVACY_TABLE_LIST } from '@/utils/helper'
+import Link from 'next/link';
 import React from 'react'
+interface PrivacyTableItem {
+  path: string;
+  title: string;
+}
 
 const TableContent = () => {
   return (
@@ -11,12 +16,12 @@ const TableContent = () => {
         <li className="font-medium max-w-[350px] pl-2.5 pr-1 text-base !leading-121 relative after:h-[19px] after:bg-off-blue-text after:left-0 after:absolute after:w-[1px] text-off-blue-text font-Montserrat">
           Summary of key points
         </li>
-        {PRIVACY_TABLE_LIST.map((data: string, index) => (
-          <li
+        {PRIVACY_TABLE_LIST.map((data: PrivacyTableItem, index: number) => (
+          <li 
             key={index}
-            className="font-medium max-w-[350px] pl-2.5 pr-1 text-sm sm:text-base !leading-121 text-white font-Montserrat"
+            className="font-medium capitalize cursor-pointer max-w-[350px] pl-2.5 pr-1 text-sm sm:text-base !leading-121 text-white font-Montserrat"
           >
-            {data}
+            <Link className='capitalize' href={data.path}>{data.title}</Link>
           </li>
         ))}
       </ul>

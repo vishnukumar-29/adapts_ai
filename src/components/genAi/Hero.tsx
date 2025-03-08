@@ -1,10 +1,11 @@
-import Icons from "../common/Icons";
+
 import Paragraph from "../common/Paragraph";
 import {
   HERO_ARCHITECTURE_DATA_LIST,
   HERO_GIT_DATA_LIST,
   HERO_SOCIAL_DATA_LIST,
   AI_SOCIAL_DATA_LIST,
+  HERO_GENAI_DATA_LIST,
 } from "@/utils/helper";
 import Image from "next/image";
 import Link from "next/link";
@@ -36,7 +37,7 @@ const Hero = () => {
         </p>
 
         <div className="flex lg:flex-row flex-col gap-24  xl:mb-[122px] md:gap-[90px] lg:gap-16 xl:gap-20 items-center justify-between">
-          <div className="relative z-30 border-gradient-color h-full py-5 px-8 lg:px-3.5 bg-off-blue-500 after:!rounded-[99px] rounded-full after:border-2">
+          <div className="relative z-30 border-gradient-heading h-full py-5 px-8 lg:px-3.5 bg-off-blue-500 after:!rounded-[99px] rounded-full ">
             <div className="flex lg:flex-col flex-row gap-2">
               <Image
                 src="/assets/images/webp/hero-logo.webp"
@@ -57,18 +58,18 @@ const Hero = () => {
                 alt="circle"
                 width={2}
                 height={15}
-                className="absolute sm:top-[11px] top-[52%] -z-20 left-[143%] rotate-90 -translate-x-1/2 h-[57px] translate-y-full hidden lg:block xl:hidden"
+                className="absolute sm:top-[11px] top-[52%] w-14 -z-20 right-[-130%] rotate-90 -translate-x-1/2 h-[57px] translate-y-full hidden lg:block xl:hidden"
               />
               <Image
                 src="/assets/images/webp/genai-hero-icon.webp"
                 alt="right"
                 height={176}
-                width={135}
+                width={155}
                 sizes="100vw"
-                className="absolute min-w-[115px]  h-[200px] z-0 md:top-[54%] top-[90%] xl:block hidden lg:left-[75%] xl:left-[98%] -translate-y-1/2"
+                className="absolute min-w-[115px] h-[200px] z-0 md:top-[54%] top-[90%] xl:block hidden lg:left-[75%] xl:left-[98%] -translate-y-1/2"
               />
 
-              {AI_SOCIAL_DATA_LIST.map((data, index) => (
+              {HERO_SOCIAL_DATA_LIST.map((data, index) => (
                 <Link
                   target="blank"
                   href={data.url}
@@ -86,11 +87,11 @@ const Hero = () => {
               ))}
             </div>
           </div>
-          <div className="flex lg:flex-col xl:ms-7 sm:flex-row flex-col lg:max-w-[255px] sm:max-w-full max-w-[255px] max-lg:justify-center w-full relative z-10 gap-3 sm:gap-2 md:gap-[13px]">
+          <div className="flex lg:flex-col xl:ms-7 md:flex-row flex-col lg:max-w-[255px] md:max-w-full max-w-[255px] max-lg:justify-center w-full relative z-10 gap-3 sm:gap-2 md:gap-[13px]">
             <Image
               src="/assets/images/bootstrapper/webp/architecture-left-arrow.webp"
               alt="left"
-              height={176}
+              height={186}
               width={135}
               className="absolute pointer-events-none -z-10 lg:top-1/2 top-[10%] lg:block hidden -right-1/2  -translate-y-1/2"
             />
@@ -99,16 +100,16 @@ const Hero = () => {
               alt="circle"
               width={106}
               height={106}
-              className="mx-auto size-10 pointer-events-none absolute sm:top-[80%] top-[96%] left-1/2 -translate-x-1/2 translate-y-full lg:hidden z-10"
+              className="mx-auto size-10 pointer-events-none absolute top-[96%] left-1/2 -translate-x-1/2 translate-y-full lg:hidden z-10"
             />
             <Image
               src="/assets/images/svg/hero-border-line-straight.svg"
               alt="circle"
               width={2}
               height={50}
-              className="absolute sm:top-0 top-[72%] left-1/2 pointer-events-none -translate-x-1/2 translate-y-full block lg:hidden"
+              className="absolute top-[72%] md:top-[9%] left-1/2 pointer-events-none -translate-x-1/2 translate-y-full block lg:hidden"
             />
-            {HERO_ARCHITECTURE_DATA_LIST.map((data, index) => (
+            {HERO_GENAI_DATA_LIST.map((data, index) => (
               <div
                 key={index}
                 className="border-2 relative z-30 px-1 max-w-[255px] flex-col w-full flex justify-center items-center min-h-[76px] border-off-sky-blue rounded-full bg-off-blue-500"
@@ -122,7 +123,7 @@ const Hero = () => {
               </div>
             ))}
           </div>
-          <div className="relative z-20 border-gradient-color-hero bg-light-sky-blue after:!rounded-[99px] after:border-2 max-w-[200px] lg:max-w-[121px] min-h-14 sm:h-[61px] text-center flex justify-center items-center w-full rounded-full">
+          <div className="relative z-20 border-gradient-color-hero bg-light-sky-blue after:!rounded-[99px] after:border-2 max-w-[200px]  lg:max-w-[121px] min-h-14 sm:h-[61px] text-center flex justify-center items-center w-full rounded-full">
             <Image
               src="/assets/images/webp/hero-logo.webp"
               alt="circle"
@@ -141,7 +142,7 @@ const Hero = () => {
               Architecture Design
             </Paragraph>
           </div>
-          <div className="flex lg:flex-col sm:flex-row flex-col max-lg:justify-center lg:max-w-[255px] sm:max-w-full max-w-[255px] relative z-10 w-full gap-3 sm:gap-1.5 md:gap-[13px]">
+          <div className="flex lg:flex-col sm:flex-row  flex-col max-lg:justify-center lg:max-w-[255px] sm:max-w-full max-w-[255px] relative z-10 w-full gap-3 sm:gap-1.5 md:gap-[13px]">
             <Image
               src="/assets/images/webp/hero-logo.webp"
               alt="circle"
@@ -186,9 +187,9 @@ const Hero = () => {
               </div>
             ))}
           </div>
-          <div className="relative z-30 border-gradient-color h-full py-5 px-8 lg:px-3.5 bg-off-blue-500 after:!rounded-[99px] rounded-full after:border-2">
+          <div className="relative z-30 border-gradient-heading after:!rounded-[99px] h-full py-5 px-8 lg:px-3.5 bg-off-blue-500  rounded-full ">
             <div className="flex lg:flex-col flex-row gap-2">
-              {HERO_SOCIAL_DATA_LIST.map((data, index) => (
+              {AI_SOCIAL_DATA_LIST.map((data, index) => (
                 <Link
                   target="blank"
                   href={data.url}

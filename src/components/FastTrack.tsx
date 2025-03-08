@@ -6,7 +6,7 @@ import Heading from "./common/Heading";
 import Paragraph from "./common/Paragraph";
 import Cta from "./common/Cta";
 import Image from "next/image";
-
+import leftToRight from "../../public/assets/json/Left to Right.json"
 import Icons from "./common/Icons";
 
 const Lottie = dynamic(() => import("lottie-react"), { ssr: false });
@@ -47,21 +47,26 @@ const FastTrack = () => {
 
       <div className="container max-w-[1140px] bg-[length:100%_100%] rounded-xl bg-track bg-no-repeat max-sm:!px-4 flex items-center py-[30px] sm:py-[74px] justify-center relative">
         <div className="absolute left-0 top-[4%] md:top-[34px]">
-          {/* <Lottie
-            animationData={leftToRightAnimation}
+          <Lottie
+            animationData={leftToRight}
             className="w-11 h-8 md:w-24 md:h-16 lg:w-[160px] lg:h-[115px]"
             loop
-          /> */}
-          <Icons
+          />
+          {/* <Icons
             className="w-11 h-8 md:w-24 md:h-16 lg:w-[160px] lg:h-[115px]"
             icon="fastTrackLeftVector"
-          />
+          /> */}
         </div>
 
         <div className="absolute right-0 bottom-[160px] md:bottom-[44px]">
-          <Icons
+          {/* <Icons
             className="w-11 h-8 md:w-24 md:h-16 lg:w-[160px] lg:h-[115px]"
             icon="fastTrackRighttVector"
+          /> */}
+          <Lottie
+            animationData={leftToRight}
+            className="w-11 h-8 md:w-24 md:h-16 lg:w-[160px] lg:h-[115px]"
+            loop
           />
         </div>
 

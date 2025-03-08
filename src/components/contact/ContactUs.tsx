@@ -156,7 +156,7 @@ const ContactUs: React.FC = () => {
                 )}
               </div>
               <Cta type="submit" className="!mt-3">
-                Sign Up
+               Submit
               </Cta>
             </form>
           </div>

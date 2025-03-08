@@ -29,4 +29,25 @@ export const dOCKER_PATH_LINK = "https://www.docker.com/"
 export const APACHE_PATH_LINK = "https://id.apache.org/"
 export const GIT_AI_PATH_LINK = "https://github.com/"
 export const FOLDER_PATH_LINK ="/"
-  
+export const PERSONAL_INFORMATION_PATH_LINK = "https://adapts.ai/privacy-policy#personalinfo";
+export const SUBMITTING_PATH_LINK = "https://app.termly.io/notify/0fb6ff4a-017b-40e4-bfc2-13ede10cf4c2";
+export const SHARE_PATH_LINK = "https://adapts.ai/privacy-policy#whoshare"
+export const PRIVACY_CONTENT_PATH = "https://adapts.ai/privacy-policy#whoshare"
+export const INFO_SAME_PATH_LINK = "https://adapts.ai/privacy-policy#infosafe"
+export const PRIVAY_RIGHT_PRIVACY_PATH_LINK="https://adapts.ai/privacy-policy#privacyrights"
+
+export const INFORMATION_PATH_LINK = "#information";
+export const PROCESS_PATH_LINK = "#process";
+export const LEGAL_PATH_LINK="#legal"
+export const WHEN_PATH_LINK = "#when";
+export const TRANSFERRED_PATH_LINK = "#transfer";
+export const HOW_LONG_PATH_LINK = "#long";
+export const KEEP_PATH_LINK = "#keep";
+export const SAFE_PATH_LINK = "#safe";
+export const COLLECT_PATH_LINK = "#collect";
+export const PRIVACY_RIGHT_PATH_LINK = "#privacy-right";
+export const CONTROL_PATH_LINK = "#control";
+export const RIGHT_PATH_LINK="#right"
+export const UPDATE_PATH_LINK="#update"
+export const NOTICE_PATH_LINK="#notice"
+export const REVIEW_PATH_LINK="#review"
