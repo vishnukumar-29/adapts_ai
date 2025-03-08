@@ -12,10 +12,6 @@ body {
   font-family: "Poppins", serif;
 }
 
-svg path {
-  @apply transition-all duration-300 ease-linear;
-}
-
 .montserrat {
   font-family: "Montserrat", serif !important;
 }
