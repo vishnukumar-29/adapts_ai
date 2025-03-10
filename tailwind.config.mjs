@@ -21,7 +21,7 @@ export default {
         "off-black": "#060606",
         "off-black-300": "#0c0c0c",
         "off-blue-100": "#407bff",
-        "light-white":"#CCCDCD",
+        "light-white": "#CCCDCD",
         // add colors
         "off-sky-blue": "#22A2FF",
         "light-sky-blue": "#09101F",
@@ -30,7 +30,7 @@ export default {
         "off-blue-300": "#407BFF1A",
         "off-blue-400": "#407BFF3D",
         "off-blue-500": "#070d1a",
-        "off-blue-text":"#1D63ED",
+        "off-blue-text": "#1D63ED",
         skyblue: "#00B6FF",
         sky: "#00B7FF",
         "dark-black": "#060606",
@@ -39,6 +39,7 @@ export default {
         "off-white-100": "#FFFFFF0F",
         "off-white-200": "#FFFFFF1A",
         red: "#C00F0C",
+        onyx: "#121212",
       },
       fontSize: {
         "custom-xl": "62px",
@@ -69,7 +70,7 @@ export default {
       fontFamily: {
         Poppins: ["Poppins", "sans-serif"],
         Inter: ["Inter", "serif"],
-        Montserrat: ["Montserrat", "sans-serif"]
+        Montserrat: ["Montserrat", "sans-serif"],
       },
       backgroundImage: {
         "price-rated": "linear-gradient(180deg, #0D0D0D 0%, #030403 100%)",
@@ -102,7 +103,8 @@ export default {
         "pricing-hero": "url('/assets/images/webp/hero-bg.webp')",
         "bootstrapper-hero":
           "url('/assets/images/bootstrapper/webp/bg-hero-bootstrapper.webp')",
-        "nav-menu-icon": "linear-gradient(53.31deg, rgba(223, 43, 255, 0.05) 0.17%, rgba(0, 183, 255, 0.05) 75.1%);"
+        "nav-menu-icon":
+          "linear-gradient(53.31deg, rgba(223, 43, 255, 0.05) 0.17%, rgba(0, 183, 255, 0.05) 75.1%);",
       },
       borderRadius: {
         32: "32px",
@@ -111,7 +113,7 @@ export default {
         "shadow-scroll":
           "4px 0px 4px 0px #FFFFFF40 inset, -4px 0px 4px 0px #FFFFFF40 inset",
         tab: "0px 4px 58.7px 0px #00DDFF26",
-        "menu-items": "0px 2px 38.7px 0px #00DDFF26"
+        "menu-items": "0px 2px 38.7px 0px #00DDFF26",
       },
       backgroundSize: {
         full: "100% 100%",
