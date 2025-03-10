@@ -37,7 +37,6 @@ body {
   pointer-events: none;
 }
 
-
 .border-gradient-color-hero:after {
   content: "";
   position: absolute;
@@ -51,7 +50,7 @@ body {
   @apply border-gradient-white absolute inset-0 bg-hero-btn-linear bg-origin-border z-10;
 }
 .border-gradient-nav-menu:after {
-   content: "";
+  content: "";
   position: absolute;
   border: 1.5px solid transparent;
   -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
@@ -77,18 +76,11 @@ body {
   @apply absolute inset-0 bg-architecture bg-origin-border z-10;
 }
 
-.border-gradient-heading::after {
-  content: "";
-  border: 1.5px solid transparent;
-  -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
-  mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
-  -webkit-mask-composite: destination-out;
-  mask-composite: exclude !important;
-  z-index: 1 !important;
-  pointer-events: none !important;
-  background-origin: border !important;
-  inset: 0;
-  @apply absolute inset-0 bg-heading-box-linear z-10;
+.border-gradient-heading {
+  border: 2px solid transparent;
+  background: linear-gradient(#111111, #111111) padding-box,
+    linear-gradient(90deg, #d946ef, #3b82f6) border-box;
+  pointer-events: none; 
 }
 
 .border-tab-content::after {

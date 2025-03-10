@@ -46,7 +46,7 @@ const Hero = () => {
             className="absolute -bottom-3 left-1/2 max-sm:min-h-[165px] -translate-x-1/2 z-0 translate-y-1/2"
           />
 
-          <Badge className="max-w-[170px] sm:max-w-[230px]">
+          <Badge className="max-w-[171px] sm:max-w-[230px]">
             AI-POWERED modernization
           </Badge>
 
