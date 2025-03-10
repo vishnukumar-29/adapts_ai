@@ -86,16 +86,16 @@ export const SOCIAL_MEDIA_LIST = [
 
 //===================TEAMS DATA LISTS===================//
 export const TEAMS_DATA_LISTS = [
-  "/assets/images/svg/alliant-group.svg",
+  "/assets/images/svg/denali.svg",
   "/assets/images/svg/demandbase.svg",
   "/assets/images/svg/cushman.svg",
   "/assets/images/svg/wayfair.svg",
   "/assets/images/svg/gitlab.svg",
-  "/assets/images/svg/ulta-beauty.svg",
-  "/assets/images/svg/cox-automotive.svg",
-  "/assets/images/svg/prudential.svg",
-  "/assets/images/svg/anthropologie.svg",
-  "/assets/images/svg/morning-star.svg",
+  // "/assets/images/svg/ulta-beauty.svg",
+  // "/assets/images/svg/cox-automotive.svg",
+  // "/assets/images/svg/prudential.svg",
+  // "/assets/images/svg/anthropologie.svg",
+  // "/assets/images/svg/morning-star.svg",
 ];
 
 // FAQ SECTION DATA
