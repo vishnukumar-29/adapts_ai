@@ -88,12 +88,12 @@ export const SOCIAL_MEDIA_LIST = [
 export const TEAMS_DATA_LISTS = [
   "/assets/images/svg/head-house.svg",
   "/assets/images/svg/buddies.svg",
-  "/assets/images/svg/teleport.svg",
+  "/assets/images/png/teleport.png",
   "/assets/images/svg/form-energy.svg",
   "/assets/images/svg/denali.svg",
   "/assets/images/svg/head-house.svg",
   "/assets/images/svg/buddies.svg",
-  "/assets/images/svg/teleport.svg",
+  "/assets/images/png/teleport.png",
   "/assets/images/svg/form-energy.svg",
   "/assets/images/svg/denali.svg",
 ];
