@@ -40,6 +40,7 @@ export default {
         "off-white-200": "#FFFFFF1A",
         red: "#C00F0C",
         onyx: "#121212",
+        "rangoon-green": "#1a1a1a",
       },
       fontSize: {
         "custom-xl": "62px",
