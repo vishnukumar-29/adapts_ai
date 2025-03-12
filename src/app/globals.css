@@ -80,7 +80,7 @@ body {
   border: 2px solid transparent;
   background: linear-gradient(#111111, #111111) padding-box,
     linear-gradient(90deg, #d946ef, #3b82f6) border-box;
-  pointer-events: none; 
+  pointer-events: none;
 }
 
 .border-tab-content::after {

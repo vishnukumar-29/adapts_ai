@@ -6,12 +6,14 @@ import { NAV_MENU_LIST } from "@/utils/helper";
 
 const NavMenu = () => {
   return (
-    <div className="py-10 max-xl:py-0 rounded-xl max-sm:py-4 max-sm:min-w-full max-xl:min-w-[350px] max-[450px]:min-w-[300px] w-full max-w-[836px] flex bg-black justify-center items-center">
-      <div className="container max-w-[684px] max-xl:py-4 rounded-xl bg-white/10 xl:px-0">
-        <div className="border-gradient-heading shadow-menu-items  rounded-xl xl:px-10 sm:p-8 p-4 xl:py-[30px] relative">
-          <div className="xl:flex ">
+    <div className="py-10 max-sm:py-4 max-sm:min-w-full max-xl:min-w-[455px] max-[450px]:min-w-[300px] w-full max-w-[836px] flex bg-black justify-center items-center">
+      <div className="container max-w-[684px] xl:px-0">
+        <div className="border-gradient-nav-menu shadow-menu-items rounded-xl xl:px-10 sm:p-8 p-4 xl:py-[30px] relative ">
+          <div className="xl:flex">
             <div className="xl:max-w-[229px] max-xl:border-b max-md:border-0 max-md:pb-0 max-md:mb-0 border-white max-xl:mb-6 max-xl:pb-6 w-full">
-             <p className="font-bold lg:text-2xl max-md:hidden text-start text-xl text-white !leading-150">The Platform</p>
+              <p className="font-bold lg:text-2xl max-md:hidden text-start text-xl text-white !leading-150">
+                The Platform
+              </p>
               <Paragraph className="xl:max-w-[227px] max-md:hidden !text-start mt-1">
                 A GenAI platform for simplifying software maintenance and
                 modernization meeting industry quality standards.{" "}

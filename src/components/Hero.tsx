@@ -10,7 +10,7 @@ import PrimaryHeading from "./common/PrimaryHeading";
 import HeadingBox from "./common/HeadingBox";
 import dynamic from "next/dynamic";
 import heroLottie from "../../public/assets/json/heroLottie.json";
-// import Lottie from "lottie-react";
+import Icons from "./common/Icons";
 
 const Lottie = dynamic(() => import("lottie-react"), { ssr: false });
 
@@ -68,6 +68,9 @@ const Hero = () => {
               className="max-sm:w-full py-3.5 max-sm:!text-sm md:!py-[15px] hover:!text-white max-md:h-[49px] md:h-[51.37px] !flex items-center gap-x-2.5 relative justify-center"
             >
               Watch the Video
+              <span className="inline-block">
+                <Icons icon="videoPlay" />
+              </span>
             </Cta>
           </div>
         </div>
