@@ -4,6 +4,8 @@ import Badge from "../common/Badge";
 import Heading from "../common/Heading";
 import Paragraph from "../common/Paragraph";
 import Cta from "../common/Cta";
+import { isCompanyEmail } from "company-email-validator";
+
 
 interface FormDataType {
   name: string;
@@ -30,28 +32,34 @@ const ContactUs: React.FC = () => {
     email: "",
   });
 
-  // Validation function
-  const validateField = (name: keyof FormDataType, value: string) => {
-    let errorMsg = "";
+ 
+const validateField = (name: keyof FormDataType, value: string) => {
+  let errorMsg = "";
 
-    if (!value.trim()) {
-      errorMsg = "This field is required.";
-    } else if (name === "email" && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+  if (!value.trim()) {
+    errorMsg = "This field is required.";
+  } else if (name === "email") {
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
       errorMsg = "Enter a valid email address.";
+    } else {
+      console.log("Validating email with company-email-validator:", value);
+      console.log("Is business email?", isCompanyEmail(value));
+      if (!isCompanyEmail(value)) {
+        errorMsg = "Please enter a business email address.";
+      }
     }
+  }
 
-    setErrors((prev) => ({ ...prev, [name]: errorMsg }));
-    return errorMsg;
-  };
+  setErrors((prev) => ({ ...prev, [name]: errorMsg }));
+  return errorMsg;
+};
 
-  // Handle input change
   const handleChange: React.ChangeEventHandler<HTMLInputElement> = (e) => {
     const { name, value } = e.target;
     setFormData((prev) => ({ ...prev, [name]: value }));
     validateField(name as keyof FormDataType, value);
   };
 
-  // Handle form submit
   const handleSubmit: React.FormEventHandler<HTMLFormElement> = (e) => {
     e.preventDefault();
 
@@ -156,7 +164,7 @@ const ContactUs: React.FC = () => {
                 )}
               </div>
               <Cta type="submit" className="!mt-3">
-               Submit
+                Submit
               </Cta>
             </form>
           </div>
