@@ -38,7 +38,7 @@ const Hero: React.FC = () => {
         className="z-10 pointer-events-none left-[-6%] absolute -top-[26%]"
       />
       <div className="container max-w-[1140px] md:px-5 sm:px-3 xl:px-0">
-        <div className="pt-10 sm:pt-12 md:pt-16 pb-24">
+        <div className="pt-10 sm:pt-12 md:pt-16 pb-16 lg:pb-24">
           <PrimaryHeading className="mb-4">
             Your Code <HeadingBox>Explained in Wiki</HeadingBox>
           </PrimaryHeading>
@@ -46,9 +46,9 @@ const Hero: React.FC = () => {
             Code reverse engineered into detailed specifications and diagrams
           </Paragraph>
 
-          <div className="max-w-[1050px] flex md:flex-row w-full max-md:gap-16 flex-col items-center justify-between mx-auto">
-            <div className="relative z-30 mt-7 max-h-[199px] md:max-w-[76px] max-w-[200px] max-md:mx-auto border-gradient-heading h-full sm:py-6 flex justify-center items-center py-3 px-8 md:px-[15px] bg-light-sky-blue after:!rounded-[99px] rounded-full after:border-2">
-              <div className="flex md:flex-col flex-row gap-2">
+          <div className="max-w-[1111px] flex md:flex-row w-full max-md:gap-16 flex-col items-center justify-between mx-auto">
+            <div className="relative z-30 max-h-[76px] max-w-[200px] max-md:mx-auto border-gradient-heading h-full sm:py-6 flex justify-center items-center py-3 px-8 md:px-[15px] bg-light-sky-blue after:!rounded-[99px] rounded-full">
+              <div className="flex  flex-row gap-2">
                 {HERO_SOCIAL_DATA_LIST.map(
                   (data: SocialData, index: number) => (
                     <Link
@@ -96,14 +96,14 @@ const Hero: React.FC = () => {
                 alt="circle"
                 width={270}
                 height={267}
-                className=" pointer-events-none md:block hidden absolute top-1/2 bottom-1/2 -translate-y-1/2 right-[-16%] min-[840px]:right-[-10%] max-custom-lg:max-w-[260px] custom-lg:right-[-10%] lg:-right-full"
+                className=" pointer-events-none md:block hidden absolute top-1/2 bottom-1/2 -translate-y-1/2 right-[-49%] min-[840px]:right-[-16%] max-custom-lg:max-w-[260px] custom-lg:right-[-10%] lg:-right-full"
               />
               <Image
                 src="/assets/images/bootstrapper/svg/bootstrapper-right-arrow.svg"
                 alt="circle"
                 width={270}
                 height={267}
-                className=" pointer-events-none md:block hidden absolute top-1/2 bottom-1/2 -translate-y-1/2 left-[-16%] min-[840px]:left-[-10%] max-custom-lg:max-w-[260px] custom-lg:left-[-10%] lg:-left-full"
+                className=" pointer-events-none md:block hidden absolute top-1/2 bottom-1/2 -translate-y-1/2 left-[-49%] min-[840px]:left-[-17%] max-custom-lg:max-w-[260px] custom-lg:left-[-10%] lg:-left-full"
               />
               <Image
                 src="/assets/images/svg/hero-border-line-straight.svg"
