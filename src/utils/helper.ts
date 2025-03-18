@@ -70,14 +70,14 @@ export const SOCIAL_MEDIA_LIST = [
     icon: "linkedin",
     link: LINKEDIN_PATH_LINK,
   },
-  {
-    icon: "instagram",
-    link: INSTAGRAM_PATH_LINK,
-  },
-  {
-    icon: "facebook",
-    link: FACEBOOK_PATH_LINK,
-  },
+  // {
+  //   icon: "instagram",
+  //   link: INSTAGRAM_PATH_LINK,
+  // },
+  // {
+  //   icon: "facebook",
+  //   link: FACEBOOK_PATH_LINK,
+  // },
   {
     icon: "twitter",
     link: TWITTER_PATH_LINK,
@@ -102,20 +102,38 @@ export const TEAMS_DATA_LISTS = [
 export const FaqData = [
   {
     question:
-      "Why don’t I just ask ChatGPT to write my tests? How is AdaptsAI different? ",
+      "How does AdaptsAI generate comprehensive documentation from my codebase? ",
     faqanswer:
-      "At AdaptsAI, we know that safeguarding your code is critical. That's why we have implemented robust security protocols to keep your work secure. Your code is solely used to create detailed functional and technical specifications along with other related documents, and nothing more. We deeply value your intellectual property and take your privacy seriously. Any code or files you upload are processed temporarily to generate the desired results, then automatically deleted—ensuring they are not stored or reused. Moreover, your code is never employed to train or improve any of our AI models.",
+      "AdaptsAI uses its patented engine to parse your code into modules and leverages fine-tuned language models to generate detailed functional and technical specifications. Think of it as building a comprehensive knowledge graph of your codebase. We then use generative AI to produce artifacts—such as high-level requirements, architecture diagrams, sequence diagrams, and data models—that provide a complete picture of your system.",
   },
   {
-    question: "Are my codebases safe with AdaptsAI systems and processes?",
+    question: "Why wouldn’t I simply ask ChatGPT or similar tools? How is AdaptsAI different?",
     faqanswer:
-      "At AdaptsAI, we know that safeguarding your code is critical. That's why we have implemented robust security protocols to keep your work secure. Your code is solely used to create detailed functional and technical specifications along with other related documents, and nothing more. We deeply value your intellectual property and take your privacy seriously. Any code or files you upload are processed temporarily to generate the desired results, then automatically deleted—ensuring they are not stored or reused. Moreover, your code is never employed to train or improve any of our AI models.",
+      "While AI chat assistants like ChatGPT work well for small sets of files, they often struggle with larger repositories. They typically cannot maintain complete context across an entire codebase, which limits their precision and coverage. In contrast, AdaptsAI’s patented engine is specifically designed to parse and understand your entire codebase, ensuring high quality and accurate documentation even at scale.",
   },
   {
     question:
-      "How does AdaptsAI ensure the accuracy and reliability of the generated wiki? ",
+      "Are my codebases safe with AdaptsAI’s systems and processes? ",
     faqanswer:
-      "At AdaptsAI, we know that safeguarding your code is critical. That's why we have implemented robust security protocols to keep your work secure. Your code is solely used to create detailed functional and technical specifications along with other related documents, and nothing more. We deeply value your intellectual property and take your privacy seriously. Any code or files you upload are processed temporarily to generate the desired results, then automatically deleted—ensuring they are not stored or reused. Moreover, your code is never employed to train or improve any of our AI models.",
+      "We understand that safeguarding your code is critical. That’s why we implement robust security protocols to protect your work. Your code is used solely to create detailed functional and technical specifications (along with other related documents) and is processed only temporarily. Once the results are generated, your files are automatically deleted, ensuring they are neither stored nor reused. Additionally, your code is never used to train or improve our AI models.",
+  },
+  {
+    question:
+      "How do I consume the detailed wiki? Do you provide an AI assistant? ",
+    faqanswer:
+      "Our Code to Wiki solution produces a comprehensive guide to your codebase, complete with intuitive navigation and search capabilities. Moreover, we provide an AI chat assistant that has full context of the generated wiki. This assistant not only serves as an onboarding guide but also allows you to interact in natural language—making it easier to find the information you need. We believe that as AI assistants become more prevalent, traditional methods of consuming documentation will evolve toward more conversational, natural language interactions, whether through text or audio.",
+  },
+  {
+    question:
+      "I’m making regular changes to my codebase. How often is the wiki updated?",
+    faqanswer:
+      "Our system continuously updates the AI assistant to reflect the latest changes in your codebase, ensuring you always have access to current information. Additionally, the overall wiki is refreshed on a periodic basis—frequency determined by your pricing plan—to capture all modifications accurately.",
+  },
+  {
+    question:
+      "Can AdaptsAI handle large code repositories with thousands of files? ",
+    faqanswer:
+      "Yes. Our Code to Wiki solution is designed for scale—it can handle large codebases, including repositories with over 250MB of code spanning more than 3,000 files. However, for optimal clarity, we recommend generating documentation on a per-service or per-microservice basis rather than processing an entire monolithic repository at once. This approach ensures that the resulting artifacts remain clear and concise for each component.",
   },
 ];
 

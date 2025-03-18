@@ -1,7 +1,7 @@
-export const LINKEDIN_PATH_LINK = "http://linkedin.com/";
+export const LINKEDIN_PATH_LINK = "https://www.linkedin.com/company/adaptsai/";
 export const INSTAGRAM_PATH_LINK = "http://instagram.com/";
 export const FACEBOOK_PATH_LINK = "http://facebook.com/";
-export const TWITTER_PATH_LINK = "https://twitter.com/";
+export const TWITTER_PATH_LINK = "https://x.com/adaptsai";
 
 export const SOFTWARE_PATH_LINK = "/";
 export const MODERNIZATION_PATH_LINK = "/modernize";
