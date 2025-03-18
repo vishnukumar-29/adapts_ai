@@ -127,9 +127,11 @@ const Navbar = () => {
             </Cta>
           </div>
 
-          <Cta className=" ml-4 min-[1100px]:ml-6 xl:ml-[26px] max-md:hidden">
-            Book a Demo
-          </Cta>
+          <a href="/contact">
+            <Cta className=" ml-4 min-[1100px]:ml-6 xl:ml-[26px] max-md:hidden">
+              Book a Demo
+            </Cta>
+          </a>
           <Cta variant="outline" className="max-md:hidden hover:!text-white">
             Log In
           </Cta>

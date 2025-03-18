@@ -3,15 +3,18 @@ import React from "react";
 
 const WikiVideo: React.FC = () => {
   return (
-    <div className="w-full  max-xl:pb-16 max-sm:pb-10 relative  p-4">
-            <div className="w-[69px] blur-[110px] h-[199px] bg-button-linear-revert absolute top-0 z-10 left-0 pointer-events-none"></div>
-       <Script src="https://fast.wistia.com/player.js" strategy="lazyOnload" />
-        <Script
+    <div
+      className="w-full max-xl:pb-16 max-sm:pb-10 relative p-4 pt-10"
+      id="codevideo"
+    >
+      <div className="w-[69px] blur-[110px] h-[199px] bg-button-linear-revert absolute top-0 z-10 left-0 pointer-events-none"></div>
+      <Script src="https://fast.wistia.com/player.js" strategy="lazyOnload" />
+      <Script
         src="https://fast.wistia.com/embed/qqhpr6iy0j.js"
         strategy="lazyOnload"
         type="module"
       />
-      
+
       <style>
         {`
           wistia-player[media-id='qqhpr6iy0j']:not(:defined) {
@@ -24,7 +27,10 @@ const WikiVideo: React.FC = () => {
       </style>
 
       <div className="relative w-full max-w-4xl mx-auto shadow-wiki-video border-tab-content">
-        <wistia-player media-id="qqhpr6iy0j" aspect="1.7777777777777777"></wistia-player>
+        <wistia-player
+          media-id="qqhpr6iy0j"
+          aspect="1.7777777777777777"
+        ></wistia-player>
       </div>
     </div>
   );

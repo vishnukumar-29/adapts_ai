@@ -60,21 +60,23 @@ const Hero = () => {
             your existing code and driving modernization.
           </Paragraph>
           <div className="mt-8 flex gap-4 items-center justify-center max-sm:flex-col max-sm:max-w-[340px] mx-auto max-sm:px-2">
-            <Cta
-              href="https://adapts-ai-five.vercel.app/contact"
-              className="max-sm:w-full text-nowrap max-sm:!text-sm max-md:!py-3.5 max-md:h-[49px]"
-            >
-              Book A Demo!
-            </Cta>
-            <Cta
-              variant="outline"
-              className="max-sm:w-full py-3.5 max-sm:!text-sm md:!py-[15px] hover:!text-white max-md:h-[49px] md:h-[51.37px] !flex items-center gap-x-2.5 relative justify-center"
-            >
-              Watch the Video
-              <span className="inline-block">
-                <Icons icon="videoPlay" />
-              </span>
-            </Cta>
+            <a href="/contact">
+              <Cta className="max-sm:w-full text-nowrap max-sm:!text-sm max-md:!py-3.5 max-md:h-[49px]">
+                Book A Demo!
+              </Cta>
+            </a>
+
+            <a href="/code2wiki#codevideo">
+              <Cta
+                variant="outline"
+                className="max-sm:w-full py-3.5 max-sm:!text-sm md:!py-[15px] hover:!text-white max-md:h-[49px] md:h-[51.37px] !flex items-center gap-x-2.5 relative justify-center"
+              >
+                Watch the Video
+                <span className="inline-block">
+                  <Icons icon="videoPlay" />
+                </span>
+              </Cta>
+            </a>
           </div>
         </div>
         <div className="pt-14 mt-1 relative z-10 max-sm:-mx-2">
