@@ -32,9 +32,11 @@ const Hero = () => {
         <Paragraph className="!text-center text-base md:!text-xl !leading-normal">
           Take the leap to transform software development lifecycle
         </Paragraph>
-        <Cta className="!mx-auto flex !mt-6 md:!mt-8 !h-[49px] md:!h-[52px]">
-          Contact Us
-        </Cta>
+        <a href="/contact">
+          <Cta className="!mx-auto flex !mt-6 md:!mt-8 !h-[49px] md:!h-[52px]">
+            Contact Us
+          </Cta>
+        </a>
       </div>
     </div>
   );
