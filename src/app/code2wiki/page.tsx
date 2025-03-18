@@ -5,6 +5,7 @@ import BackToTop from "@/components/common/BackToTop";
 import Footer from "@/components/common/Footer";
 import Navbar from "@/components/common/Navbar";
 import Faq from "@/components/Faq";
+import Video from "@/components/bootstrapper/WikiVideo";
 
 export default function Home() {
   return (
@@ -13,6 +14,7 @@ export default function Home() {
         <Navbar />
         <Hero />
       </div>
+      <Video/>
       <Cards />
       <Faq />
       <Footer />
