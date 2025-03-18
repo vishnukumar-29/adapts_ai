@@ -60,7 +60,10 @@ const Hero = () => {
             your existing code and driving modernization.
           </Paragraph>
           <div className="mt-8 flex gap-4 items-center justify-center max-sm:flex-col max-sm:max-w-[340px] mx-auto max-sm:px-2">
-            <Cta className="max-sm:w-full text-nowrap max-sm:!text-sm max-md:!py-3.5 max-md:h-[49px] ">
+            <Cta
+              href="https://adapts-ai-five.vercel.app/contact"
+              className="max-sm:w-full text-nowrap max-sm:!text-sm max-md:!py-3.5 max-md:h-[49px]"
+            >
               Book A Demo!
             </Cta>
             <Cta
