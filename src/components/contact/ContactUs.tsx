@@ -33,6 +33,8 @@ const ContactUs: React.FC = () => {
     email: "",
   });
 
+  const [loading, setLoading] = useState(false); // <-- Loading state added
+
   const validateField = (name: keyof FormDataType, value: string) => {
     let errorMsg = "";
 
@@ -56,56 +58,74 @@ const ContactUs: React.FC = () => {
     validateField(name as keyof FormDataType, value);
   };
 
-  const handleSubmit: React.FormEventHandler<HTMLFormElement> = async (e) => {
-    e.preventDefault();
+ const handleSubmit: React.FormEventHandler<HTMLFormElement> = async (e) => {
+   e.preventDefault();
+   setLoading(true);
 
-    let newErrors: ErrorsType = { firstname: "", company: "", email: "" };
-    let hasError = false;
+   let newErrors: ErrorsType = { firstname: "", company: "", email: "" };
+   let hasError = false;
 
-    Object.keys(formData).forEach((key) => {
-      const error = validateField(
-        key as keyof FormDataType,
-        formData[key as keyof FormDataType]
-      );
-      if (error) hasError = true;
-      newErrors[key as keyof ErrorsType] = error;
-    });
+   Object.keys(formData).forEach((key) => {
+     const error = validateField(
+       key as keyof FormDataType,
+       formData[key as keyof FormDataType]
+     );
+     if (error) hasError = true;
+     newErrors[key as keyof ErrorsType] = error;
+   });
 
-    setErrors(newErrors);
+   setErrors(newErrors);
 
-    if (hasError) {
-      toast.error("Please fix the errors before submitting.", {
-        position: "top-right",
-        autoClose: 3000,
-      });
-      return;
-    }
+   if (hasError) {
+     setLoading(false);
+     toast.dismiss(); // Remove any existing toasts
+     toast.error("Please fix the errors before submitting.", {
+       position: "top-right",
+       autoClose: 3000,
+     });
+     return;
+   }
 
-    try {
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
-      });
-      const data = await res.json();
+   try {
+     const res = await fetch("/api/contact", {
+       method: "POST",
+       headers: { "Content-Type": "application/json" },
+       body: JSON.stringify(formData),
+     });
+     const data = await res.json();
 
-      setFormData({
-        firstname: "",
-        company: "",
-        email: "",
-      });
+     toast.dismiss(); // Remove existing toast before showing a new one
+     toast.success("Your form has been submitted successfully!", {
+       position: "top-right",
+       autoClose: 3000,
+     });
 
-      toast.success("Your form has been submitted successfully!", {
-        position: "top-right",
-        autoClose: 3000,
-      });
-    } catch (error) {
-      toast.error("Something went wrong. Please try again.", {
-        position: "top-right",
-        autoClose: 3000,
-      });
-    }
-  };
+     setFormData({ firstname: "", company: "", email: "" });
+
+     const calendlyBaseURL =
+       "https://calendly.com/d/cqyy-6np-g8s/introduction-to-adaptsai";
+     const urlParams = new URLSearchParams({
+       name: formData.firstname,
+       email: formData.email,
+       company: formData.company,
+       month: new Date().toISOString().slice(0, 7),
+       date: new Date().toISOString().slice(0, 10),
+     });
+
+     const calendlyURL = `${calendlyBaseURL}?${urlParams.toString()}`;
+
+     window.open(calendlyURL, "_blank");
+   } catch (error) {
+     toast.dismiss(); 
+     toast.error("Something went wrong. Please try again.", {
+       position: "top-right",
+       autoClose: 3000,
+     });
+   } finally {
+     setLoading(false);
+   }
+ };
+
 
   return (
     <div className="container pt-20 md:pt-28 lg:pt-0 max-w-[1164px] xl:px-3 mx-auto">
@@ -183,8 +203,22 @@ const ContactUs: React.FC = () => {
                   </p>
                 )}
               </div>
-              <Cta type="submit" className="!mt-3">
-                Submit
+              <Cta
+                type="submit"
+                className="!mt-3 min-w-[120px] h-12 relative flex items-center justify-center"
+              >
+                <div>
+                  <span className={loading ? "opacity-0" : "opacity-100"}>
+                    Submit
+                  </span>
+                  {loading && (
+                    <div className="absolute inset-0 flex gap-1 items-center justify-center text-3xl">
+                      <span className="animate-pulse">•</span>
+                      <span className="animate-pulse delay-150">•</span>
+                      <span className="animate-pulse delay-300">•</span>
+                    </div>
+                  )}
+                </div>
               </Cta>
             </form>
           </div>
