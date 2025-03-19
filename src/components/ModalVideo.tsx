@@ -1,5 +1,6 @@
 import React, { useEffect } from "react";
 import Script from "next/script";
+import { motion } from "framer-motion";
 
 const ModalVideo = ({
   isOpen,
@@ -33,9 +34,13 @@ const ModalVideo = ({
         className="fixed inset-0 flex items-center justify-center bg-black bg-opacity-50 z-50"
         onClick={onClose}
       >
-        <div
+        <motion.div
+          initial={{ opacity: 0, scale: 0.8 }}
+          animate={{ opacity: 1, scale: 1 }}
+          exit={{ opacity: 0, scale: 0.8 }}
+          transition={{ duration: 0.3, ease: "easeOut" }}
           className="bg-main-linear rounded-xl p-4 sm:p-5 md:p-7 w-full max-[800px]:max-w-[93%] max-lg:max-w-[94%] max-xl:max-w-[79%] max-w-[55%] relative"
-          onClick={(e) => e.stopPropagation()}
+          onClick={(e: { stopPropagation: () => any; }) => e.stopPropagation()}
         >
           <button
             onClick={onClose}
@@ -50,7 +55,7 @@ const ModalVideo = ({
               style={{ width: "100%", height: "100%" }}
             ></div>
           </div>
-        </div>
+        </motion.div>
       </div>
     </>
   );
