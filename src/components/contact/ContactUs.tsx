@@ -5,6 +5,8 @@ import Heading from "../common/Heading";
 import Paragraph from "../common/Paragraph";
 import Cta from "../common/Cta";
 import { isCompanyEmail } from "company-email-validator";
+import { ToastContainer, toast } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 
 interface FormDataType {
   firstname: string;
@@ -39,12 +41,8 @@ const ContactUs: React.FC = () => {
     } else if (name === "email") {
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
         errorMsg = "Enter a valid email address.";
-      } else {
-        console.log("Validating email with company-email-validator:", value);
-        console.log("Is business email?", isCompanyEmail(value));
-        if (!isCompanyEmail(value)) {
-          errorMsg = "Please enter a business email address.";
-        }
+      } else if (!isCompanyEmail(value)) {
+        errorMsg = "Please enter a business email address.";
       }
     }
 
@@ -75,9 +73,14 @@ const ContactUs: React.FC = () => {
 
     setErrors(newErrors);
 
-    if (hasError) return;
+    if (hasError) {
+      toast.error("Please fix the errors before submitting.", {
+        position: "top-right",
+        autoClose: 3000,
+      });
+      return;
+    }
 
-    console.log("Form Submitted Successfully", formData);
     try {
       const res = await fetch("/api/contact", {
         method: "POST",
@@ -85,19 +88,28 @@ const ContactUs: React.FC = () => {
         body: JSON.stringify(formData),
       });
       const data = await res.json();
+
       setFormData({
         firstname: "",
         company: "",
         email: "",
       });
-      alert(data.message);
+
+      toast.success("Your form has been submitted successfully!", {
+        position: "top-right",
+        autoClose: 3000,
+      });
     } catch (error) {
-      alert(error);
+      toast.error("Something went wrong. Please try again.", {
+        position: "top-right",
+        autoClose: 3000,
+      });
     }
   };
 
   return (
     <div className="container pt-20 md:pt-28 lg:pt-0 max-w-[1164px] xl:px-3 mx-auto">
+      <ToastContainer />
       <div className="flex flex-row flex-wrap items-center justify-center">
         <div className="custom-lg:w-6/12 md:w-8/12 w-full">
           <Badge className="tracking-[2px] custom-lg:!ml-px !text-white w-max">
