@@ -34,17 +34,17 @@ const ModalVideo = ({
         onClick={onClose}
       >
         <div
-          className="bg-white rounded-xl p-6 pb-11 w-full max-w-3xl relative"
-          onClick={(e) => e.stopPropagation()} 
+          className="bg-white rounded-xl p-4 sm:p-5 md:p-7 w-full max-[800px]:max-w-[93%] max-w-3xl relative"
+          onClick={(e) => e.stopPropagation()}
         >
           <button
             onClick={onClose}
-            className="absolute top-1 right-2 text-black text-xl"
+            className="absolute -top-[3px] sm:top-[6px] right-[5px] md:right-[10px] text-black text-xl"
           >
             ✖
           </button>
 
-          <div className="w-full h-96">
+          <div className="w-full aspect-w-16 aspect-h-9">
             <div
               className="wistia_embed wistia_async_qqhpr6iy0j videoFoam=true"
               style={{ width: "100%", height: "100%" }}

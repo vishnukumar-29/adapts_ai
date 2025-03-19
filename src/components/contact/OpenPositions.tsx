@@ -9,9 +9,11 @@ const OpenPositions = () => {
       <Heading className="mb-7 md:mb-10 text-alabaster">
         Let’s build AdaptsAI <br /> <span>together!</span>{" "}
       </Heading>
-      <Cta className="mx-auto flex justify-center items-center">
-        Open Positions{" "}
-      </Cta>
+      <a href="https://www.linkedin.com/company/adaptsai/jobs/" target="blank">
+        <Cta className="mx-auto flex justify-center items-center">
+          Open Positions{" "}
+        </Cta>
+      </a>
     </div>
   );
 };

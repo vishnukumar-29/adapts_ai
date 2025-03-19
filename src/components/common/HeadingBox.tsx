@@ -12,7 +12,7 @@ const HeadingBox: React.FC<HeadingBoxProps> = ({
 }) => {
   return (
     <span
-      className={`relative inline-block pl-2 pe-2 max-sm:my-1 sm:pe-1 mx-1 ${className}`}
+      className={`relative inline-block max-lg:mt-2 pl-2 max-sm:pr-2 pr-[10px] max-sm:my-1 mx-1 ${className}`}
     >
       <Icons
         className="absolute z-50 top-0 left-0 -translate-y-1/2 -translate-x-1/2"
