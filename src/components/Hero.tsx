@@ -2,26 +2,34 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
+import dynamic from "next/dynamic";
+
 import Badge from "./common/Badge";
 import Cta from "./common/Cta";
 import GradientCard from "./common/GradientCard";
 import Paragraph from "./common/Paragraph";
 import PrimaryHeading from "./common/PrimaryHeading";
 import HeadingBox from "./common/HeadingBox";
-import dynamic from "next/dynamic";
-import heroLottie from "../../public/assets/json/heroLottie.json";
 import Icons from "./common/Icons";
+import ModalVideo from "./ModalVideo";
 
+import heroLottie from "../../public/assets/json/heroLottie.json";
+
+// Dynamically import Lottie for SSR compatibility
 const Lottie = dynamic(() => import("lottie-react"), { ssr: false });
 
 const Hero = () => {
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
   const HERO_CARD_LIST = [
     "Reverse engineer application code into detailed specs and diagrams.",
     "Up-to-date wiki for maintenance and modernization requirements.",
     "Generate modern application with confidence of complete coverage.",
   ];
+
   return (
     <div className="relative z-50">
+      {/* Background Images */}
       <Image
         src="/assets/images/webp/hero-layer.webp"
         alt="circle"
@@ -36,6 +44,7 @@ const Hero = () => {
         height={126}
         className="absolute top-[-16%] right-0 z-0 pointer-events-none"
       />
+
       <div className="text-white pt-10 sm:pt-12 md:pt-16 pb-[100px] sm:pb-24 md:pb-28 lg:pb-36 xl:pb-[185px] max-w-[1180px] px-10 sm:px-5 mx-auto">
         <div className="relative">
           <Image
@@ -51,7 +60,7 @@ const Hero = () => {
           </Badge>
 
           <PrimaryHeading className="my-4">
-            Deconstructing Code to<HeadingBox>Modernize</HeadingBox> with
+            Deconstructing Code to <HeadingBox>Modernize</HeadingBox> with
             Confidence
           </PrimaryHeading>
 
@@ -59,26 +68,35 @@ const Hero = () => {
             Our GenAI-powered engine can save over 80% effort by understanding
             your existing code and driving modernization.
           </Paragraph>
+
           <div className="mt-8 flex gap-4 items-center justify-center max-sm:flex-col max-sm:max-w-[340px] mx-auto max-sm:px-2">
             <a href="/contact">
-              <Cta className="max-sm:w-full text-nowrap max-sm:!text-sm max-md:!py-3.5 max-md:h-[49px]">
+              <Cta className="max-sm:w-[221.06px] text-nowrap max-sm:!text-sm max-md:!py-3.5 max-md:h-[49px]">
                 Book A Demo!
               </Cta>
             </a>
 
-            <a href="/code2wiki#codevideo">
-              <Cta
-                variant="outline"
-                className="max-sm:w-full py-3.5 max-sm:!text-sm md:!py-[15px] hover:!text-white max-md:h-[49px] md:h-[51.37px] !flex items-center gap-x-2.5 relative justify-center"
-              >
-                Watch the Video
-                <span className="inline-block">
-                  <Icons icon="videoPlay" />
-                </span>
-              </Cta>
-            </a>
+            <div>
+              <div onClick={() => setIsModalOpen(true)}>
+                <Cta
+                  variant="outline"
+                  className="max-sm:w-full max-sm:text-sm py-3.5 md:!py-[15px] hover:!text-white flex gap-2"
+                >
+                  Watch the Video
+                  <span className="inline-block">
+                    <Icons icon="videoPlay" />
+                  </span>
+                </Cta>
+              </div>
+
+              <ModalVideo
+                isOpen={isModalOpen}
+                onClose={() => setIsModalOpen(false)}
+              />
+            </div>
           </div>
         </div>
+
         <div className="pt-14 mt-1 relative z-10 max-sm:-mx-2">
           <Image
             src="/assets/images/webp/hero-logo.webp"
@@ -104,39 +122,26 @@ const Hero = () => {
               className="absolute top-0 left-1/2 -translate-x-1/2 translate-y-full hidden sm:block lg:hidden"
             />
 
+            {/* Lottie Animation */}
             <div className="absolute -top-[20px] lg:-top-[30px] xl:-top-[40px] left-1/2 -translate-x-1/2 w-[500px] lg:w-[700px] xl:w-[762px] h-auto hidden sm:block">
               <Lottie animationData={heroLottie} loop={true} autoplay={true} />
             </div>
+
+            {/* Feature Cards */}
             <div className="flex flex-col gap-4 sm:gap-0 sm:flex-row">
-              <div className="w-full sm:w-6/12 lg:w-4/12 sm:px-1 md:px-3 lg:px-4 relative z-10 xl:mt-[1px] table_data">
-                <GradientCard
-                  index={0}
-                  className="h-full !text-sm flex items-center justify-center bg-[#407BFF1A]"
+              {HERO_CARD_LIST.map((text, index) => (
+                <div
+                  key={index}
+                  className="w-full sm:w-6/12 lg:w-4/12 sm:px-1 md:px-3 lg:px-4 relative z-10 xl:mt-[1px] table_data"
                 >
-                  Reverse engineer application code into detailed specs and
-                  diagrams.
-                </GradientCard>
-              </div>
-
-              <div className="w-full sm:w-6/12 lg:w-4/12 sm:px-1 md:px-3 lg:px-4 relative z-10 xl:mt-[1px] table_data">
-                <GradientCard
-                  index={1}
-                  className="h-full flex items-center justify-center bg-[#407BFF1A] box-2"
-                >
-                  Up-to-date wiki for maintenance and modernization
-                  requirements.
-                </GradientCard>
-              </div>
-
-              <div className="w-full sm:w-6/12 lg:w-4/12 sm:px-1 md:px-3 lg:px-4 relative z-10 xl:mt-[1px] table_data">
-                <GradientCard
-                  index={2}
-                  className="h-full flex items-center justify-center bg-[#407BFF1A] box-3"
-                >
-                  Generate modern application with confidence of complete
-                  coverage.
-                </GradientCard>
-              </div>
+                  <GradientCard
+                    index={index}
+                    className="h-full flex items-center justify-center bg-[#407BFF1A]"
+                  >
+                    {text}
+                  </GradientCard>
+                </div>
+              ))}
             </div>
           </div>
         </div>

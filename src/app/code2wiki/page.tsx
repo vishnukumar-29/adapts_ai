@@ -5,7 +5,7 @@ import BackToTop from "@/components/common/BackToTop";
 import Footer from "@/components/common/Footer";
 import Navbar from "@/components/common/Navbar";
 import Faq from "@/components/Faq";
-import Video from "@/components/bootstrapper/WikiVideo";
+import Video from "@/components/WikiVideo";
 
 export default function Home() {
   return (

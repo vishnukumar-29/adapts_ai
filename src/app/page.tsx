@@ -14,12 +14,13 @@ export default function Home() {
         <Navbar />
         <Hero />
       </div>
+
       <Teams />
       <TransformingSecure />
       <FastTrack />
-       <Faq /> 
+      <Faq />
       <Footer />
-      <BackToTop /> 
+      <BackToTop />
     </div>
   );
 }
