@@ -10,12 +10,14 @@ import "react-toastify/dist/ReactToastify.css";
 
 interface FormDataType {
   firstname: string;
+  lastname: string;
   company: string;
   email: string;
 }
 
 interface ErrorsType {
   firstname: string;
+  lastname: string;
   company: string;
   email: string;
 }
@@ -23,12 +25,14 @@ interface ErrorsType {
 const ContactUs: React.FC = () => {
   const [formData, setFormData] = useState<FormDataType>({
     firstname: "",
+    lastname: "",
     company: "",
     email: "",
   });
 
   const [errors, setErrors] = useState<ErrorsType>({
     firstname: "",
+    lastname: "",
     company: "",
     email: "",
   });
@@ -40,7 +44,9 @@ const ContactUs: React.FC = () => {
 
     if (!value.trim()) {
       errorMsg = "This field is required.";
-    } else if (name === "email") {
+    }
+
+    if (name === "email") {
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
         errorMsg = "Enter a valid email address.";
       } else if (!isCompanyEmail(value)) {
@@ -52,6 +58,7 @@ const ContactUs: React.FC = () => {
     return errorMsg;
   };
 
+
   const handleChange: React.ChangeEventHandler<HTMLInputElement> = (e) => {
     const { name, value } = e.target;
     setFormData((prev) => ({ ...prev, [name]: value }));
@@ -62,7 +69,13 @@ const ContactUs: React.FC = () => {
    e.preventDefault();
    setLoading(true);
 
-   let newErrors: ErrorsType = { firstname: "", company: "", email: "" };
+   let newErrors: ErrorsType = {
+     firstname: "",
+     lastname: "", // Added lastname
+     company: "",
+     email: "",
+   };
+
    let hasError = false;
 
    Object.keys(formData).forEach((key) => {
@@ -78,7 +91,7 @@ const ContactUs: React.FC = () => {
 
    if (hasError) {
      setLoading(false);
-     toast.dismiss(); // Remove any existing toasts
+     toast.dismiss();
      toast.error("Please fix the errors before submitting.", {
        position: "top-right",
        autoClose: 3000,
@@ -100,23 +113,23 @@ const ContactUs: React.FC = () => {
        autoClose: 3000,
      });
 
-     setFormData({ firstname: "", company: "", email: "" });
+     setFormData({ firstname: "", lastname: "", company: "", email: "" });
 
-     const calendlyBaseURL =
-       "https://calendly.com/d/cqyy-6np-g8s/introduction-to-adaptsai";
-     const urlParams = new URLSearchParams({
-       name: formData.firstname,
-       email: formData.email,
-       company: formData.company,
-       month: new Date().toISOString().slice(0, 7),
-       date: new Date().toISOString().slice(0, 10),
-     });
+    const calendlyBaseURL =
+      "https://calendly.com/d/cqyy-6np-g8s/introduction-to-adaptsai";
+    const urlParams = new URLSearchParams({
+      name: `${formData.firstname} ${formData.lastname}`, // ✅ Last name added
+      email: formData.email,
+      company: formData.company,
+      month: new Date().toISOString().slice(0, 7),
+      date: new Date().toISOString().slice(0, 10),
+    });
 
-     const calendlyURL = `${calendlyBaseURL}?${urlParams.toString()}`;
+    const calendlyURL = `${calendlyBaseURL}?${urlParams.toString()}`;
+    window.open(calendlyURL, "_blank");
 
-     window.open(calendlyURL, "_blank");
    } catch (error) {
-     toast.dismiss(); 
+     toast.dismiss();
      toast.error("Something went wrong. Please try again.", {
        position: "top-right",
        autoClose: 3000,
@@ -125,7 +138,6 @@ const ContactUs: React.FC = () => {
      setLoading(false);
    }
  };
-
 
   return (
     <div className="container pt-20 md:pt-28 lg:pt-0 max-w-[1164px] xl:px-3 mx-auto">
@@ -149,9 +161,10 @@ const ContactUs: React.FC = () => {
           <div className="bg-off-white-100 border border-off-white-200 border-solid backdrop-blur-sm rounded-xl p-[21px_24px_20px_24px] w-full custom-lg:max-w-[460px] relative">
             <div className="absolute bg-ellipse rounded-full size-[140px] md:size-[199px] opacity-70 blur-[90px] bottom-[69px] right-[75px] pointer-events-none"></div>
             <form onSubmit={handleSubmit} className="flex flex-col gap-5">
+              {/* First Name */}
               <div className="flex flex-col gap-2 relative">
                 <label className="text-white text-base !leading-140 font-Inter font-normal">
-                  Name <span className="text-red">*</span>
+                  First Name <span className="text-red">*</span>
                 </label>
                 <input
                   autoComplete="off"
@@ -167,9 +180,31 @@ const ContactUs: React.FC = () => {
                   </p>
                 )}
               </div>
+
+              {/* Last Name */}
               <div className="flex flex-col gap-2 relative">
                 <label className="text-white text-base !leading-140 font-Inter font-normal">
-                  Company name <span className="text-red">*</span>
+                  Last Name <span className="text-red">*</span>
+                </label>
+                <input
+                  autoComplete="off"
+                  className="bg-transparent outline-none border-white border border-solid rounded p-[7px] text-white lg:text-base text-sm font-normal"
+                  type="text"
+                  name="lastname"
+                  value={formData.lastname}
+                  onChange={handleChange}
+                />
+                {errors.lastname && (
+                  <p className="text-red absolute -bottom-5 text-xs">
+                    {errors.lastname}
+                  </p>
+                )}
+              </div>
+
+              {/* Company Name */}
+              <div className="flex flex-col gap-2 relative">
+                <label className="text-white text-base !leading-140 font-Inter font-normal">
+                  Company Name <span className="text-red">*</span>
                 </label>
                 <input
                   autoComplete="off"
@@ -185,6 +220,8 @@ const ContactUs: React.FC = () => {
                   </p>
                 )}
               </div>
+
+              {/* Email */}
               <div className="flex flex-col gap-2 relative">
                 <label className="text-white text-base !leading-140 font-Inter font-normal">
                   Email <span className="text-red">*</span>
@@ -203,6 +240,8 @@ const ContactUs: React.FC = () => {
                   </p>
                 )}
               </div>
+
+              {/* Submit Button */}
               <Cta
                 type="submit"
                 className="!mt-3 min-w-[120px] h-12 relative flex items-center justify-center"
