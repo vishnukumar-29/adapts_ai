@@ -6,7 +6,6 @@ export const TWITTER_PATH_LINK = "https://x.com/adaptsai";
 export const SOFTWARE_PATH_LINK = "/";
 export const MODERNIZATION_PATH_LINK = "/modernize";
 export const MAINTENANCE_PATH_LINK = "/";
-export const DRIVING_PATH_LINK = "/";
 export const BOOTSTRAPPER_PATH_LINK = "/code2wiki";
 
 export const ENTERPRISE_PATH_LINK = "/enterprise";

@@ -7,7 +7,6 @@ import {
   SOFTWARE_PATH_LINK,
   MODERNIZATION_PATH_LINK,
   MAINTENANCE_PATH_LINK,
-  DRIVING_PATH_LINK,
   ENTERPRISE_PATH_LINK,
   PRICING_PATH_LINK,
   ABOUT_PATH_LINK,
@@ -144,7 +143,6 @@ export const FOOTER_LINKS_LIST = [
     linkList: [
       { subtitle: "Code to Wiki", links: BOOTSTRAPPER_PATH_LINK },
       { subtitle: "App Modernization", links: MODERNIZATION_PATH_LINK },
-      { subtitle: "Driving Quality", links: DRIVING_PATH_LINK },
     ],
   },
   {
