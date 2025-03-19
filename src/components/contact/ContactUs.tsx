@@ -6,53 +6,51 @@ import Paragraph from "../common/Paragraph";
 import Cta from "../common/Cta";
 import { isCompanyEmail } from "company-email-validator";
 
-
 interface FormDataType {
-  name: string;
-  companyName: string;
+  firstname: string;
+  company: string;
   email: string;
 }
 
 interface ErrorsType {
-  name: string;
-  companyName: string;
+  firstname: string;
+  company: string;
   email: string;
 }
 
 const ContactUs: React.FC = () => {
   const [formData, setFormData] = useState<FormDataType>({
-    name: "",
-    companyName: "",
+    firstname: "",
+    company: "",
     email: "",
   });
 
   const [errors, setErrors] = useState<ErrorsType>({
-    name: "",
-    companyName: "",
+    firstname: "",
+    company: "",
     email: "",
   });
 
- 
-const validateField = (name: keyof FormDataType, value: string) => {
-  let errorMsg = "";
+  const validateField = (name: keyof FormDataType, value: string) => {
+    let errorMsg = "";
 
-  if (!value.trim()) {
-    errorMsg = "This field is required.";
-  } else if (name === "email") {
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
-      errorMsg = "Enter a valid email address.";
-    } else {
-      console.log("Validating email with company-email-validator:", value);
-      console.log("Is business email?", isCompanyEmail(value));
-      if (!isCompanyEmail(value)) {
-        errorMsg = "Please enter a business email address.";
+    if (!value.trim()) {
+      errorMsg = "This field is required.";
+    } else if (name === "email") {
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+        errorMsg = "Enter a valid email address.";
+      } else {
+        console.log("Validating email with company-email-validator:", value);
+        console.log("Is business email?", isCompanyEmail(value));
+        if (!isCompanyEmail(value)) {
+          errorMsg = "Please enter a business email address.";
+        }
       }
     }
-  }
 
-  setErrors((prev) => ({ ...prev, [name]: errorMsg }));
-  return errorMsg;
-};
+    setErrors((prev) => ({ ...prev, [name]: errorMsg }));
+    return errorMsg;
+  };
 
   const handleChange: React.ChangeEventHandler<HTMLInputElement> = (e) => {
     const { name, value } = e.target;
@@ -60,10 +58,10 @@ const validateField = (name: keyof FormDataType, value: string) => {
     validateField(name as keyof FormDataType, value);
   };
 
-  const handleSubmit: React.FormEventHandler<HTMLFormElement> = (e) => {
+  const handleSubmit: React.FormEventHandler<HTMLFormElement> = async (e) => {
     e.preventDefault();
 
-    let newErrors: ErrorsType = { name: "", companyName: "", email: "" };
+    let newErrors: ErrorsType = { firstname: "", company: "", email: "" };
     let hasError = false;
 
     Object.keys(formData).forEach((key) => {
@@ -80,12 +78,22 @@ const validateField = (name: keyof FormDataType, value: string) => {
     if (hasError) return;
 
     console.log("Form Submitted Successfully", formData);
-
-    setFormData({
-      name: "",
-      companyName: "",
-      email: "",
-    });
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData),
+      });
+      const data = await res.json();
+      setFormData({
+        firstname: "",
+        company: "",
+        email: "",
+      });
+      alert(data.message);
+    } catch (error) {
+      alert(error);
+    }
   };
 
   return (
@@ -117,13 +125,13 @@ const validateField = (name: keyof FormDataType, value: string) => {
                   autoComplete="off"
                   className="bg-transparent outline-none border-white border border-solid rounded p-[7px] text-white lg:text-base text-sm font-normal"
                   type="text"
-                  name="name"
-                  value={formData.name}
+                  name="firstname"
+                  value={formData.firstname}
                   onChange={handleChange}
                 />
-                {errors.name && (
+                {errors.firstname && (
                   <p className="text-red absolute -bottom-5 text-xs">
-                    {errors.name}
+                    {errors.firstname}
                   </p>
                 )}
               </div>
@@ -135,13 +143,13 @@ const validateField = (name: keyof FormDataType, value: string) => {
                   autoComplete="off"
                   className="bg-transparent outline-none border-white border border-solid rounded p-[7px] text-white lg:text-base text-sm font-normal"
                   type="text"
-                  name="companyName"
-                  value={formData.companyName}
+                  name="company"
+                  value={formData.company}
                   onChange={handleChange}
                 />
-                {errors.companyName && (
+                {errors.company && (
                   <p className="text-red absolute -bottom-5 text-xs">
-                    {errors.companyName}
+                    {errors.company}
                   </p>
                 )}
               </div>

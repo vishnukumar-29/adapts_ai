@@ -38,7 +38,7 @@ const ModalVideo = ({
           initial={{ opacity: 0, scale: 0.8 }}
           animate={{ opacity: 1, scale: 1 }}
           exit={{ opacity: 0, scale: 0.8 }}
-          transition={{ duration: 0.3, ease: "easeOut" }}
+          transition={{ duration: 0.4, ease: "easeOut" }}
           className="bg-main-linear rounded-xl p-4 sm:p-5 md:p-7 w-full max-[800px]:max-w-[93%] max-lg:max-w-[94%] max-xl:max-w-[79%] max-w-[55%] relative"
           onClick={(e: { stopPropagation: () => any; }) => e.stopPropagation()}
         >
