@@ -39,7 +39,7 @@ const ModalVideo = ({
         >
           <button
             onClick={onClose}
-            className="absolute -top-[3px] sm:top-[6px] right-[5px] md:right-[10px] text-black text-xl"
+            className="absolute -top-[2px] sm:top-[6px] right-[3px] md:right-[10px] text-black text-xl"
           >
             ✖
           </button>
