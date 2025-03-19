@@ -69,9 +69,9 @@ export default {
         center: true,
       },
       fontFamily: {
-        Poppins: ["Poppins", "sans-serif"],
-        Inter: ["Inter", "serif"],
-        Montserrat: ["Montserrat", "sans-serif"],
+        poppins: ["Poppins", "sans-serif"],
+        montserrat: ["Montserrat", "sans-serif"],
+        inter: ["Inter", "sans-serif"],
       },
       backgroundImage: {
         "price-rated": "linear-gradient(180deg, #0D0D0D 0%, #030403 100%)",
@@ -115,7 +115,7 @@ export default {
           "4px 0px 4px 0px #FFFFFF40 inset, -4px 0px 4px 0px #FFFFFF40 inset",
         tab: "0px 4px 58.7px 0px #00DDFF26",
         "menu-items": "0px 2px 38.7px 0px #00DDFF26",
-        "wiki-video": "0px 4px 58.7px 0px #00DDFF26"
+        "wiki-video": "0px 4px 58.7px 0px #00DDFF26",
       },
       backgroundSize: {
         full: "100% 100%",

@@ -34,12 +34,12 @@ const ModalVideo = ({
         onClick={onClose}
       >
         <div
-          className="bg-white rounded-xl p-4 sm:p-5 md:p-7 w-full max-[800px]:max-w-[93%] max-w-3xl relative"
+          className="bg-main-linear rounded-xl p-4 sm:p-5 md:p-7 w-full max-[800px]:max-w-[93%] max-lg:max-w-[94%] max-xl:max-w-[79%] max-w-[55%] relative"
           onClick={(e) => e.stopPropagation()}
         >
           <button
             onClick={onClose}
-            className="absolute -top-[2px] sm:top-[6px] right-[3px] md:right-[10px] text-black text-xl"
+            className="absolute -top-[2px] sm:top-[6px] right-[3px] md:right-[10px] text-white text-xl"
           >
             ✖
           </button>

@@ -39,4 +39,3 @@ const HeadingBox: React.FC<HeadingBoxProps> = ({
 };
 
 export default HeadingBox;
-
