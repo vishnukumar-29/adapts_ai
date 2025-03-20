@@ -221,7 +221,6 @@ const ContactUs: React.FC = () => {
                 )}
               </div>
 
-              {/* Email */}
               <div className="flex flex-col gap-2 relative">
                 <label className="text-white text-base !leading-140 font-Inter font-normal">
                   Email <span className="text-red">*</span>
@@ -241,7 +240,6 @@ const ContactUs: React.FC = () => {
                 )}
               </div>
 
-              {/* Submit Button */}
               <Cta
                 type="submit"
                 className="!mt-3 min-w-[120px] h-12 relative flex items-center justify-center"
