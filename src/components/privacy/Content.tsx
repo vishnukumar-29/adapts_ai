@@ -31,7 +31,11 @@ const Content = () => {
       <ul className="mt-6">
         <li className="list-disc font-normal sm:text-base text-sm !leading-normal font-Poppins ml-4 text-light-white">
           Visit our website at 
-          <Link className="text-off-blue-text" target="blank" href="https://adapts.ai/">
+          <Link
+            className="text-off-blue-text"
+            target="blank"
+            href="https://adapts.ai/"
+          >
             adapts.ai,
           </Link>{" "}
           or any website of ours that links to this privacy notice
@@ -46,42 +50,63 @@ const Content = () => {
         understand your privacy rights and choices. If you do not agree with our
         policies and practices, please do not use our Services. If you still
         have any questions or concerns, please contact us at{" "}
-        <Link href="mailto:inquiries@adapts.ai" className="text-off-blue-text">inquiries@adapts.ai</Link>.
+        <Link href="mailto:inquiries@adapts.ai" className="text-off-blue-text">
+          inquiries@adapts.ai
+        </Link>
+        .
       </p>
       <div className="">
-        <h3 className="font-bold mt-10 max-w-[626px] text-2xl text-white !leading-121 font-Montserrat">
+        <h3 className="font-bold mt-10 max-w-[626px] text-2xl text-white !leading-121 font-montserrat">
           Summary of key points
         </h3>
         <p className="sm:text-base text-sm font-normal max-w-[626px] !leading-normal my-4 font-Poppins text-light-white">
           This summary provides key points from our privacy notice, but you can
           find out more details about any of these topics by clicking the link
-          following each key point or by using our <Link target="blank" className="text-off-blue-text" href="https://adapts.ai/privacy-policy#toc">table of contents</Link>  below to
-          find the section you are looking for.
+          following each key point or by using our 
+          <Link
+            target="blank"
+            className="text-off-blue-text"
+            href="https://adapts.ai/privacy-policy#toc"
+          >
+            table of contents
+          </Link>{" "}
+           below to find the section you are looking for.
         </p>
         <ul className="flex flex-col gap-4">
-          {PRIVACY_SUMMARY_POINTS_LIST.map((data:PrivacySummaryPoint, index) => (
-            <li
-              key={index}
-              className="font-Poppins ml-6 list-disc font-semibold !leading-normal sm:text-base text-sm text-light-white"
-            >
-              {data.question}{" "}
-              {index === 6 && (
-                <span className="font-normal">{data.firstText}</span>
-              )}{" "}
-            { index === 6 && data.link && (
-                <Link href={data.link}
-                  target="blank" className="!text-off-blue-text cursor-pointer font-normal">
-    submitting a data subject access request,
-  </Link>
-)}
-              <span className="font-normal">{data.answer}</span>{" "}
-             {data.link && (
-  <Link target="blank" href={data.link} className={`text-off-blue-text ${index === 6 ? "hidden" : ""}`}>
-    {data.blueText}
-  </Link>
-)}
-            </li>
-          ))}
+          {PRIVACY_SUMMARY_POINTS_LIST.map(
+            (data: PrivacySummaryPoint, index) => (
+              <li
+                key={index}
+                className="font-Poppins ml-6 list-disc font-semibold !leading-normal sm:text-base text-sm text-light-white"
+              >
+                {data.question}{" "}
+                {index === 6 && (
+                  <span className="font-normal">{data.firstText}</span>
+                )}{" "}
+                {index === 6 && data.link && (
+                  <Link
+                    href={data.link}
+                    target="blank"
+                    className="!text-off-blue-text cursor-pointer font-normal"
+                  >
+                    submitting a data subject access request,
+                  </Link>
+                )}
+                <span className="font-normal">{data.answer}</span>{" "}
+                {data.link && (
+                  <Link
+                    target="blank"
+                    href={data.link}
+                    className={`text-off-blue-text ${
+                      index === 6 ? "hidden" : ""
+                    }`}
+                  >
+                    {data.blueText}
+                  </Link>
+                )}
+              </li>
+            )
+          )}
         </ul>
       </div>
       <p className="text-base font-Poppins mt-8 text-light-white !leading-121">
@@ -89,10 +114,10 @@ const Content = () => {
         Review the privacy notice in full.
       </p>
       <div id="information" className="pt-10">
-        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-montserrat">
           1. What Information do we collet?
         </h3>
-        <p className="font-bold text-lg sm:text-xl mt-4 sm:mt-8 text-white !leading-121 font-Montserrat">
+        <p className="font-bold text-lg sm:text-xl mt-4 sm:mt-8 text-white !leading-121 font-montserrat">
           Personal information you disclose to us
         </p>
         <p className="sm:text-base text-sm pt-4 font-Poppins font-normal text-light-white">
@@ -116,7 +141,7 @@ const Content = () => {
             </li>
           ))}
         </ul>
-        <p className="font-bold text-xl mb-2.5 text-white !leading-121 font-Montserrat">
+        <p className="font-bold text-xl mb-2.5 text-white !leading-121 font-montserrat">
           Sensitive Information
         </p>
         <p className="sm:text-base text-sm !leading-normal text-light-white font-Poppins font-normal">
@@ -124,7 +149,7 @@ const Content = () => {
         </p>
       </div>
       <div id="process" className="pt-10">
-        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-montserrat">
           2. HOW DO WE PROCESS YOUR INFORMATION?
         </h3>
         <p className="sm:text-base text-sm pt-4 font-Poppins font-normal text-light-white">
@@ -150,7 +175,7 @@ const Content = () => {
         </ul>
       </div>
       <div id="legal" className="pt-10">
-        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-montserrat">
           3. WHAT LEGAL BASES DO WE RELY ON TO PROCESS YOUR PERSONAL
           INFORMATION?
         </h3>
@@ -175,7 +200,7 @@ const Content = () => {
         <ul className="pb-6">
           {PRIVACY_PERSONAL_DATA.map((data: string, index) => {
             const boldText = data.split(".")[0] + ".";
-            const remainingText = data.slice (boldText.length).trim();
+            const remainingText = data.slice(boldText.length).trim();
 
             return (
               <li
@@ -188,8 +213,8 @@ const Content = () => {
           })}
         </ul>
       </div>
-      <div  id="when" className="pt-10">
-        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+      <div id="when" className="pt-10">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-montserrat">
           4. WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?
         </h3>
 
@@ -219,7 +244,7 @@ const Content = () => {
         </ul>
       </div>
       <div id="transfer" className="pt-10">
-        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-montserrat">
           5. IS YOUR INFORMATION TRANSFERRED INTERNATIONALLY?
         </h3>
 
@@ -233,14 +258,18 @@ const Content = () => {
           information may be transferred to, stored, and processed by us in our
           facilities and by those third parties with whom we may share your
           personal information (see "
-          <Link target="blank" href="https://adapts.ai/privacy-policy#whoshare" className="text-off-blue-text font-normal">
+          <Link
+            target="blank"
+            href="https://adapts.ai/privacy-policy#whoshare"
+            className="text-off-blue-text font-normal"
+          >
             WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?
           </Link>
           " above), in the United States, and other countries.
         </p>
       </div>
       <div id="long" className="pt-10">
-        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-montserrat">
           6. HOW LONG DO WE KEEP YOUR INFORMATION?
         </h3>
 
@@ -267,7 +296,7 @@ const Content = () => {
         </p>
       </div>
       <div id="keep" className="pt-10">
-        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-montserrat">
           7. HOW DO WE KEEP YOUR INFORMATION SAFE?
         </h3>
 
@@ -292,7 +321,7 @@ const Content = () => {
         </p>
       </div>
       <div id="safe" className="pt-10">
-        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-montserrat">
           7. HOW DO WE KEEP YOUR INFORMATION SAFE?
         </h3>
 
@@ -317,7 +346,7 @@ const Content = () => {
         </p>
       </div>
       <div id="collect" className="pt-10">
-        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-montserrat">
           8. DO WE COLLECT INFORMATION FROM MINORS?
         </h3>
 
@@ -335,14 +364,17 @@ const Content = () => {
           measures to promptly delete such data from our records. If you become
           aware of any data we may have collected from children under age 18,
           please contact us at{" "}
-          <Link href="mailto:inquiries@adapts.ai" className="text-off-blue-text font-normal">
+          <Link
+            href="mailto:inquiries@adapts.ai"
+            className="text-off-blue-text font-normal"
+          >
             inquiries@adapts.ai
           </Link>
           .
         </p>
       </div>
       <div id="privacy-right" className="pt-10">
-        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-montserrat">
           9. WHAT ARE YOUR PRIVACY RIGHTS?
         </h3>
 
@@ -355,22 +387,31 @@ const Content = () => {
           processing your personal information, you also have the right to
           complain to your local data protection supervisory authority. You can
           find their contact details here:
-          <Link target="blank" href="https://ec.europa.eu/newsroom/article29/items/612080" className="text-off-blue-text font-normal">
-           &nbsp;  https://ec.europa.eu/justice/data-protection/bodies/authorities/index_en.htm
+          <Link
+            target="blank"
+            href="https://ec.europa.eu/newsroom/article29/items/612080"
+            className="text-off-blue-text font-normal"
+          >
+            &nbsp;
+            https://ec.europa.eu/justice/data-protection/bodies/authorities/index_en.htm
           </Link>
           .
         </p>
         <p className="sm:text-base text-sm pb-4 font-Poppins font-normal text-light-white">
           If you are located in Switzerland, the contact details for the data
           protection authorities are available here:
-          <Link target="blank" href="https://www.edoeb.admin.ch/en" className="text-off-blue-text font-normal">
-           &nbsp;  https://www.edoeb.admin.ch/edoeb/en/home.html
+          <Link
+            target="blank"
+            href="https://www.edoeb.admin.ch/en"
+            className="text-off-blue-text font-normal"
+          >
+            &nbsp; https://www.edoeb.admin.ch/edoeb/en/home.html
           </Link>
           .
         </p>
       </div>
       <div id="control" className="pt-10">
-        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-montserrat">
           10. CONTROLS FOR DO-NOT-TRACK FEATURES
         </h3>
 
@@ -388,7 +429,7 @@ const Content = () => {
         </p>
       </div>
       <div id="right" className="pt-10">
-        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-montserrat">
           11. DO UNITED STATES RESIDENTS HAVE SPECIFIC PRIVACY RIGHTS?
         </h3>
 
@@ -421,7 +462,7 @@ const Content = () => {
         </p>
       </div>
       <div id="update" className="pt-10">
-        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-montserrat">
           12. DO WE MAKE UPDATES TO THIS NOTICE?
         </h3>
 
@@ -440,7 +481,7 @@ const Content = () => {
         </p>
       </div>
       <div id="notice" className="pt-10">
-        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-montserrat">
           13. HOW CAN YOU CONTACT US ABOUT THIS NOTICE?
         </h3>
 
@@ -450,8 +491,12 @@ const Content = () => {
         </p>
         <p className="sm:text-base text-sm pb-4 font-Poppins font-normal pt-4 text-light-white">
           If you have questions or comments about this notice, you may email us
-          at <Link href="mailto:inquiries@adapts.ai" className="text-off-blue-text font-normal">
-             inquiries@adapts.ai
+          at{" "}
+          <Link
+            href="mailto:inquiries@adapts.ai"
+            className="text-off-blue-text font-normal"
+          >
+            inquiries@adapts.ai
           </Link>
           . or by post to:
         </p>
@@ -462,7 +507,7 @@ const Content = () => {
         </p>
       </div>
       <div id="review" className="pt-10">
-        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-Montserrat">
+        <h3 className="font-bold text-xl sm:text-2xl text-white !leading-121 font-montserrat">
           14. HOW CAN YOU REVIEW, UPDATE, OR DELETE THE DATA WE COLLECT FROM
           YOU?
         </h3>
@@ -471,8 +516,16 @@ const Content = () => {
           to request access to the personal information we collect from you,
           change that information, or delete it in some circumstances. To
           request to review, update, or delete your personal information, please
-          submit a request form by clicking 
-          <Link target="blank" href="https://app.termly.io/notify/0fb6ff4a-017b-40e4-bfc2-13ede10cf4c2" className="text-off-blue-text font-normal"> here.</Link>.
+          submit a request form by clicking
+          <Link
+            target="blank"
+            href="https://app.termly.io/notify/0fb6ff4a-017b-40e4-bfc2-13ede10cf4c2"
+            className="text-off-blue-text font-normal"
+          >
+            {" "}
+            here.
+          </Link>
+          .
         </p>
       </div>
     </div>

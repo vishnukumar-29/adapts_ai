@@ -115,7 +115,7 @@ const Hero = () => {
                 key={index}
                 className="border-2 relative z-30 px-1 max-w-[255px] flex-col w-full flex justify-center items-center min-h-[76px] border-off-sky-blue rounded-full bg-off-blue-500"
               >
-                <Paragraph className="!font-semibold max-md:!text-sm text-nowrap">
+                <Paragraph className="!font-semibold max-md:!text-sm text-nowrap !text-white">
                   {data.title}
                 </Paragraph>
                 <Paragraph className="text-nowrap max-md:!text-sm">

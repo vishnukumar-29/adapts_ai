@@ -33,7 +33,9 @@ const Footer = () => {
               solutions.
             </p>
 
-            <p className="mt-6 sm:mt-8 text-sm sm:text-base">Follow Us</p>
+            <p className="mt-6 sm:mt-8 text-sm sm:text-base font-medium font-montserrat">
+              Follow Us
+            </p>
 
             <div className="pt-2.5 flex gap-2.5 sm:gap-[15px] max-sm:flex max-sm:justify-center">
               {SOCIAL_MEDIA_LIST.map((obj, i) => (
@@ -59,25 +61,25 @@ const Footer = () => {
                 key={i}
                 className="flex flex-col max-sm:w-[37%] gap-2 sm:gap-3"
               >
-                <li className="montserrat text-white font-semibold text-sm sm:text-base mb-1">
+                <li className="font-montserrat text-white font-semibold text-sm sm:text-base mb-1">
                   {obj.title}
                 </li>
-                  {obj.linkList.map((data, index) => (
-                    <li key={index}>
-                      <Link
-                        className="text-sm md:text-base text-white/90 text-mercury text-nowrap hover:text-off-blue-100 font-normal !leading-150 duration-300"
-                        href={data.links || "#"}
-                        {...(data.links &&
-                          !data.links.startsWith("/") &&
-                          !data.links.startsWith("#") && {
-                            target: "_blank",
-                            rel: "noopener noreferrer",
-                          })}
-                      >
-                        {data.subtitle}
-                      </Link>
-                    </li>
-                  ))}
+                {obj.linkList.map((data, index) => (
+                  <li key={index}>
+                    <Link
+                      className="text-sm md:text-base text-white/90 text-mercury text-nowrap hover:text-off-blue-100 font-normal !leading-150 duration-300"
+                      href={data.links || "#"}
+                      {...(data.links &&
+                        !data.links.startsWith("/") &&
+                        !data.links.startsWith("#") && {
+                          target: "_blank",
+                          rel: "noopener noreferrer",
+                        })}
+                    >
+                      {data.subtitle}
+                    </Link>
+                  </li>
+                ))}
               </ul>
             ))}
           </div>

@@ -35,7 +35,7 @@ const Cta: React.FC<CtaProps> = ({
       onMouseMove={handleMouseMove}
       onMouseLeave={() => setPosition({ x: "0", y: "0" })}
       type={type}
-      className={`font-medium text-base leading-121 montserrat py-[15.53px] px-8 rounded-md transition-all duration-300 ease-linear relative text-alabaster overflow-hidden group-button bg-transparent group  
+      className={`font-medium text-base leading-121 font-montserrat py-[15.53px] px-8 rounded-md transition-all duration-300 ease-linear relative text-alabaster overflow-hidden group-button bg-transparent group  
       ${className} ${buttonVariants[variant]}`}>
       <span
         className={`inline-block  h-full w-full top-0 left-0 rounded-md absolute -z-10 bg-skyblue ${

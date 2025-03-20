@@ -118,7 +118,7 @@ const Hero: React.FC = () => {
                     key={index}
                     className="border-2 relative z-10 px-1 max-w-[255px] flex-col w-full flex justify-center items-center min-h-14 sm:min-h-[76px] border-off-sky-blue rounded-full bg-light-sky-blue"
                   >
-                    <Paragraph className="!font-semibold max-md:!text-sm text-nowrap">
+                    <Paragraph className="font-poppins-semibold max-md:!text-sm text-nowrap !text-white">
                       {data.title}
                     </Paragraph>
                     <Paragraph className="text-nowrap max-md:!text-sm">

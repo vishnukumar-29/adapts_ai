@@ -42,10 +42,10 @@ const MeetLeaders = () => {
                 height={151}
                 width={151}
               />
-              <p className="text-center text-alabaster mt-6 text-base md:text-lg font-bold !leading-150">
+              <p className="text-center text-alabaster mt-6 text-base md:text-lg font-bold font-montserrat !leading-150">
                 {leader.name}
               </p>
-              <p className="text-center text-alabaster text-base md:text-lg font-normal mb-3.5 !leading-150">
+              <p className="text-center text-alabaster text-base md:text-lg font-montserrat font-regular mb-3.5 !leading-150">
                 {leader.position}
               </p>
               <Link

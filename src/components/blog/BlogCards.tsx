@@ -59,7 +59,7 @@ const BlogCards: React.FC = () => {
             onClick={() =>
               setVisibleCount(isAllVisible ? 6 : BLOGS_CARDS_DATA_LIST.length)
             }
-            className="font-medium mt-8 text-base leading-121 montserrat py-[15.53px] px-8 rounded-md after:absolute after:top-0 after:left-[0px] after:w-[calc(100%_+_5px)] after:h-full after:bg-button-linear before:absolute before:top-0 before:left-0 before:w-full before:h-full before:bg-button-linear-revert after:-translate-x-full hover:after:translate-x-0 hover:before:translate-x-full after:transition-all after:duration-300 after:ease-linear before:transition-all before:duration-300 before:ease-linear after:!-z-10  before:!-z-10 border border-solid border-transparent transition-all duration-300 ease-linear relative text-alabaster overflow-hidden group-button"
+            className="font-medium mt-8 text-base leading-121 font-montserrat py-[15.53px] px-8 rounded-md after:absolute after:top-0 after:left-[0px] after:w-[calc(100%_+_5px)] after:h-full after:bg-button-linear before:absolute before:top-0 before:left-0 before:w-full before:h-full before:bg-button-linear-revert after:-translate-x-full hover:after:translate-x-0 hover:before:translate-x-full after:transition-all after:duration-300 after:ease-linear before:transition-all before:duration-300 before:ease-linear after:!-z-10  before:!-z-10 border border-solid border-transparent transition-all duration-300 ease-linear relative text-alabaster overflow-hidden group-button"
           >
             {isAllVisible ? "View Less" : "View More"}
           </button>

@@ -33,10 +33,10 @@ const TermsContent = () => {
         <p className="font-Poppins font-normal text-lg !leading-normal text-white sm:text-xl">
           Last updated: <span className="text-light-white">June 06, 2024</span>{" "}
         </p>
-        <p className="!leading-140 font-semibold sm:text-xl text-lg font-Montserrat text-white my-4">
+        <p className="!leading-140 font-semibold sm:text-xl text-lg font-montserrat text-white my-4">
           Website Terms of Use V1
         </p>
-        <Paragraph className="!font-Montserrat !text-light-white pb-5 mb:pb-8 lg:pb-11">
+        <Paragraph className="!font-montserrat !text-light-white pb-5 mb:pb-8 lg:pb-11">
           The website located at www.adapts.ai (the “Site”) is a copyrighted
           work belonging to VerifyAI Inc (“Company”, “us”, “our”, and “we”).
           Certain features of the Site may be subject to additional guidelines,
@@ -79,11 +79,11 @@ const TermsContent = () => {
           JURY TRIAL. 
         </Paragraph>
         <div className="md:my-8 my-10">
-          <p className="sm:text-2xl  text-xl font-bold font-Montserrat !leading-140 text-white pb-4 md:pb-8">
+          <p className="sm:text-2xl  text-xl font-bold font-montserrat !leading-140 text-white pb-4 md:pb-8">
             Accounts{" "}
           </p>
           <div className="">
-            <p className="!leading-140 font-semibold pb-4 sm:text-xl text-lg font-Montserrat text-white ">
+            <p className="!leading-140 font-semibold pb-4 sm:text-xl text-lg font-montserrat text-white ">
               Account Creation
             </p>
             <Paragraph className="font-Poppins">
@@ -99,7 +99,7 @@ const TermsContent = () => {
             </Paragraph>
           </div>
           <div className="md:pt-6 pt-4">
-            <p className="!leading-140 font-semibold pb-4 sm:text-xl text-lg font-Montserrat text-white ">
+            <p className="!leading-140 font-semibold pb-4 sm:text-xl text-lg font-montserrat text-white ">
               Account Responsibilities
             </p>
             <Paragraph className="font-Poppins">
@@ -114,12 +114,12 @@ const TermsContent = () => {
           </div>
         </div>
         <div>
-          <p className="sm:text-2xl text-xl font-bold font-Montserrat !leading-140 text-white pb-4 md:pb-8">
+          <p className="sm:text-2xl text-xl font-bold font-montserrat !leading-140 text-white pb-4 md:pb-8">
             Access to the Site  {" "}
           </p>
           {TERMS_OF_USE_LIST.map((data, index) => (
             <div key={index} className="">
-              <p className="!leading-140 font-semibold md:pb-4 pb-2 md:pt-6 pt-4 sm:text-xl text-lg font-Montserrat text-white ">
+              <p className="!leading-140 font-semibold md:pb-4 pb-2 md:pt-6 pt-4 sm:text-xl text-lg font-montserrat text-white ">
                 {data.title}
               </p>
               <Paragraph className="font-Poppins !text-light-white">
@@ -129,12 +129,12 @@ const TermsContent = () => {
           ))}
         </div>
         <div className="my-10">
-          <p className="sm:text-2xl text-xl font-bold font-Montserrat !leading-140 text-white pb-4 md:pb-8">
+          <p className="sm:text-2xl text-xl font-bold font-montserrat !leading-140 text-white pb-4 md:pb-8">
             User Content
           </p>
           {TERMS_OF_USER_DATA_LIST.map((data, index) => (
             <div key={index}>
-              <p className="!leading-140 font-semibold md:pb-4 pb-2 md:pt-6 pt-4 sm:text-xl text-lg font-Montserrat text-white ">
+              <p className="!leading-140 font-semibold md:pb-4 pb-2 md:pt-6 pt-4 sm:text-xl text-lg font-montserrat text-white ">
                 {data.title}
               </p>
               <Paragraph className="font-Poppins !text-light-white">
@@ -150,12 +150,12 @@ const TermsContent = () => {
           ))}
         </div>
         <div>
-          <p className="sm:text-2xl text-xl font-bold font-Montserrat !leading-140 text-white pb-4 md:pb-8">
+          <p className="sm:text-2xl text-xl font-bold font-montserrat !leading-140 text-white pb-4 md:pb-8">
             Third-Party Links & Ads; Other Users
           </p>
           {TERMS_OF_USE_THIRD_PARTY_LIST.map((data, index) => (
             <div key={index} className="">
-              <p className="!leading-140 font-semibold md:pb-4 pb-2 md:pt-6 pt-4 sm:text-xl text-lg font-Montserrat text-white ">
+              <p className="!leading-140 font-semibold md:pb-4 pb-2 md:pt-6 pt-4 sm:text-xl text-lg font-montserrat text-white ">
                 {data.title}
               </p>
               <Paragraph className="font-Poppins !text-light-white">
@@ -170,7 +170,7 @@ const TermsContent = () => {
           ALLOW LIMITATIONS ON HOW LONG AN IMPLIED WARRANTY LASTS, SO THE ABOVE
           LIMITATION MAY NOT APPLY TO YOU.{" "}
         </Paragraph>
-        <p className="!leading-140 font-semibold sm:text-xl text-lg font-Montserrat text-white ">
+        <p className="!leading-140 font-semibold sm:text-xl text-lg font-montserrat text-white ">
           Limitation on Liability
         </p>
         <Paragraph className="font-Poppins !text-light-white">
@@ -199,7 +199,7 @@ const TermsContent = () => {
           LIABILITY FOR INCIDENTAL OR CONSEQUENTIAL DAMAGES, SO THE ABOVE
           LIMITATION OR EXCLUSION MAY NOT APPLY TO YOU.{" "}
         </Paragraph>
-        <p className="!leading-140 font-semibold sm:text-xl text-lg font-Montserrat text-white">
+        <p className="!leading-140 font-semibold sm:text-xl text-lg font-montserrat text-white">
           Term and Termination.{" "}
         </p>
         <Paragraph className="font-Poppins !text-light-white">
@@ -218,7 +218,7 @@ const TermsContent = () => {
           the following provisions of these Terms will remain in effect:
           Sections 2.2 through 2.6, Section 3 and Sections 4 through 10.{" "}
         </Paragraph>
-        <p className="!leading-140 pt-5 font-semibold sm:text-xl text-lg font-Montserrat text-white ">
+        <p className="!leading-140 pt-5 font-semibold sm:text-xl text-lg font-montserrat text-white ">
           {" "}
           Copyright Policy{" "}
         </p>
@@ -267,12 +267,12 @@ const TermsContent = () => {
           Email: _________
         </Paragraph>
         <div className="md:my-10 my-8">
-          <p className="sm:text-2xl text-xl font-bold font-Montserrat !leading-140 text-white pb-4 md:pb-8">
+          <p className="sm:text-2xl text-xl font-bold font-montserrat !leading-140 text-white pb-4 md:pb-8">
             General{" "}
           </p>
           {TERMS_OF_USE_GENERAL_DATA_LIST.map((data, index) => (
             <div key={index} className="">
-              <p className="!leading-140 font-semibold md:pb-4 pb-2 md:pt-6 pt-4 sm:text-xl text-lg font-Montserrat text-white ">
+              <p className="!leading-140 font-semibold md:pb-4 pb-2 md:pt-6 pt-4 sm:text-xl text-lg font-montserrat text-white ">
                 {data.title}
               </p>
               <Paragraph className="font-Poppins !text-light-white">
@@ -290,7 +290,7 @@ const TermsContent = () => {
             </div>
           ))}
         </div>
-        <p className="!leading-140 font-semibold md:pb-4 pb-2 md:pt-6 pt-4 sm:text-xl text-lg font-Montserrat text-white ">
+        <p className="!leading-140 font-semibold md:pb-4 pb-2 md:pt-6 pt-4 sm:text-xl text-lg font-montserrat text-white ">
           Contact Information:{" "}
         </p>
         <Paragraph className="font-Poppins !text-light-white">

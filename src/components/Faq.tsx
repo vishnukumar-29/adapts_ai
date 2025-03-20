@@ -44,7 +44,7 @@ const Faq: React.FC<HeadingProps> = ({ className = "" }) => {
                       : "rounded-lg"
                   }`}
                 >
-                  <span className="montserrat !font-medium text-sm max-sm:pe-6 !leading-150 sm:text-base md:text-lg mb-0 text-alabaster text-start max-w-[93%]">
+                  <span className="font-medium font-montserrat text-sm max-sm:pe-6 !leading-150 sm:text-base md:text-lg mb-0 text-alabaster text-start max-w-[93%]">
                     {item.question}
                   </span>
                   <Icons icon={openIndex === index ? "minus" : "plus"} />

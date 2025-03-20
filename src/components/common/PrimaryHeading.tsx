@@ -11,7 +11,7 @@ const PrimaryHeading: React.FC<PrimaryHeadingProps> = ({
 }) => {
   return (
     <h1
-      className={`text-white montserrat font-medium text-custom-2xl md:text-custom-xl text-center leading-121 ${className}`}
+      className={`text-white font-montserrat font-medium text-custom-2xl md:text-custom-xl text-center leading-121 ${className}`}
     >
       {children}
     </h1>
