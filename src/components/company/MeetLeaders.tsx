@@ -62,7 +62,7 @@ const MeetLeaders = () => {
           ))}
         </div>
         <Heading className="mb-7 md:mb-10 text-alabaster">
-          Let’s build AdaptsAI <br /> <span>together!</span>
+          Let’s build AdaptsAI  <span>together!</span>
         </Heading>
         <a
           href="https://www.linkedin.com/company/adaptsai/jobs/"

@@ -36,18 +36,20 @@ const BlogCards: React.FC = () => {
                   {data.title}
                 </p>
                 <div className="flex lg:mr-auto items-center gap-3">
-                  <Image
+                  {/* <Image
                     className="w-[47px] h-[47px] rounded-full"
                     width={47}
                     height={47}
                     alt={data.authorName}
                     src={data.authorImg}
-                  />
+                  /> */}
                   <div>
-                    <Paragraph className="font-semibold">
+                    <Paragraph className="font-semibold !text-sm">
                       {data.authorName}
                     </Paragraph>
-                    <Paragraph className="mt-0.5">{data.date} </Paragraph>
+                    <Paragraph className="mt-0.5 !text-sm">
+                      {data.date}{" "}
+                    </Paragraph>
                   </div>
                 </div>
               </div>

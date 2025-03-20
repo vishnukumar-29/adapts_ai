@@ -21,7 +21,7 @@ const Footer = () => {
             <Link href="/" className="max-sm:flex max-sm:justify-center">
               <Image
                 className=""
-                src={"/assets/images/png/logo.png"}
+                  src="/assets/images/svg/page-logo.svg"
                 alt="footer-logo"
                 height={42}
                 width={228}

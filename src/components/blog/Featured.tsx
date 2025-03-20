@@ -32,16 +32,20 @@ const Featured = () => {
               and error-free.
             </Paragraph>
             <div className="flex md:justify-start justify-center items-center gap-3">
-              <Image
+              {/* <Image
                 src="/assets/images/blog/webp/vivek-sheel.webp"
                 alt="vivek-sheel"
                 width={51}
                 height={51}
                 className="rounded-full size-[51px]"
-              />
+              /> */}
               <div>
-                <Paragraph className="font-semibold">Vivek Sheel</Paragraph>
-                <Paragraph className="mt-0.5">September 20, 2024 </Paragraph>
+                <Paragraph className="font-semibold !text-sm">
+                  Vivek Sheel
+                </Paragraph>
+                <Paragraph className="mt-0.5 !text-sm">
+                  September 20, 2024{" "}
+                </Paragraph>
               </div>
             </div>
           </div>

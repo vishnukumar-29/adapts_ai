@@ -22,7 +22,7 @@ const Newsletter = () => {
       <div className='px-5 relative'>
             <div className="absolute bg-ellipse rounded-full size-[140px] md:size-[199px] opacity-70 blur-[110px] left-0 bottom-0 pointer-events-none"></div>
            <Heading className="lg:mt-[140px] mt-20 lg:mb-[42px] mb-6 text-alabaster">
-        Signup for AdaptsAI  <br /> <span>Newsletter</span>{" "}
+        Signup for AdaptsAI   <span>Newsletter</span>{" "}
       </Heading>
         <form
             onSubmit={handleSubmit}
