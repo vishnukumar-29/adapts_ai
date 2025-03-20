@@ -158,13 +158,17 @@ const ContactUs: React.FC = () => {
         <div className="custom-lg:w-6/12 sm:w-8/12 w-full flex justify-center max-custom-lg:pt-7 custom-lg:justify-end">
           <div className="bg-off-white-100 border border-off-white-200 border-solid backdrop-blur-sm rounded-xl p-[21px_24px_20px_24px] w-full custom-lg:max-w-[460px] relative">
             <div className="absolute bg-ellipse rounded-full size-[140px] md:size-[199px] opacity-70 blur-[90px] bottom-[69px] right-[75px] pointer-events-none"></div>
-            <form onSubmit={handleSubmit} className="flex flex-col gap-5">
+            <form
+              autoComplete="off"
+              onSubmit={handleSubmit}
+              className="flex flex-col gap-5"
+            >
               <div className="flex flex-col gap-2 relative">
                 <label className="text-white text-base !leading-140 font-Inter font-normal">
                   First Name <span className="text-red">*</span>
                 </label>
                 <input
-                  autoComplete="off"
+                  autoComplete="new-password"
                   className="bg-transparent outline-none border-white border border-solid rounded p-[7px] text-white lg:text-base text-sm font-normal"
                   type="text"
                   name="firstname"
@@ -183,7 +187,7 @@ const ContactUs: React.FC = () => {
                   Last Name <span className="text-red">*</span>
                 </label>
                 <input
-                  autoComplete="off"
+                  autoComplete="new-password"
                   className="bg-transparent outline-none border-white border border-solid rounded p-[7px] text-white lg:text-base text-sm font-normal"
                   type="text"
                   name="lastname"
@@ -202,7 +206,7 @@ const ContactUs: React.FC = () => {
                   Company Name <span className="text-red">*</span>
                 </label>
                 <input
-                  autoComplete="off"
+                  autoComplete="new-password"
                   className="bg-transparent outline-none border-white border border-solid rounded p-[7px] text-white lg:text-base text-sm font-normal"
                   type="text"
                   name="company"
@@ -221,7 +225,7 @@ const ContactUs: React.FC = () => {
                   Email <span className="text-red">*</span>
                 </label>
                 <input
-                  autoComplete="off"
+                  autoComplete="new-password"
                   className="bg-transparent outline-none border-white border border-solid rounded p-[7px] text-white lg:text-base text-sm font-normal"
                   type="text"
                   name="email"

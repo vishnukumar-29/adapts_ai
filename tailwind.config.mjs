@@ -120,5 +120,17 @@ export default {
       },
     },
   },
-  plugins: [],
+  plugins: [
+    function ({ addComponents }) {
+      addComponents({
+        "@layer utilities": {
+          "input:-webkit-autofill": {
+            backgroundColor: "transparent !important",
+            WebkitBoxShadow: "0 0 0px 1000px transparent inset !important",
+            color: "white !important",
+          },
+        },
+      });
+    },
+  ],
 };
