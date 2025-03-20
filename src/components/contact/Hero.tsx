@@ -6,7 +6,7 @@ import HeadingBox from '../common/HeadingBox'
 
 const Hero = () => {
   return (
-    <div className="pt-10 sm:pt-12 md:pt-16 lg:pb-[126px] relative z-10">
+    <div className="pt-32 sm:pt-36 md:pt-48 lg:pb-[126px] relative z-10">
       <Image
         src="/assets/images/bootstrapper/webp/hero-top-right-ellipse.webp"
         alt="hero-top-right"
@@ -23,7 +23,8 @@ const Hero = () => {
       />
       <div className="container max-w-[1164px] mx-auto">
         <PrimaryHeading className="mb-4">
-          Get in Touch With<HeadingBox className='pl-[10px]'>Our Team</HeadingBox>
+          Get in Touch With
+          <HeadingBox className="pl-[10px]">Our Team</HeadingBox>
         </PrimaryHeading>
         <Paragraph className="!text-center text-base md:!text-xl !leading-normal">
           Our latest news, announcements, technology best practices, and more!

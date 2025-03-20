@@ -13,7 +13,9 @@ import PrimaryHeading from "../common/PrimaryHeading";
 import HeadingBox from "../common/HeadingBox";
 const Hero = () => {
   return (
-    <div className="pt-10 sm:pt-12 md:pt-16 lg:mb-3 relative z-10">
+    <div
+      className="pt-32 sm:pt-36 md:pt-48 lg:mb-3 relative z-10"
+    >
       <Image
         width={146}
         height={624}
@@ -29,7 +31,7 @@ const Hero = () => {
         className="max-w-[146px] w-full h-[624px] z-10 pointer-events-none -rotate-[60deg] left-0 absolute -top-[70%]"
       />
       <div className="container max-w-[1164px] mx-auto">
-        <PrimaryHeading className="my-4 !font-medium">
+        <PrimaryHeading className="mb-4 !font-medium">
           Faster Modernization
           <HeadingBox className="sm:pl-3 md:pl-4"> with GenAI</HeadingBox>
         </PrimaryHeading>

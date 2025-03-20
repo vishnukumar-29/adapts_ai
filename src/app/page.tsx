@@ -9,7 +9,7 @@ import TransformingSecure from "@/components/TransformingSecure";
 
 export default function Home() {
   return (
-    <div className="overflow-hidden">
+    <div className="overflow-clip">
       <div className=" bg-hero-mobile sm:bg-hero-bg bg-cover bg-center bg-no-repeat">
         <Navbar />
         <Hero />

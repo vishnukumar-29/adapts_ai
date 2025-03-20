@@ -38,7 +38,9 @@ const Hero: React.FC = () => {
         className="z-10 pointer-events-none left-[-6%] absolute -top-[26%]"
       />
       <div className="container max-w-[1140px] md:px-5 sm:px-3 xl:px-0">
-        <div className="pt-10 sm:pt-12 md:pt-16 pb-16 lg:pb-24">
+        <div
+          className="pt-32 sm:pt-36 md:pt-48 pb-16 lg:pb-24"
+        >
           <PrimaryHeading className="mb-4">
             Your Code <HeadingBox>Explained in Wiki</HeadingBox>
           </PrimaryHeading>
