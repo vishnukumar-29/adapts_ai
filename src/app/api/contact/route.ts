@@ -1,6 +1,6 @@
 export async function POST(req: Request) {
   try {
-    const { firstname, company, email } = await req.json();
+    const { firstname, lastname, company, email } = await req.json();
 
     if (!firstname || !company || !email) {
       return new Response(
@@ -29,6 +29,7 @@ export async function POST(req: Request) {
       body: JSON.stringify({
         properties: {
           firstname: firstname,
+          lastname: lastname,
           company: company,
           email: email,
         },
