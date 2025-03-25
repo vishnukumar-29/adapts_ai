@@ -11,7 +11,7 @@ export async function POST(req: Request) {
 
     const HUBSPOT_API_URL =
       "https://api.hubapi.com/crm/v3/objects/contacts?limit=10&archived=false";
-    const HUBSPOT_TOKEN = process.env.NEXT_PUBLIC_HUBSPOT_TOKEN;
+    const HUBSPOT_TOKEN = process.env.HUBSPOT_TOKEN;
 
     if (!HUBSPOT_TOKEN) {
       return new Response(
