@@ -1,3 +1,5 @@
+
+
 export async function POST(req: Request) {
   try {
     const { firstname, lastname, company, email } = await req.json();
