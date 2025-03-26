@@ -1,5 +1,3 @@
-
-
 export async function POST(req: Request) {
   try {
     const { firstname, lastname, company, email } = await req.json();
@@ -11,8 +9,7 @@ export async function POST(req: Request) {
       );
     }
 
-    const HUBSPOT_API_URL =
-      "https://api.hubapi.com/crm/v3/objects/contacts?limit=10&archived=false";
+    const HUBSPOT_FORM_URL = `https://api.hsforms.com/submissions/v3/integration/submit/${process.env.HUBSPOT_PORTAL_ID}/${process.env.HUBSPOT_FORM_ID}`;
     const HUBSPOT_TOKEN = process.env.HUBSPOT_TOKEN;
 
     if (!HUBSPOT_TOKEN) {
@@ -22,19 +19,19 @@ export async function POST(req: Request) {
       );
     }
 
-    const response = await fetch(HUBSPOT_API_URL, {
+    const response = await fetch(HUBSPOT_FORM_URL, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        Authorization: `Bearer ${HUBSPOT_TOKEN}`,
       },
       body: JSON.stringify({
-        properties: {
-          firstname: firstname,
-          lastname: lastname,
-          company: company,
-          email: email,
-        },
+        submittedAt: Date.now(),
+        fields: [
+          { name: "firstname", value: firstname },
+          { name: "lastname", value: lastname },
+          { name: "company", value: company },
+          { name: "email", value: email },
+        ],
       }),
     });
 
@@ -42,13 +39,13 @@ export async function POST(req: Request) {
 
     if (!response.ok) {
       return new Response(
-        JSON.stringify({ message: "Error saving contact", error: data }),
+        JSON.stringify({ message: "Error submitting form", error: data }),
         { status: 500 }
       );
     }
 
     return new Response(
-      JSON.stringify({ message: "Contact saved successfully", data }),
+      JSON.stringify({ message: "Form submitted successfully", data }),
       { status: 200 }
     );
   } catch (error: any) {
