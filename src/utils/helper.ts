@@ -106,13 +106,13 @@ export const FaqData = [
       "AdaptsAI uses its patented engine to parse your code into modules and leverages fine-tuned language models to generate detailed functional and technical specifications. Think of it as building a comprehensive knowledge graph of your codebase. We then use generative AI to produce artifacts—such as high-level requirements, architecture diagrams, sequence diagrams, and data models—that provide a complete picture of your system.",
   },
   {
-    question: "Why wouldn’t I simply ask ChatGPT or similar tools? How is AdaptsAI different?",
+    question:
+      "Why wouldn’t I simply ask ChatGPT or similar tools? How is AdaptsAI different?",
     faqanswer:
       "While AI chat assistants like ChatGPT work well for small sets of files, they often struggle with larger repositories. They typically cannot maintain complete context across an entire codebase, which limits their precision and coverage. In contrast, AdaptsAI’s patented engine is specifically designed to parse and understand your entire codebase, ensuring high quality and accurate documentation even at scale.",
   },
   {
-    question:
-      "Are my codebases safe with AdaptsAI’s systems and processes? ",
+    question: "Are my codebases safe with AdaptsAI’s systems and processes? ",
     faqanswer:
       "We understand that safeguarding your code is critical. That’s why we implement robust security protocols to protect your work. Your code is used solely to create detailed functional and technical specifications (along with other related documents) and is processed only temporarily. Once the results are generated, your files are automatically deleted, ensuring they are neither stored nor reused. Additionally, your code is never used to train or improve our AI models.",
   },
@@ -345,25 +345,30 @@ export const BOOTSTRAPPER_CARD_DATA = [
 // ======================== BLOG CARD DATA ============================
 export const BLOGS_CARDS_DATA_LIST = [
   {
-    images: "/assets/images/blog/webp/blog-card-img-1.webp",
-    title: "How to submit request using DevCopilot",
+    images: "/assets/images/blog/webp/blog-card-img-3.webp",
+    title: "Overcoming Documentation Challenges in Software Maintenance",
     authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
+    paragraph:
+      " In today’s fast-paced development environment, efficiency and accuracy are paramount. Adapts AI is proud to introduce DevAssist, an intelligent AI-powered assistant designed to provide developers with real-time contextual support, making coding more efficient and error-free.",
     authorName: "Vivek Sheel",
-    date: new Date().toISOString().split("T")[0], 
+    date: "2025-03-26T14:52:43.998Z",
+    featured: true,
   },
   {
     images: "/assets/images/blog/webp/blog-card-img-2.webp",
     title: "How to submit request using DevCopilot",
     authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
     authorName: "Vivek Sheel",
-    date: "",
+    date: "2025-03-14T01:45:00.924Z",
+    featured: true,
   },
   {
     images: "/assets/images/blog/webp/blog-card-img-3.webp",
     title: "How to submit request using DevCopilot",
     authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
     authorName: "Vivek Sheel",
-    date: "",
+    date: "2025-03-26T17:52:48Z",
+    featured: false,
   },
 ];
 export const GENAI_CARD_DATA = [

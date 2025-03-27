@@ -9,15 +9,15 @@ interface BlogCardData {
   title: string;
   authorName: string;
   authorImg: string;
-  date: string; 
+  date: string;
 }
 
 const formatDate = (dateString: string) => {
   const date = new Date(dateString);
   return date.toLocaleDateString("en-US", {
-    month: "long", 
-    day: "numeric", 
-    year: "numeric", 
+    month: "long",
+    day: "numeric",
+    year: "numeric",
   });
 };
 
@@ -38,6 +38,7 @@ const reversedBlogs = sortedBlogs.reverse();
 const BlogCards: React.FC = ({ content }: any | []) => {
   const [visibleCount, setVisibleCount] = useState(6);
   const isAllVisible = visibleCount >= sortedBlogs.length;
+
 
   return (
     <div className="relative">
@@ -68,7 +69,7 @@ const BlogCards: React.FC = ({ content }: any | []) => {
                     {data?.authorName}
                   </Paragraph>
                   <Paragraph className="mt-0.5 !text-sm">
-                    {formatDate(data.publishDate)}
+                    {formatDate(data.created)}
                   </Paragraph>
                 </div>
               </div>
