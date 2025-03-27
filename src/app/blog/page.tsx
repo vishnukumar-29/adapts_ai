@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 import React from "react";
 import BlogCards from "@/components/blog/BlogCards";
 import Featured from "@/components/blog/Featured";
