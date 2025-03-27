@@ -8,8 +8,19 @@ import Footer from "@/components/common/Footer";
 import Navbar from "@/components/common/Navbar";
 import Faq from "@/components/Faq";
 import FastTrack from "@/components/FastTrack";
-
-export default function Home() {
+import { blogPostApi } from "@/utils/apis/apiLists";
+async function getData() {
+  const blogPostResponse = await blogPostApi();
+  if (!blogPostResponse) {
+    console.log("safdasdf");
+  }
+  return {
+    blogPostResponse: blogPostResponse.results,
+  };
+}
+export default async function Home() {
+  const { blogPostResponse } = await getData();
+  console.log(blogPostResponse, "blogPostResponse");
   return (
     <div className="overflow-hidden">
       <div className="">
@@ -18,8 +29,9 @@ export default function Home() {
           <Hero />
         </div>
       </div>
+      {blogPostResponse[0]?.htmlTitle}
       <Featured />
-      <BlogCards />
+      <BlogCards content={blogPostResponse} />
       <Newsletter />
       <FastTrack />
       <Faq />
