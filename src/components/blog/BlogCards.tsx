@@ -9,19 +9,18 @@ interface BlogCardData {
   title: string;
   authorName: string;
   authorImg: string;
-  date: string; // Ensure the date is in "YYYY-MM-DD" format
+  date: string; 
 }
 
 const formatDate = (dateString: string) => {
   const date = new Date(dateString);
   return date.toLocaleDateString("en-US", {
-    month: "long", // Full month name (March)
-    day: "numeric", // Day (27)
-    year: "numeric", // Year (2025)
+    month: "long", 
+    day: "numeric", 
+    year: "numeric", 
   });
 };
 
-// Ensure today's date is assigned if a blog has no date or an invalid date
 const updatedBlogs = BLOGS_CARDS_DATA_LIST.map((blog) => ({
   ...blog,
   date:
@@ -30,12 +29,10 @@ const updatedBlogs = BLOGS_CARDS_DATA_LIST.map((blog) => ({
       : new Date().toISOString().split("T")[0],
 }));
 
-// Sort blogs by date (newest first)
 const sortedBlogs = [...updatedBlogs].sort(
   (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
 );
 
-// Reverse the array so new additions come first
 const reversedBlogs = sortedBlogs.reverse();
 
 const BlogCards: React.FC = ({ content }: any | []) => {

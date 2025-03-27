@@ -32,13 +32,6 @@ const Featured = () => {
               and error-free.
             </Paragraph>
             <div className="flex md:justify-start justify-center items-center gap-3">
-              {/* <Image
-                src="/assets/images/blog/webp/vivek-sheel.webp"
-                alt="vivek-sheel"
-                width={51}
-                height={51}
-                className="rounded-full size-[51px]"
-              /> */}
               <div>
                 <Paragraph className="font-semibold !text-sm">
                   Vivek Sheel

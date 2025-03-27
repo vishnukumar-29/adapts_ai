@@ -365,42 +365,6 @@ export const BLOGS_CARDS_DATA_LIST = [
     authorName: "Vivek Sheel",
     date: "",
   },
-  {
-    images: "/assets/images/blog/webp/blog-card-img-1.webp",
-    title: "How to submit request using DevCopilot",
-    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
-    authorName: "Vivek Sheel",
-    date: "", 
-  },
-  {
-    images: "/assets/images/blog/webp/blog-card-img-2.webp",
-    title: "How to submit request using DevCopilot",
-    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
-    authorName: "Vivek Sheel",
-    date: "",
-  },
-  {
-    images: "/assets/images/blog/webp/blog-card-img-3.webp",
-    title: "How to submit request using DevCopilot",
-    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
-    authorName: "Vivek Sheel",
-    date: "",
-  },
-  {
-    images: "/assets/images/blog/webp/blog-card-img-1.webp",
-    title: "How to submit request using DevCopilot",
-    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
-    authorName: "Vivek Sheel",
-    date: "",
-  },
-  {
-    images: "/assets/images/blog/webp/blog-card-img-2.webp",
-    title: "How to submit request using DevCopilot",
-    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
-    authorName: "Vivek Sheel",
-    date: "",
-  },
- 
 ];
 export const GENAI_CARD_DATA = [
   {
