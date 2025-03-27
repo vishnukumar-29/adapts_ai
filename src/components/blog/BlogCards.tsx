@@ -4,12 +4,18 @@ import Image from "next/image";
 import Paragraph from "../common/Paragraph";
 import { BLOGS_CARDS_DATA_LIST } from "@/utils/helper";
 
+// ✅ Define the correct type for a single blog card
 interface BlogCardData {
   images: string;
   title: string;
   authorName: string;
   authorImg: string;
   date: string;
+}
+
+// ✅ Define the missing BlogCardsProps interface
+interface BlogCardsProps {
+  content: BlogCardData[]; // `content` is an array of blog data
 }
 
 const formatDate = (dateString: string) => {
@@ -33,12 +39,9 @@ const sortedBlogs = [...updatedBlogs].sort(
   (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
 );
 
-const reversedBlogs = sortedBlogs.reverse();
-
-const BlogCards: React.FC = ({ content }: any | []) => {
+const BlogCards: React.FC<BlogCardsProps> = ({ content }) => {
   const [visibleCount, setVisibleCount] = useState(6);
-  const isAllVisible = visibleCount >= sortedBlogs.length;
-
+  const isAllVisible = visibleCount >= content.length;
 
   return (
     <div className="relative">
