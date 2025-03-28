@@ -342,35 +342,6 @@ export const BOOTSTRAPPER_CARD_DATA = [
   },
 ];
 
-// ======================== BLOG CARD DATA ============================
-export const BLOGS_CARDS_DATA_LIST = [
-  {
-    images: "/assets/images/blog/webp/blog-card-img-3.webp",
-    title: "Overcoming Documentation Challenges in Software Maintenance",
-    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
-    paragraph:
-      " In today’s fast-paced development environment, efficiency and accuracy are paramount. Adapts AI is proud to introduce DevAssist, an intelligent AI-powered assistant designed to provide developers with real-time contextual support, making coding more efficient and error-free.",
-    authorName: "Vivek Sheel",
-    date: "2025-03-26T14:52:43.998Z",
-    featured: true,
-  },
-  {
-    images: "/assets/images/blog/webp/blog-card-img-2.webp",
-    title: "How to submit request using DevCopilot",
-    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
-    authorName: "Vivek Sheel",
-    date: "2025-03-14T01:45:00.924Z",
-    featured: true,
-  },
-  {
-    images: "/assets/images/blog/webp/blog-card-img-3.webp",
-    title: "How to submit request using DevCopilot",
-    authorImg: "/assets/images/blog/webp/vivek-sheel.webp",
-    authorName: "Vivek Sheel",
-    date: "2025-03-26T17:52:48Z",
-    featured: false,
-  },
-];
 export const GENAI_CARD_DATA = [
   {
     title: "Generate high-fidelity requirements from",
