@@ -447,8 +447,11 @@ input:-webkit-autofill {
   margin-top: 16px;
 }
 .blog_sidebar_heading h2:hover {
-  color: #1d63ed;
+  background: linear-gradient(71.41deg, #DF2BFF 12.59%, #00B7FF 100.67%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
+
 .blog_sidebar_heading h2 {
   cursor: pointer;
   transition: all 0.3s ease-in-out;
