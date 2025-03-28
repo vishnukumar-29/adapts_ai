@@ -5,8 +5,7 @@ import React from "react";
 interface BlogCardData {
   slug: string;
   authorName: string;
-  authorImg: string;
-  date: string;
+  created: string;
   postBody: string;
 }
 interface BlogCardsProps {
@@ -43,7 +42,11 @@ const BlogDetails: React.FC<BlogCardsProps> = ({ content }) => {
                   Publication Date
                 </p>
                 <p className="text-white text-sm sm:text-base md:text-lg font-medium leading-normal -tracking-[0.48px]">
-                  2025-03-14
+                  {
+                    new Date(updatedDetails?.created as string)
+                      .toISOString()
+                      .split("T")[0]
+                  }
                 </p>
               </div>
               <div className="max-w-[210px] w-full flex flex-col gap-[6px] sm:gap-[10px]">
@@ -69,7 +72,7 @@ const BlogDetails: React.FC<BlogCardsProps> = ({ content }) => {
                   Author Name
                 </p>
                 <p className="text-white text-sm sm:text-base md:text-lg font-medium leading-normal -tracking-[0.48px]">
-                  Sharad Agrawal
+                  {updatedDetails?.authorName}
                 </p>
               </div>
             </div>
