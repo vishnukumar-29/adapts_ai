@@ -32,7 +32,7 @@ export default async function Home() {
         </div>
       </div>
       {blogPostResponse[0]?.htmlTitle}
-      <Featured content={blogPostResponse} />
+      {/* <Featured content={blogPostResponse} /> */}
       <BlogCards content={blogPostResponse} />
       <Newsletter />
       <FastTrack />

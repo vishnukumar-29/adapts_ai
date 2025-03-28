@@ -17,7 +17,7 @@ interface BlogCardData {
   metaDescription: string;
   authorName: string;
   authorImg: string;
-  publishDate: string;
+  created: string;
 }
 interface BlogCardsProps {
   content: BlogCardData[]; // `content` is an array of blog data
@@ -25,8 +25,7 @@ interface BlogCardsProps {
 const Featured: React.FC<BlogCardsProps> = ({ content }) => {
   console.log(content, "content");
   const latestFeaturedBlog = content.sort(
-    (a, b) =>
-      new Date(b.publishDate).getTime() - new Date(a.publishDate).getTime()
+    (a, b) => new Date(b.created).getTime() - new Date(a.created).getTime()
   )[0];
 
   return (
@@ -56,7 +55,7 @@ const Featured: React.FC<BlogCardsProps> = ({ content }) => {
                   {latestFeaturedBlog.authorName}
                 </Paragraph>
                 <Paragraph className="mt-0.5 !text-sm">
-                  {formatDate(latestFeaturedBlog.publishDate)}
+                  {formatDate(latestFeaturedBlog.created)}
                 </Paragraph>
               </div>
             </div>
