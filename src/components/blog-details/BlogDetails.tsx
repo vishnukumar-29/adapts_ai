@@ -24,7 +24,7 @@ const BlogDetails: React.FC<BlogCardsProps> = ({ content }) => {
     <div className="container max-w-[1164px] mx-auto pt-20">
       <div className="flex lg:flex-row flex-col-reverse justify-between gap-4">
         <div className="md:w-9/12 lg:max-w-[500px] xl:max-w-[648px] w-full">
-          <p className="text-white text-custom-2xl font-semibold leading-none font-montserrat mb-6">
+          <p className="text-white text-custom-2xl font-semibold leading-none font-montserrat">
             Introduction
           </p>
           {updatedDetails?.postBody && (
@@ -102,16 +102,16 @@ const BlogDetails: React.FC<BlogCardsProps> = ({ content }) => {
               Table of Contents
             </p>
             <div className="bg-off-white-100 border border-solid border-off-white-200 backdrop-blur-sm p-6 rounded-xl flex flex-col gap-5">
-              {BLOG_TABLE_OF_CONTENTS.map((obj, index) => (
-                <ul className="pl-5">
+              <ul className="pl-5">
+                {BLOG_TABLE_OF_CONTENTS.map((obj, index) => (
                   <li
                     className="text-white text-sm sm:text-base md:text-lg font-normal leading-normal tracking-[.48px] !list-disc hover:text-off-blue-text transition-colors ease-linear duration-300"
                     key={index}
                   >
                     {obj}
                   </li>
-                </ul>
-              ))}
+                ))}
+              </ul>
             </div>
           </div>
         </div>
