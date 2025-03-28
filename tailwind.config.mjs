@@ -41,6 +41,8 @@ export default {
         red: "#C00F0C",
         onyx: "#121212",
         "rangoon-green": "#1a1a1a",
+        //
+        "off-grey-100": "#FAFAFAB2",
       },
       fontSize: {
         "custom-xl": "62px",
