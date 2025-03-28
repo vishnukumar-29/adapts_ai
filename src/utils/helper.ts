@@ -745,37 +745,92 @@ export const TERMS_OF_USE_GENERAL_DATA_LIST = [
 export const BLOG_TABLE_OF_CONTENTS = [
   "Introduction","The Struggle of Developer Ramp-Up Time","The Hidden Cost of Lost Tribal Knowledge","When Documentation Fails to Evolve with Code","Strategies for Effective Software Maintenance","The Road Ahead"
 ]
+// export const SOFTWARE_MODERNIZATION_BLOG = [
+//   {
+//     image: "/assets/images/blog/webp/software-modernization-blog.webp",
+//     content:"<p>In today's fast-paced development environment, particularly boosted by GenAI code generation solutions, teams often face significant hurdles due to unfamiliarity of the codebase. From prolonged developer ramp-up times to the erosion of critical tribal knowledge, and outdated materials that no longer reflect the current state of the codebase, these challenges can severely impede developer velocity, productivity and new innovation.</p>"
+//   },
+//   {
+//     title:"The Struggle of Developer Ramp-Up Time",
+//     image: "/assets/images/blog/webp/software-modernization-blog.webp",
+//     content:"<p>In today's fast-paced development environment, particularly boosted by GenAI code generation solutions, teams often face significant hurdles due to unfamiliarity of the codebase. From prolonged developer ramp-up times to the erosion of critical tribal knowledge, and outdated materials that no longer reflect the current state of the codebase, these challenges can severely impede developer velocity, productivity and new innovation.</p>"
+//   },
+//   {
+//     title:"The Hidden Cost of Lost Tribal Knowledge",
+//     image: "/assets/images/blog/webp/software-modernization-blog.webp",
+//     content:'<p>Organizations thrive on the expertise of subject matter experts (SMEs) who possess a deep understanding of complex systems. However, when these key individuals leave, they often take with them invaluable insights that have never been formally documented. This "tribal knowledge" might include specific process flow or business workflows, design hacks or workarounds different from the initial architectural decisions, or even shortcuts that emerged from years of practical experience. The absence of a formal knowledge transfer process can leave teams scrambling, trying to decode legacy code and re-discover lost information.</p>'
+//   },
+//   {
+//     title:"When Documentation Fails to Evolve with Code",
+//     image: "/assets/images/blog/webp/software-modernization-blog.webp",
+//     content:"<p>Software systems are living entities that continuously evolve. Yet, documentation frequently lags behind, leading to a disconnect between what is written and what is actually implemented. Developers might find themselves reading outdated guidelines, following obsolete workflows, or referencing code examples that no longer work. This misalignment not only confuses the team but also creates technical debt, as maintaining such documentation requires additional effort later.</p>"
+//   },
+//   {
+//     title:"Strategies for Effective Software Maintenance",
+//     image: "/assets/images/blog/webp/software-modernization-blog.webp",
+//     content: ["<p>An effective strategy lies in not merely enforcing a documentation best practice policy withing the organization but to leverage the power of GenAI to aid the developers in automating these mundane tasks.</p>",
+//       "<P>Addressing these challenges requires a multi-faceted approach:</P>",
+//       "<ul><li><strong>Developer wiki for onboarding: </strong>You can generate detailed documentation for existing code using AI to product high-quality onboarding wiki that new team members can use to quickly ramp up</li></ul>",
+//       "<ul><li><strong>In-line Comment generation into the Development Process: </strong>Leverage AI to generate in-line comments and descriptions for your code during development.</li></ul>",
+//       "<ul><li><strong>Pull Request descriptions: </strong>Leveraging AI in the pull request process can not only speeds up reviews but also ensures that every PR is accompanied by consistent, up-to-date insights.</li></ul>",
+//       "<ul><li><strong>Troubleshooting or Livesite Management: </strong> AI enhances incident response by surfacing relevant fixes, predicting issues from historical data, and reducing MTTR through smarter search capabilities. AI tools can generate incident response playbooks, logs of past issues, and troubleshooting guides enables engineers to resolve production incidents quickly.</li></ul>",
+//       "<ul><li><strong>Cross-Team Collaboration: </strong>For projects involving multiple teams (e.g., frontend, backend, DevOps), a wiki can serve as a shared source of truth for inter-team dependencies, API contracts, and integration points. You can use AI tools to identify and document such interfaces or contracts where the code has some external dependency</li></ul>",
+//       "<ul><li><strong>DevOps Simplification: </strong>Leverage AI tools that integrate with your CI/CD pipelines to flag outdated documentation or discrepancies between the documented processes and the current state of the code. They can detail the CI/CD pipeline configuration, deployment scripts, and rollback procedures ensuring that automated workflows are transparent and reproducible, even for engineers unfamiliar with the setup.</li></ul>",
+//     ]
+//   },
+//    {
+//     title:"The Road Ahead",
+//     image: "/assets/images/blog/webp/software-modernization-blog.webp",
+//      content: ["<p>In an industry where agility and rapid iteration are key, outdated documentation can become a significant bottleneck. By recognizing the impact of slow ramp-up times, the loss of tribal knowledge, and the risks of misaligned documentation, organizations can proactively implement strategies to overcome these challenges.</p>",
+//       "<p>Embracing a culture of leveraging AI for radical improvements in code documentation will not only ease the transition for new developers but also safeguard the critical knowledge that drives your organization forward. At AdaptsAI, we are enabling these workflows for software engineering teams which strive for higher agility, efficiency, and resiliency to tackle the challenges of tomorrow.</p>"
+//     ]
+//   },
+// ]
 export const SOFTWARE_MODERNIZATION_BLOG = [
   {
     image: "/assets/images/blog/webp/software-modernization-blog.webp",
-    description:"In today's fast-paced development environment, particularly boosted by GenAI code generation solutions, teams often face significant hurdles due to unfamiliarity of the codebase. From prolonged developer ramp-up times to the erosion of critical tribal knowledge, and outdated materials that no longer reflect the current state of the codebase, these challenges can severely impede developer velocity, productivity and new innovation."
+    content: [
+      "<p class='mt-6 font-normal text-alabaster opacity-90 lg:max-w-[621px] leading-160 text-xs sm:text-sm md:text-base'>In today's fast-paced development environment, particularly boosted by GenAI code generation solutions, teams often face significant hurdles due to unfamiliarity of the codebase. From prolonged developer ramp-up times to the erosion of critical tribal knowledge, and outdated materials that no longer reflect the current state of the codebase, these challenges can severely impede developer velocity, productivity and new innovation.</p>",
+    ],
   },
   {
     title:"The Struggle of Developer Ramp-Up Time",
     image: "/assets/images/blog/webp/software-modernization-blog.webp",
-    description:"In today's fast-paced development environment, particularly boosted by GenAI code generation solutions, teams often face significant hurdles due to unfamiliarity of the codebase. From prolonged developer ramp-up times to the erosion of critical tribal knowledge, and outdated materials that no longer reflect the current state of the codebase, these challenges can severely impede developer velocity, productivity and new innovation."
+    content: [
+      "<p class='mt-6 font-normal text-alabaster opacity-90 lg:max-w-[621px] leading-160 text-xs sm:text-sm md:text-base'>In today's fast-paced development environment, particularly boosted by GenAI code generation solutions, teams often face significant hurdles due to unfamiliarity of the codebase. From prolonged developer ramp-up times to the erosion of critical tribal knowledge, and outdated materials that no longer reflect the current state of the codebase, these challenges can severely impede developer velocity, productivity and new innovation.</p>",
+    ],
   },
   {
     title:"The Hidden Cost of Lost Tribal Knowledge",
     image: "/assets/images/blog/webp/software-modernization-blog.webp",
-    description:'Organizations thrive on the expertise of subject matter experts (SMEs) who possess a deep understanding of complex systems. However, when these key individuals leave, they often take with them invaluable insights that have never been formally documented. This "tribal knowledge" might include specific process flow or business workflows, design hacks or workarounds different from the initial architectural decisions, or even shortcuts that emerged from years of practical experience. The absence of a formal knowledge transfer process can leave teams scrambling, trying to decode legacy code and re-discover lost information.'
+    content: [
+       '<p class="mt-6 font-normal text-alabaster opacity-90 lg:max-w-[621px] leading-160 text-xs sm:text-sm md:text-base">Organizations thrive on the expertise of subject matter experts (SMEs) who possess a deep understanding of complex systems. However, when these key individuals leave, they often take with them invaluable insights that have never been formally documented. This "tribal knowledge" might include specific process flow or business workflows, design hacks or workarounds different from the initial architectural decisions, or even shortcuts that emerged from years of practical experience. The absence of a formal knowledge transfer process can leave teams scrambling, trying to decode legacy code and re-discover lost information.</p>'
+    ],
   },
-  {
+     {
     title:"When Documentation Fails to Evolve with Code",
-    image: "/assets/images/blog/webp/software-modernization-blog.webp",
-    description:"Software systems are living entities that continuously evolve. Yet, documentation frequently lags behind, leading to a disconnect between what is written and what is actually implemented. Developers might find themselves reading outdated guidelines, following obsolete workflows, or referencing code examples that no longer work. This misalignment not only confuses the team but also creates technical debt, as maintaining such documentation requires additional effort later."
+   image: "/assets/images/blog/webp/software-modernization-blog.webp",
+   content: ["<p class='mt-6 font-normal text-alabaster opacity-90 lg:max-w-[621px] leading-160 text-xs sm:text-sm md:text-base'>Software systems are living entities that continuously evolve. Yet, documentation frequently lags behind, leading to a disconnect between what is written and what is actually implemented. Developers might find themselves reading outdated guidelines, following obsolete workflows, or referencing code examples that no longer work. This misalignment not only confuses the team but also creates technical debt, as maintaining such documentation requires additional effort later.</p>"]
   },
   {
     title:"Strategies for Effective Software Maintenance",
     image: "/assets/images/blog/webp/software-modernization-blog.webp",
-    description: ["An effective strategy lies in not merely enforcing a documentation best practice policy withing the organization but to leverage the power of GenAI to aid the developers in automating these mundane tasks.",
-      "Addressing these challenges requires a multi-faceted approach:",
-      "<ul><li><strong>Developer wiki for onboarding:</strong>You can generate detailed documentation for existing code using AI to product high-quality onboarding wiki that new team members can use to quickly ramp up</li></ul>",
-      "<ul><li><strong>In-line Comment generation into the Development Process:</strong>Leverage AI to generate in-line comments and descriptions for your code during development.</li></ul>",
-      "<ul><li><strong>Pull Request descriptions: </strong>Leveraging AI in the pull request process can not only speeds up reviews but also ensures that every PR is accompanied by consistent, up-to-date insights.</li></ul>",
-      "<ul><li><strong>Troubleshooting or Livesite Management: </strong> AI enhances incident response by surfacing relevant fixes, predicting issues from historical data, and reducing MTTR through smarter search capabilities. AI tools can generate incident response playbooks, logs of past issues, and troubleshooting guides enables engineers to resolve production incidents quickly.</li></ul>",
-      "<ul><li><strong>Cross-Team Collaboration: </strong>For projects involving multiple teams (e.g., frontend, backend, DevOps), a wiki can serve as a shared source of truth for inter-team dependencies, API contracts, and integration points. You can use AI tools to identify and document such interfaces or contracts where the code has some external dependency</li></ul>",
-      "<ul><li><strong>DevOps Simplification: </strong>Leverage AI tools that integrate with your CI/CD pipelines to flag outdated documentation or discrepancies between the documented processes and the current state of the code. They can detail the CI/CD pipeline configuration, deployment scripts, and rollback procedures ensuring that automated workflows are transparent and reproducible, even for engineers unfamiliar with the setup.</li></ul>",
+    content: ["<p class='mt-6 font-normal text-alabaster opacity-90 lg:max-w-[621px] leading-160 text-xs sm:text-sm md:text-base'>An effective strategy lies in not merely enforcing a documentation best practice policy withing the organization but to leverage the power of GenAI to aid the developers in automating these mundane tasks.</p>",
+      "<P class='mt-6 font-normal text-alabaster opacity-90 lg:max-w-[621px] leading-160 text-xs sm:text-sm md:text-base'>Addressing these challenges requires a multi-faceted approach:</P>",
+      "<ul><li class='mt-6 font-normal text-alabaster opacity-90 lg:max-w-[621px] leading-160 text-xs sm:text-sm md:text-base list-disc'><strong>Developer wiki for onboarding: </strong>You can generate detailed documentation for existing code using AI to product high-quality onboarding wiki that new team members can use to quickly ramp up</li></ul>",
+      "<ul><li class='mt-6 font-normal text-alabaster opacity-90 lg:max-w-[621px] leading-160 text-xs sm:text-sm md:text-base list-disc'><strong>In-line Comment generation into the Development Process: </strong>Leverage AI to generate in-line comments and descriptions for your code during development.</li></ul>",
+     "<ul><li class='mt-6 font-normal text-alabaster opacity-90 lg:max-w-[621px] leading-160 text-xs sm:text-sm md:text-base list-disc'><strong>Pull Request descriptions: </strong>Leveraging AI in the pull request process can not only speeds up reviews but also ensures that every PR is accompanied by consistent, up-to-date insights.</li></ul>",
+       "<ul><li class='mt-6 font-normal text-alabaster opacity-90 lg:max-w-[621px] leading-160 text-xs sm:text-sm md:text-base list-disc'><strong>Troubleshooting or Livesite Management: </strong> AI enhances incident response by surfacing relevant fixes, predicting issues from historical data, and reducing MTTR through smarter search capabilities. AI tools can generate incident response playbooks, logs of past issues, and troubleshooting guides enables engineers to resolve production incidents quickly.</li></ul>",
+       "<ul><li class='mt-6 font-normal text-alabaster opacity-90 lg:max-w-[621px] leading-160 text-xs sm:text-sm md:text-base list-disc'><strong>Cross-Team Collaboration: </strong>For projects involving multiple teams (e.g., frontend, backend, DevOps), a wiki can serve as a shared source of truth for inter-team dependencies, API contracts, and integration points. You can use AI tools to identify and document such interfaces or contracts where the code has some external dependency</li></ul>",
+      "<ul><li class='mt-6 font-normal text-alabaster opacity-90 lg:max-w-[621px] leading-160 text-xs sm:text-sm md:text-base ist-disc'><strong>DevOps Simplification: </strong>Leverage AI tools that integrate with your CI/CD pipelines to flag outdated documentation or discrepancies between the documented processes and the current state of the code. They can detail the CI/CD pipeline configuration, deployment scripts, and rollback procedures ensuring that automated workflows are transparent and reproducible, even for engineers unfamiliar with the setup.</li></ul>",
     ]
   },
-]
+   {
+    title:"The Road Ahead",
+   image: "/assets/images/blog/webp/software-modernization-blog.webp",
+     content: ["<p class='mt-6 font-normal text-alabaster opacity-90 lg:max-w-[621px] leading-160 text-xs sm:text-sm md:text-base'>In an industry where agility and rapid iteration are key, outdated documentation can become a significant bottleneck. By recognizing the impact of slow ramp-up times, the loss of tribal knowledge, and the risks of misaligned documentation, organizations can proactively implement strategies to overcome these challenges.</p>",
+      "<p class='mt-6 font-normal text-alabaster opacity-90 lg:max-w-[621px] leading-160 text-xs sm:text-sm md:text-base'>Embracing a culture of leveraging AI for radical improvements in code documentation will not only ease the transition for new developers but also safeguard the critical knowledge that drives your organization forward. At AdaptsAI, we are enabling these workflows for software engineering teams which strive for higher agility, efficiency, and resiliency to tackle the challenges of tomorrow.</p>"
+   ]
+ },
+
+];
