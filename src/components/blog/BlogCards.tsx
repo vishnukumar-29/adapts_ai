@@ -2,7 +2,6 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import Paragraph from "../common/Paragraph";
-import { BLOGS_CARDS_DATA_LIST } from "@/utils/helper";
 
 // ✅ Define the correct type for a single blog card
 interface BlogCardData {
@@ -26,18 +25,6 @@ const formatDate = (dateString: string) => {
     year: "numeric",
   });
 };
-
-const updatedBlogs = BLOGS_CARDS_DATA_LIST.map((blog) => ({
-  ...blog,
-  date:
-    blog.date && blog.date.trim()
-      ? blog.date
-      : new Date().toISOString().split("T")[0],
-}));
-
-const sortedBlogs = [...updatedBlogs].sort(
-  (a, b) => new Date(b.date).getTime() - new Date(a.date).getTime()
-);
 
 const BlogCards: React.FC<BlogCardsProps> = ({ content }) => {
   const [visibleCount, setVisibleCount] = useState(6);
@@ -82,9 +69,7 @@ const BlogCards: React.FC<BlogCardsProps> = ({ content }) => {
         {content.length > 6 && (
           <div className="flex justify-center">
             <button
-              onClick={() =>
-                setVisibleCount(isAllVisible ? 6 : sortedBlogs.length)
-              }
+              onClick={() => setVisibleCount(isAllVisible ? 6 : content.length)}
               className="font-medium mt-8 text-base leading-121 font-montserrat py-[15.53px] px-8 rounded-md after:absolute after:top-0 after:left-[0px] after:w-[calc(100%_+_5px)] after:h-full after:bg-button-linear before:absolute before:top-0 before:left-0 before:w-full before:h-full before:bg-button-linear-revert after:-translate-x-full hover:after:translate-x-0 hover:before:translate-x-full after:transition-all after:duration-300 after:ease-linear before:transition-all before:duration-300 before:ease-linear after:!-z-10  before:!-z-10 border border-solid border-transparent transition-all duration-300 ease-linear relative text-alabaster overflow-hidden group-button"
             >
               {isAllVisible ? "View Less" : "View More"}
