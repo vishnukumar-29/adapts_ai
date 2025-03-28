@@ -1,11 +1,25 @@
-import {
-  BLOG_TABLE_OF_CONTENTS,
-  SOFTWARE_MODERNIZATION_BLOG,
-} from "@/utils/helper";
-import Image from "next/image";
+"use client";
+import { BLOG_TABLE_OF_CONTENTS } from "@/utils/helper";
+import { useParams } from "next/navigation";
 import React from "react";
-
-const BlogDetails = () => {
+interface BlogCardData {
+  slug: string;
+  authorName: string;
+  authorImg: string;
+  date: string;
+  postBody: string;
+}
+interface BlogCardsProps {
+  content: BlogCardData[];
+}
+const BlogDetails: React.FC<BlogCardsProps> = ({ content }) => {
+  let { slug } = useParams();
+  const updatedDetails = content?.find((item: BlogCardData) => {
+    const slugParam = Array.isArray(slug) ? slug[0] : slug;
+    const normalizedSlug = slugParam?.replace(/^\/?blog\//, "") || "";
+    const normalizedItemSlug = item.slug.replace(/^\/?blog\//, "");
+    return normalizedItemSlug === normalizedSlug;
+  });
   return (
     <div className="container max-w-[1164px] mx-auto pt-20">
       <div className="flex lg:flex-row flex-col-reverse justify-between gap-4">
@@ -13,7 +27,14 @@ const BlogDetails = () => {
           <p className="text-white text-custom-2xl font-semibold leading-none font-montserrat mb-6">
             Introduction
           </p>
-          {SOFTWARE_MODERNIZATION_BLOG.map((post, index) => (
+          {updatedDetails?.postBody && (
+            <div
+              className="text-white blog_details"
+              dangerouslySetInnerHTML={{ __html: updatedDetails.postBody }}
+            />
+          )}
+
+          {/* {SOFTWARE_MODERNIZATION_BLOG.map((post, index) => (
             <div key={index} className="mb-10">
               <p className="font-normal text-white lg:max-w-[621px] leading-160 text-base sm:text-lg md:text-xl lg:text-2xl mb-6">
                 {post.title}
@@ -34,10 +55,10 @@ const BlogDetails = () => {
                 ))}
               </div>
             </div>
-          ))}
+          ))} */}
         </div>
 
-        <div className="md:w-9/12 lg:max-w-[400px] xl:w-[464px] w-full h-full sticky top-5">
+        {/* <div className="md:w-9/12 lg:max-w-[400px] xl:w-[464px] w-full h-full sticky top-5">
           <div className="w-full flex flex-col gap-[30px] mb-[50px]">
             <div className="flex justify-between">
               <div className="max-w-[210px] w-full flex flex-col gap-[10px]">
@@ -93,7 +114,7 @@ const BlogDetails = () => {
               ))}
             </div>
           </div>
-        </div>
+        </div> */}
       </div>
     </div>
   );

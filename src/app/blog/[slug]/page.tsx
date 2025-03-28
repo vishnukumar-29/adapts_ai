@@ -23,8 +23,7 @@ export default async function Home() {
         <Navbar />
         <Hero />
       </div>
-      {/* <BlogDetails content={blogPostResponse} /> */}
-      <BlogDetails />
+      <BlogDetails content={blogPostResponse} />
       <FastTrack />
       <Faq />
       <Footer />
