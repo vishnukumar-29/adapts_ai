@@ -1,17 +1,43 @@
-import { BLOG_TABLE_OF_CONTENTS } from "@/utils/helper";
+import {
+  BLOG_TABLE_OF_CONTENTS,
+  SOFTWARE_MODERNIZATION_BLOG,
+} from "@/utils/helper";
+import Image from "next/image";
 import React from "react";
 
 const BlogDetails = () => {
   return (
     <div className="container max-w-[1164px] mx-auto pt-20">
-      <div className="flex flex-row flex-wrap justify-between">
-        <div className="max-w-[648px] w-full">
-          <p className="text-white text-custom-2xl font-semibold leading-none font-montserrat">
+      <div className="flex lg:flex-row flex-col-reverse justify-between gap-4">
+        <div className="md:w-9/12 lg:max-w-[500px] xl:max-w-[648px] w-full">
+          <p className="text-white text-custom-2xl font-semibold leading-none font-montserrat mb-6">
             Introduction
           </p>
+          {SOFTWARE_MODERNIZATION_BLOG.map((post, index) => (
+            <div key={index} className="mb-10">
+              <p className="font-normal text-white lg:max-w-[621px] leading-160 text-base sm:text-lg md:text-xl lg:text-2xl mb-6">
+                {post.title}
+              </p>
+              <Image
+                width={624}
+                height={351}
+                className="rounded-[10px] w-full max-w-[624px] h-[351px] object-cover"
+                src={post.image}
+                alt="blog-image"
+              />
+              <div className="content">
+                {post.content.map((item, contentIndex) => (
+                  <div
+                    key={contentIndex}
+                    dangerouslySetInnerHTML={{ __html: item }}
+                  />
+                ))}
+              </div>
+            </div>
+          ))}
         </div>
 
-        <div className="max-w-[464px] w-full">
+        <div className="md:w-9/12 lg:max-w-[400px] xl:w-[464px] w-full h-full sticky top-5">
           <div className="w-full flex flex-col gap-[30px] mb-[50px]">
             <div className="flex justify-between">
               <div className="max-w-[210px] w-full flex flex-col gap-[10px]">
