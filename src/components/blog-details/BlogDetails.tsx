@@ -102,16 +102,16 @@ const BlogDetails: React.FC<BlogCardsProps> = ({ content }) => {
               Table of Contents
             </p>
             <div className="bg-off-white-100 border border-solid border-off-white-200 backdrop-blur-sm p-6 rounded-xl flex flex-col gap-5">
-              {BLOG_TABLE_OF_CONTENTS.map((obj, index) => (
-                <ul className="pl-5">
+              <ul className="pl-5 flex gap-5 flex-col">
+                {BLOG_TABLE_OF_CONTENTS.map((obj, index) => (
                   <li
-                    className="text-white text-sm sm:text-base md:text-lg font-normal leading-normal tracking-[.48px] !list-disc hover:text-off-blue-text transition-colors ease-linear duration-300"
+                    className="text-white text-sm sm:text-base md:text-lg font-normal leading-normal tracking-[.48px] !list-disc hover:text-off-blue-text transition-colors ease-linear duration-300 cursor-pointer"
                     key={index}
                   >
                     {obj}
                   </li>
-                </ul>
-              ))}
+                ))}
+              </ul>
             </div>
           </div>
         </div>
