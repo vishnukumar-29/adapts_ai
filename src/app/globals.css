@@ -412,3 +412,21 @@ input:-webkit-autofill {
   -webkit-text-fill-color: white !important;
   transition: background-color 5000s ease-in-out 0s;
 }
+
+/* === BLOG DETAILS === */
+.blog_details h2 {
+  font-size: 24px;
+  margin-top: 40px;
+}
+.blog_details h3 {
+  font-size: 24px;
+  margin-top: 40px;
+}
+.blog_details p {
+  font-size: 16px;
+  margin-top: 24px;
+}
+.blog_details ul li {
+  font-size: 16px;
+  margin-top: 16px;
+}
