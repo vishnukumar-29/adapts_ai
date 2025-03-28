@@ -58,7 +58,7 @@ const BlogDetails: React.FC<BlogCardsProps> = ({ content }) => {
           ))} */}
         </div>
 
-        {/* <div className="md:w-9/12 lg:max-w-[400px] xl:w-[464px] w-full h-full sticky top-5">
+        <div className="md:w-9/12 lg:max-w-[400px] xl:w-[464px] w-full h-full sticky top-5">
           <div className="w-full flex flex-col gap-[30px] mb-[50px]">
             <div className="flex justify-between">
               <div className="max-w-[210px] w-full flex flex-col gap-[10px]">
@@ -114,7 +114,7 @@ const BlogDetails: React.FC<BlogCardsProps> = ({ content }) => {
               ))}
             </div>
           </div>
-        </div> */}
+        </div>
       </div>
     </div>
   );
