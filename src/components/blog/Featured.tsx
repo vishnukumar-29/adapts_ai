@@ -20,10 +20,9 @@ interface BlogCardData {
   created: string;
 }
 interface BlogCardsProps {
-  content: BlogCardData[]; // `content` is an array of blog data
+  content: BlogCardData[];
 }
 const Featured: React.FC<BlogCardsProps> = ({ content }) => {
-  console.log(content, "content");
   const latestFeaturedBlog = content
     // .filter((item) => item.featured)
     .sort(
