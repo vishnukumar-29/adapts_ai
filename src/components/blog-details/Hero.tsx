@@ -4,7 +4,7 @@ import PrimaryHeading from '../common/PrimaryHeading'
 
 const Hero = () => {
   return (
-      <div className='pt-32 sm:pt-36 md:pt-44 lg:mb-3 pb-24 relative z-10'>
+      <div className='pt-32 sm:pt-36 md:pt-44 lg:mb-3 md:pb-14 lg:pb-24 relative z-10'>
             <Image
                   width={646}
                   height={240}
