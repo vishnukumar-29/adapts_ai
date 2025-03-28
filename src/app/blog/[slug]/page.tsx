@@ -18,7 +18,7 @@ async function getData() {
 export default async function Home() {
   const { blogPostResponse } = await getData();
   return (
-    <div className="overflow-hidden">
+    <div className="overflow-clip">
       <div className="bg-pricing-hero bg-center bg-cover bg-no-repeat">
         <Navbar />
         <Hero />
