@@ -20,14 +20,16 @@ const BlogDetails: React.FC<BlogCardsProps> = ({ content }) => {
     return normalizedItemSlug === normalizedSlug;
   });
 
-  // Extract only <h2> elements from postBody
   const extractHeadings = (htmlString: string) => {
     if (!htmlString) return "";
     const parser = new DOMParser();
     const doc = parser.parseFromString(htmlString, "text/html");
-    const headings = Array.from(doc.querySelectorAll("h2"))
-      .map((h2) => h2.outerHTML)
-      .join(""); // Convert all h2 elements back to HTML
+  
+    // Extract both <h2> and <h3> elements
+    const headings = Array.from(doc.querySelectorAll("h2, h3"))
+      .map((heading) => heading.outerHTML) // Convert to HTML string
+      .join(""); // Join multiple elements
+  
     return headings;
   };
   return (
