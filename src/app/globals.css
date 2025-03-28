@@ -446,6 +446,13 @@ input:-webkit-autofill {
   opacity: 0.9;
   margin-top: 16px;
 }
+.blog_sidebar_heading h2:hover {
+  color: #1d63ed;
+}
+.blog_sidebar_heading h2 {
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
 @media (max-width: 767.98px) {
   .blog_details h2 {
     font-size: 20px;

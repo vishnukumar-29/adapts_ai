@@ -19,6 +19,17 @@ const BlogDetails: React.FC<BlogCardsProps> = ({ content }) => {
     const normalizedItemSlug = item.slug.replace(/^\/?blog\//, "");
     return normalizedItemSlug === normalizedSlug;
   });
+
+  // Extract only <h2> elements from postBody
+  const extractHeadings = (htmlString: string) => {
+    if (!htmlString) return "";
+    const parser = new DOMParser();
+    const doc = parser.parseFromString(htmlString, "text/html");
+    const headings = Array.from(doc.querySelectorAll("h2"))
+      .map((h2) => h2.outerHTML)
+      .join(""); // Convert all h2 elements back to HTML
+    return headings;
+  };
   return (
     <div className="container max-w-[1164px] mx-auto pt-10 sm:pt-12 md:pt-16 lg:pt-20">
       <div className="flex lg:flex-row flex-col-reverse justify-between gap-4 max-lg:items-center">
@@ -81,9 +92,8 @@ const BlogDetails: React.FC<BlogCardsProps> = ({ content }) => {
             <p className="text-off-grey-100 text-sm sm:text-base md:text-lg font-normal leading-normal -tracking-[0.48px]">
               Table of Contents
             </p>
-            <div className="bg-off-white-100 border border-solid border-off-white-200 backdrop-blur-sm p-4 sm:p-6 rounded-xl">
-              <ul className="pl-5">
-                {BLOG_TABLE_OF_CONTENTS.map((obj, index) => (
+            <div className="bg-off-white-100 border border-solid border-off-white-200 backdrop-blur-sm p-4 sm:p-6 rounded-xl flex flex-col gap-5">
+              {/* {BLOG_TABLE_OF_CONTENTS.map((obj, index) => (
                   <li
                     className={`text-white text-sm sm:text-base md:text-lg font-normal leading-normal tracking-[.48px] !list-disc hover:text-off-blue-text transition-colors ease-linear duration-300 cursor-pointer ${
                       index !== BLOG_TABLE_OF_CONTENTS.length - 1 ? "pb-3 sm:pb-4 md:pb-5" : ""
@@ -92,8 +102,15 @@ const BlogDetails: React.FC<BlogCardsProps> = ({ content }) => {
                   >
                     {obj}
                   </li>
-                ))}
-              </ul>
+                ))} */}
+              {updatedDetails?.postBody && (
+                <div
+                  className="text-white blog_sidebar_heading text-lg space-y-5"
+                  dangerouslySetInnerHTML={{
+                    __html: extractHeadings(updatedDetails.postBody),
+                  }}
+                />
+              )}
             </div>
           </div>
         </div>
