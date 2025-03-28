@@ -31,7 +31,6 @@ export default async function Home() {
           <Hero />
         </div>
       </div>
-      {blogPostResponse[0]?.htmlTitle}
       {/* <Featured content={blogPostResponse} /> */}
       <BlogCards content={blogPostResponse} />
       <Newsletter />

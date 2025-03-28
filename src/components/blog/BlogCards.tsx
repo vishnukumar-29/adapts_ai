@@ -2,6 +2,7 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import Paragraph from "../common/Paragraph";
+import Link from "next/link";
 
 // ✅ Define the correct type for a single blog card
 interface BlogCardData {
@@ -36,7 +37,8 @@ const BlogCards: React.FC<BlogCardsProps> = ({ content }) => {
       <div className="container max-w-[1140px] mx-auto relative z-10">
         <div className="grid lg:gap-10 gap-4 lg:grid-cols-3 sm:grid-cols-2">
           {content?.slice(0, visibleCount).map((data: any, index: number) => (
-            <div
+            <Link
+              href={data?.slug.replace(/^\/?blog\//, "/blog/")}
               key={index}
               className="rounded-xl group hover:shadow-lg hover:shadow-off-blue-200 relative duration-300 lg:max-w-[353px] max-w-[450px] flex flex-col w-full min-h-[417px] h-full py-[22px] max-lg:mx-auto pl-5 pr-[18px] bg-off-blue-300 border-gradient-color-blog-card"
             >
@@ -63,7 +65,7 @@ const BlogCards: React.FC<BlogCardsProps> = ({ content }) => {
                   </Paragraph>
                 </div>
               </div>
-            </div>
+            </Link>
           ))}
         </div>
         {content.length > 6 && (

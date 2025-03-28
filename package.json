@@ -16,7 +16,7 @@
     "autoprefixer": "^10.4.20",
     "axios": "^1.8.4",
     "company-email-validator": "^1.1.0",
-    "framer-motion": "^12.5.0",
+    "framer-motion": "^12.6.2",
     "gsap": "^3.12.7",
     "lottie-react": "^2.4.1",
     "next": "^15.1.7",
