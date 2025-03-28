@@ -24,9 +24,11 @@ interface BlogCardsProps {
 }
 const Featured: React.FC<BlogCardsProps> = ({ content }) => {
   console.log(content, "content");
-  const latestFeaturedBlog = content.sort(
-    (a, b) => new Date(b.created).getTime() - new Date(a.created).getTime()
-  )[0];
+  const latestFeaturedBlog = content
+    // .filter((item) => item.featured)
+    .sort(
+      (a, b) => new Date(b.created).getTime() - new Date(a.created).getTime()
+    )[0];
 
   return (
     <div className="relative -z-10">
