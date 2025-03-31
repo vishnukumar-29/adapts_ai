@@ -1,3 +1,4 @@
+import { Metadata } from "next";
 import BlogDetails from "@/components/blog-details/BlogDetails";
 import Hero from "@/components/blog-details/Hero";
 import BackToTop from "@/components/common/BackToTop";
@@ -6,10 +7,15 @@ import Navbar from "@/components/common/Navbar";
 import Faq from "@/components/Faq";
 import FastTrack from "@/components/FastTrack";
 import { blogPostApi, blogTagsApi } from "@/utils/apis/apiLists";
-import { generateMetadata } from "@/app/layout";
-import Head from "next/head";
-import { GetStaticProps, GetStaticPaths } from "next";
 
+// ✅ Define the correct type structure for `params`
+interface PageProps {
+  params: Promise<{
+    slug: any;
+  }>;
+}
+
+// ✅ Define the Blog Data structure
 interface BlogCardData {
   slug: string;
   authorName: string;
@@ -20,10 +26,7 @@ interface BlogCardData {
   htmlTitle: string;
 }
 
-interface BlogPageProps {
-  params: { slug: string };
-}
-
+// ✅ Fetch blog post data
 async function getData() {
   const blogPostResponse = await blogPostApi();
   return {
@@ -31,48 +34,57 @@ async function getData() {
   };
 }
 
+// ✅ Fetch tag data
 async function getTagData() {
   const blogPostTagResponse = await blogTagsApi();
-  if (!blogPostTagResponse) {
-    console.log("safdasdf");
-  }
   return {
-    blogPostTagResponse: blogPostTagResponse.results,
+    blogPostTagResponse: blogPostTagResponse?.results || [],
   };
 }
 
-export default async function BlogPage({ params }: BlogPageProps) {
+// ✅ Generate metadata dynamically based on the slug
+export async function generateMetadata({
+  params,
+}: PageProps): Promise<Metadata> {
+  const { slug } = await params;
   const { blogPostResponse } = await getData();
-  const { slug } = params;
 
-  const updatedDetails = blogPostResponse.find((item: BlogCardData) => {
-    return (
+  const updatedDetails = blogPostResponse.find(
+    (item: BlogCardData) =>
       item.slug.replace(/^\/?blog\//, "") === slug.replace(/^\/?blog\//, "")
-    );
-  });
+  );
 
-  
-
-  const meta = generateMetadata({
+  return {
+    title: updatedDetails?.htmlTitle || "Default Blog Title",
     description: updatedDetails?.metaDescription || "Default description",
-  });
+    openGraph: {
+      title: updatedDetails?.htmlTitle || "Default Blog Title",
+      description: updatedDetails?.metaDescription || "Default description",
+      images: updatedDetails?.featuredImage
+        ? [{ url: updatedDetails.featuredImage }]
+        : [{ url: "/default-image.jpg" }],
+    },
+  };
+}
 
-   const { blogPostTagResponse } = await getTagData();
-   console.log(blogPostTagResponse, "blogPostTagResponse");
+// ✅ Render the blog page based on the slug
+export default async function BlogPage({ params }: PageProps) {
+  const { slug } = await params;
+  const { blogPostResponse } = await getData();
+  const { blogPostTagResponse } = await getTagData();
+
+  const updatedDetails = blogPostResponse.find(
+    (item: BlogCardData) =>
+      item.slug.replace(/^\/?blog\//, "") === slug.replace(/^\/?blog\//, "")
+  );
 
   return (
     <div className="overflow-clip">
-      <Head>
-        <title>{meta.title}</title>
-        <meta name="description" content={meta.description} />
-        <meta property="og:title" content={meta.openGraph.title} />
-        <meta property="og:description" content={meta.openGraph.description} />
-        <meta property="og:image" content={meta.openGraph.images} />
-      </Head>
       <div className="bg-pricing-hero bg-center bg-cover bg-no-repeat">
         <Navbar />
         <Hero title={updatedDetails?.htmlTitle || "Blog"} />
       </div>
+
       <BlogDetails content={updatedDetails} tags={blogPostTagResponse} />
       <FastTrack />
       <Faq />
