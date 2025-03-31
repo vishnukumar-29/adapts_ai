@@ -415,7 +415,7 @@ input:-webkit-autofill {
 
 /* === BLOG DETAILS === */
 .blog_details h2 {
-  font-size: 24px;
+  font-size: 32px;
   font-weight: 600;
   margin-top: 40px;
   line-height: 140%;
@@ -446,30 +446,37 @@ input:-webkit-autofill {
   opacity: 0.9;
   margin-top: 16px;
 }
-.blog_sidebar_heading h2:hover {
-  background: linear-gradient(71.41deg, #DF2BFF 12.59%, #00B7FF 100.67%);
+/* Table of Contents h2 Styles */
+.h2-heading {
+  cursor: pointer;
+  font-size: 18px !important;
+  transition: all 0.3s ease-in-out;
+}
+
+.h2-heading:hover {
+  background: linear-gradient(71.41deg, #df2bff 12.59%, #00b7ff 100.67%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
 
-.blog_sidebar_heading h2 {
+/* Table of Contents h3 Styles */
+.h3-heading {
   cursor: pointer;
+  font-size: 16px !important;
   transition: all 0.3s ease-in-out;
 }
-.blog_sidebar_heading h3:hover {
-  color: #1d63ed;
+
+.h3-heading:hover {
+  color: #1d63ed !important;
 }
-.blog_sidebar_heading h3 {
-  cursor: pointer;
-  transition: all 0.3s ease-in-out;
-}
+
 @media (max-width: 767.98px) {
   .blog_details h2 {
     font-size: 20px;
     margin-top: 28px;
   }
   .blog_details h3 {
-    font-size: 20px;
+    font-size: 16px;
     margin-top: 28px;
   }
   .blog_details p {
@@ -479,5 +486,12 @@ input:-webkit-autofill {
   .blog_details ul li {
     font-size: 14px;
     margin-top: 12px;
+  }
+
+  .h2-heading {
+    font-size: 14px !important;
+  }
+  .h3-heading {
+    font-size: 12px !important;
   }
 }

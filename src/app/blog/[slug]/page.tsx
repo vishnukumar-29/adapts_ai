@@ -6,24 +6,57 @@ import Navbar from "@/components/common/Navbar";
 import Faq from "@/components/Faq";
 import FastTrack from "@/components/FastTrack";
 import { blogPostApi } from "@/utils/apis/apiLists";
+import { generateMetadata } from "@/app/layout";
+import Head from "next/head";
+
+interface BlogCardData {
+  slug: string;
+  authorName: string;
+  created: string;
+  postBody: string;
+  featuredImage: string | any;
+  metaDescription: string; // ✅ Add this field
+}
+
+interface BlogCardsProps {
+  content: BlogCardData[];
+}
+
 async function getData() {
   const blogPostResponse = await blogPostApi();
-  if (!blogPostResponse) {
-    console.log("safdasdf");
-  }
   return {
-    blogPostResponse: blogPostResponse.results,
+    blogPostResponse: blogPostResponse?.results || [],
   };
 }
-export default async function Home() {
+
+export default async function Home({ params }: { params: { slug: string } }) {
   const { blogPostResponse } = await getData();
+  const { slug } = params;
+
+  const updatedDetails = blogPostResponse.find((item: BlogCardData) => {
+    return (
+      item.slug.replace(/^\/?blog\//, "") === slug.replace(/^\/?blog\//, "")
+    );
+  });
+
+  const meta = generateMetadata({
+    description: updatedDetails?.metaDescription,
+  });
+
   return (
     <div className="overflow-clip">
+      <Head>
+        <title>{meta.title}</title>
+        <meta name="description" content={meta.description} />
+        <meta property="og:title" content={meta.openGraph.title} />
+        <meta property="og:description" content={meta.openGraph.description} />
+        <meta property="og:image" content={meta.openGraph.images} />
+      </Head>
       <div className="bg-pricing-hero bg-center bg-cover bg-no-repeat">
         <Navbar />
-        <Hero />
+        <Hero title={updatedDetails?.htmlTitle} />
       </div>
-      <BlogDetails content={blogPostResponse} />
+      <BlogDetails content={updatedDetails} />
       <FastTrack />
       <Faq />
       <Footer />
