@@ -44,7 +44,7 @@ const Featured: React.FC<BlogCardsProps> = ({ content, tags }) => {
   );
 
   return (
-    <div className="relative -z-10">
+    <div className="relative">
       <div className="container max-w-[1140px] xl:px-0 pb-12 md:pb-20">
         <div className="flex md:flex-row flex-col gap-[22px] items-center">
           <Image
@@ -55,12 +55,12 @@ const Featured: React.FC<BlogCardsProps> = ({ content, tags }) => {
             height={358}
           />
           <div>
-            <div className="flex items-center justify-start gap-2">
+            <div className="flex flex-wrap gap-x-1 sm:gap-y-2  pt-3 max-md:justify-center">
               {filteredTags.map((val, index) => {
                 return (
                   <Badge
                     key={index}
-                    className="max-w-fit tracking-[2px] mx-0 !text-white"
+                    className="max-w-fit tracking-[2px] !mx-0 !text-white"
                   >
                     {val.name}
                   </Badge>

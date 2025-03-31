@@ -1,4 +1,5 @@
 "use client";
+import Badge from "../common/Badge";
 import Image from "next/image";
 import React, { useEffect, useState } from "react";
 
@@ -8,13 +9,22 @@ interface BlogCardData {
   created: string;
   postBody: string;
   featuredImage: string | any;
+  htmlTitle: string;
+  tagIds: number[]; 
+}
+
+interface BlogTagsData {
+  id: string;
+  name: string;
 }
 
 interface BlogCardsProps {
   content: BlogCardData;
+  tags: BlogTagsData[]; 
+
 }
 
-const BlogDetails: React.FC<BlogCardsProps> = ({ content }) => {
+const BlogDetails: React.FC<BlogCardsProps> = ({ content, tags }) => {
   const [tocHTML, setTocHTML] = useState("");
 
   useEffect(() => {
@@ -48,12 +58,47 @@ const BlogDetails: React.FC<BlogCardsProps> = ({ content }) => {
     }
   }, [content?.postBody]);
 
+const filteredTags = tags?.length
+  ? tags.filter((tag) => content?.tagIds?.includes(Number(tag.id)))
+  : [];
+
+
   return (
-    <div className="container max-w-[1164px] mx-auto pt-10 sm:pt-12 md:pt-16 lg:pt-20">
+    <div className="container max-w-[1164px] mx-auto pt-32 sm:pt-36 md:pt-48">
       <div className="flex lg:flex-row flex-col-reverse justify-between gap-4 max-lg:items-center">
-        <div className="md:w-9/12 lg:max-w-[500px] xl:max-w-[648px] w-full">
+        <div className="md:w-9/12 lg:max-w-[500px] xl:max-w-[720px] mx-auto w-full">
+          <div className="max-md:w-full max-lg:w-3/4 mx-auto w-full">
+            <div className="flex flex-wrap gap-x-1 gap-y-2 pt-3">
+              {filteredTags.map((val, index) => (
+                <Badge
+                  key={index}
+                  className="max-w-fit tracking-[2px] !mx-0 !text-white"
+                >
+                  {val.name}
+                </Badge>
+              ))}
+            </div>
+            <h1 className="text-white text-custom-2xl font-semibold mb-4 mt-3">
+              {content.htmlTitle}
+            </h1>
+
+            <div className="text-white text-sm sm:text-base md:text-lg flex gap-4">
+              <p>
+                <span className="">{content?.authorName}</span>
+              </p>
+              <p>
+                <span className="">
+                  {new Date(content?.created).toLocaleDateString("en-US", {
+                    year: "numeric",
+                    month: "long",
+                    day: "numeric",
+                  })}
+                </span>
+              </p>
+            </div>
+          </div>
           <Image
-            className="w-full rounded-[10px]"
+            className="w-full rounded-[10px] mt-6"
             src={content?.featuredImage}
             width={1920}
             height={1080}
@@ -65,37 +110,6 @@ const BlogDetails: React.FC<BlogCardsProps> = ({ content }) => {
               dangerouslySetInnerHTML={{ __html: content.postBody }}
             />
           )}
-        </div>
-
-        <div className="md:w-9/12 lg:max-w-[400px] xl:w-[464px] w-full h-full lg:sticky top-32">
-          <div className="flex flex-col gap-3 md:gap-4">
-            <p className="text-off-grey-100 text-sm sm:text-base md:text-lg font-normal leading-normal -tracking-[0.48px]">
-              Table of Contents
-            </p>
-            <div className="bg-off-white-100 border border-solid border-off-white-200 backdrop-blur-sm p-4 sm:p-6 rounded-xl">
-              <div
-                className="text-white space-y-3 blog_sidebar_heading"
-                dangerouslySetInnerHTML={{ __html: tocHTML }}
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div className="max-md:w-full max-lg:w-3/4 mx-auto w-full">
-        <div className="mt-2 sm:mt-5 text-white text-sm sm:text-base md:text-lg pt-6">
-          <p>
-            <span className="">{content?.authorName}</span>
-          </p>
-          <p>
-            <span className="">
-              {new Date(content?.created).toLocaleDateString("en-US", {
-                year: "numeric",
-                month: "long",
-                day: "numeric",
-              })}
-            </span>
-          </p>
         </div>
       </div>
     </div>

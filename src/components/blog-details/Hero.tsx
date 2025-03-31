@@ -7,7 +7,7 @@ interface IProps {
 const Hero = (props: IProps) => {
   const { title } = props;
   return (
-    <div className="pt-32 sm:pt-36 md:pt-44 lg:mb-3 md:pb-14 lg:pb-24 relative z-10">
+    <div className="relative">
       <Image
         width={646}
         height={240}
@@ -22,9 +22,9 @@ const Hero = (props: IProps) => {
         alt="gradient-left-layer"
         className="z-10 pointer-events-none opacity-85 right-[-5%]  absolute -top-[32%]"
       />
-      <div className="container max-w-[1164px] mx-auto">
+      {/* <div className="container max-w-[1164px] mx-auto">
         <PrimaryHeading>{title}</PrimaryHeading>
-      </div>
+      </div> */}
     </div>
   );
 };

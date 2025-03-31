@@ -5,7 +5,7 @@ import Footer from "@/components/common/Footer";
 import Navbar from "@/components/common/Navbar";
 import Faq from "@/components/Faq";
 import FastTrack from "@/components/FastTrack";
-import { blogPostApi } from "@/utils/apis/apiLists";
+import { blogPostApi, blogTagsApi } from "@/utils/apis/apiLists";
 import { generateMetadata } from "@/app/layout";
 import Head from "next/head";
 import { GetStaticProps, GetStaticPaths } from "next";
@@ -31,6 +31,16 @@ async function getData() {
   };
 }
 
+async function getTagData() {
+  const blogPostTagResponse = await blogTagsApi();
+  if (!blogPostTagResponse) {
+    console.log("safdasdf");
+  }
+  return {
+    blogPostTagResponse: blogPostTagResponse.results,
+  };
+}
+
 export default async function BlogPage({ params }: BlogPageProps) {
   const { blogPostResponse } = await getData();
   const { slug } = params;
@@ -41,9 +51,14 @@ export default async function BlogPage({ params }: BlogPageProps) {
     );
   });
 
+  
+
   const meta = generateMetadata({
     description: updatedDetails?.metaDescription || "Default description",
   });
+
+   const { blogPostTagResponse } = await getTagData();
+   console.log(blogPostTagResponse, "blogPostTagResponse");
 
   return (
     <div className="overflow-clip">
@@ -58,7 +73,7 @@ export default async function BlogPage({ params }: BlogPageProps) {
         <Navbar />
         <Hero title={updatedDetails?.htmlTitle || "Blog"} />
       </div>
-      <BlogDetails content={updatedDetails} />
+      <BlogDetails content={updatedDetails} tags={blogPostTagResponse} />
       <FastTrack />
       <Faq />
       <Footer />
