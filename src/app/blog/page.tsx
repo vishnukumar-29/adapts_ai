@@ -10,7 +10,7 @@ import Footer from "@/components/common/Footer";
 import Navbar from "@/components/common/Navbar";
 import Faq from "@/components/Faq";
 import FastTrack from "@/components/FastTrack";
-import { blogPostApi } from "@/utils/apis/apiLists";
+import { blogPostApi, blogTagsApi } from "@/utils/apis/apiLists";
 async function getData() {
   const blogPostResponse = await blogPostApi();
   if (!blogPostResponse) {
@@ -20,9 +20,20 @@ async function getData() {
     blogPostResponse: blogPostResponse.results,
   };
 }
+async function getTagData() {
+  const blogPostTagResponse = await blogTagsApi();
+  if (!blogPostTagResponse) {
+    console.log("safdasdf");
+  }
+  return {
+    blogPostTagResponse: blogPostTagResponse.results,
+  };
+}
 export default async function Home() {
   const { blogPostResponse } = await getData();
   console.log(blogPostResponse, "blogPostResponse");
+  const { blogPostTagResponse } = await getTagData();
+  console.log(blogPostTagResponse, "blogPostTagResponse");
   return (
     <div className="overflow-hidden">
       <div className="">
@@ -31,8 +42,8 @@ export default async function Home() {
           <Hero />
         </div>
       </div>
-      <Featured content={blogPostResponse} />
-      <BlogCards content={blogPostResponse} />
+      <Featured content={blogPostResponse} tags={blogPostTagResponse} />
+      <BlogCards content={blogPostResponse} tags={blogPostTagResponse} />
       <Newsletter />
       <FastTrack />
       <Faq />

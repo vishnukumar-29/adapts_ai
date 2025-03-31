@@ -18,16 +18,30 @@ interface BlogCardData {
   authorName: string;
   authorImg: string;
   created: string;
+  tagIds: any;
+}
+interface BlogTagsData {
+  created: string;
+  deletedAt: string;
+  id: string;
+  language: string;
+  name: string;
+  slug: string;
+  updated: string;
 }
 interface BlogCardsProps {
   content: BlogCardData[];
+  tags: BlogTagsData[];
 }
-const Featured: React.FC<BlogCardsProps> = ({ content }) => {
+const Featured: React.FC<BlogCardsProps> = ({ content, tags }) => {
   const latestFeaturedBlog = content
     // .filter((item) => item.featured)
     .sort(
       (a, b) => new Date(b.created).getTime() - new Date(a.created).getTime()
     )[0];
+  const filteredTags = tags.filter((tag) =>
+    latestFeaturedBlog.tagIds.includes(Number(tag.id))
+  );
 
   return (
     <div className="relative -z-10">
@@ -35,15 +49,25 @@ const Featured: React.FC<BlogCardsProps> = ({ content }) => {
         <div className="flex md:flex-row flex-col gap-[22px] items-center">
           <Image
             src={latestFeaturedBlog.featuredImage}
-            className="rounded-xl lg:max-w-[363px] md:max-w-[360px] max-w-[580px] object-cover w-full h-[358px]"
+            className="rounded-xl lg:max-w-[363px] md:max-w-[360px] max-w-[380px] object-cover w-full max-sm:h-[250px] h-[358px]"
             alt="featured-blog"
             width={363}
             height={358}
           />
           <div>
-            <Badge className="max-w-[104px] tracking-[2px] md:!ml-px !text-white">
-              FEATURED
-            </Badge>
+            <div className="flex items-center justify-start gap-2">
+              {filteredTags.map((val, index) => {
+                return (
+                  <Badge
+                    key={index}
+                    className="max-w-fit tracking-[2px] mx-0 !text-white"
+                  >
+                    {val.name}
+                  </Badge>
+                );
+              })}
+            </div>
+
             <Paragraph className="font-semibold max-w-[685px] xl:!leading-121 lg:my-3.5 md:text-start text-center my-2.5 text-xl lg:text-2xl xl:!text-custom-2xl">
               {latestFeaturedBlog.htmlTitle}
             </Paragraph>

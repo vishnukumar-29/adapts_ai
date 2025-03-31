@@ -8,6 +8,7 @@ import FastTrack from "@/components/FastTrack";
 import { blogPostApi } from "@/utils/apis/apiLists";
 import { generateMetadata } from "@/app/layout";
 import Head from "next/head";
+import { GetStaticProps, GetStaticPaths } from "next";
 
 interface BlogCardData {
   slug: string;
@@ -19,8 +20,8 @@ interface BlogCardData {
   htmlTitle: string;
 }
 
-interface BlogCardsProps {
-  content: BlogCardData[];
+interface BlogPageProps {
+  params: { slug: string };
 }
 
 async function getData() {
@@ -30,7 +31,7 @@ async function getData() {
   };
 }
 
-export default async function Home({ params }: { params: { slug: string } }) {
+export default async function BlogPage({ params }: BlogPageProps) {
   const { blogPostResponse } = await getData();
   const { slug } = params;
 
@@ -41,7 +42,7 @@ export default async function Home({ params }: { params: { slug: string } }) {
   });
 
   const meta = generateMetadata({
-    description: updatedDetails?.metaDescription,
+    description: updatedDetails?.metaDescription || "Default description",
   });
 
   return (
@@ -55,7 +56,7 @@ export default async function Home({ params }: { params: { slug: string } }) {
       </Head>
       <div className="bg-pricing-hero bg-center bg-cover bg-no-repeat">
         <Navbar />
-        <Hero title={updatedDetails?.htmlTitle} />
+        <Hero title={updatedDetails?.htmlTitle || "Blog"} />
       </div>
       <BlogDetails content={updatedDetails} />
       <FastTrack />
