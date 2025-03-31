@@ -15,7 +15,8 @@ interface BlogCardData {
   created: string;
   postBody: string;
   featuredImage: string | any;
-  metaDescription: string; // ✅ Add this field
+  metaDescription: string;
+  htmlTitle: string;
 }
 
 interface BlogCardsProps {

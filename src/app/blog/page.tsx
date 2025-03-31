@@ -31,7 +31,7 @@ export default async function Home() {
           <Hero />
         </div>
       </div>
-      {/* <Featured content={blogPostResponse} /> */}
+      <Featured content={blogPostResponse} />
       <BlogCards content={blogPostResponse} />
       <Newsletter />
       <FastTrack />
