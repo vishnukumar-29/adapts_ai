@@ -25,10 +25,9 @@ const BlogDetails: React.FC<BlogCardsProps> = ({ content }) => {
     const parser = new DOMParser();
     const doc = parser.parseFromString(htmlString, "text/html");
 
-    // Extract both <h2> and <h3> elements
     const headings = Array.from(doc.querySelectorAll("h2, h3"))
-      .map((heading) => heading.outerHTML) // Convert to HTML string
-      .join(""); // Join multiple elements
+      .map((heading) => heading.outerHTML)
+      .join(""); 
 
     return headings;
   };
@@ -95,20 +94,6 @@ const BlogDetails: React.FC<BlogCardsProps> = ({ content }) => {
               Table of Contents
             </p>
             <div className="bg-off-white-100 border border-solid border-off-white-200 backdrop-blur-sm p-4 sm:p-6 rounded-xl">
-              {/* <ul className="pl-5">
-                {BLOG_TABLE_OF_CONTENTS.map((obj, index) => (
-                  <li
-                    className={`text-white text-sm sm:text-base md:text-lg font-normal leading-normal tracking-[.48px] !list-disc hover:text-off-blue-text transition-colors ease-linear duration-300 cursor-pointer ${
-                      index !== BLOG_TABLE_OF_CONTENTS.length - 1
-                        ? "pb-3 sm:pb-4 md:pb-5"
-                        : ""
-                    }`}
-                    key={index}
-                  >
-                    {obj}
-                  </li>
-                ))}
-              </ul> */}
               {updatedDetails?.postBody && (
                 <div
                   className="text-white blog_sidebar_heading text-lg space-y-5"
