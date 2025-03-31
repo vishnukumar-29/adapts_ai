@@ -69,9 +69,9 @@ const BlogDetails: React.FC<BlogCardsProps> = ({ content }) => {
       <div className="flex lg:flex-row flex-col-reverse justify-between gap-4 max-lg:items-center">
         {/* Blog Content */}
         <div className="md:w-9/12 lg:max-w-[500px] xl:max-w-[648px] w-full">
-          <p className="text-white text-2xl md:text-custom-2xl font-semibold leading-none font-montserrat mb-6 max-sm:mt-4 max-lg:mt-6">
+          {/* <p className="text-white text-2xl md:text-custom-2xl font-semibold leading-none font-montserrat mb-6 max-sm:mt-4 max-lg:mt-6">
             Introduction
-          </p>
+          </p> */}
           <Image
             className="w-full rounded-[10px]"
             src={content?.featuredImage}
