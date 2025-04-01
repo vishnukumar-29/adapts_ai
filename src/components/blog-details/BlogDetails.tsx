@@ -62,7 +62,6 @@ const filteredTags = tags?.length
   ? tags.filter((tag) => content?.tagIds?.includes(Number(tag.id)))
   : [];
 
-
   return (
     <div className="container max-w-[1164px] mx-auto pt-32 sm:pt-36 md:pt-48">
       <div className="flex lg:flex-row flex-col-reverse justify-between gap-4 max-lg:items-center">
