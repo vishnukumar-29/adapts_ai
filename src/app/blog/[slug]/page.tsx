@@ -47,7 +47,6 @@ export async function generateMetadata({
     (item: BlogCardData) =>
       item.slug.replace(/^\/?blog\//, "") === slug.replace(/^\/?blog\//, "")
   );
-
   return {
     title: updatedDetails?.htmlTitle || "Default Blog Title",
     description: updatedDetails?.metaDescription || "Default description",
@@ -70,6 +69,14 @@ export default async function BlogPage({ params }: PageProps) {
     (item: BlogCardData) =>
       item.slug.replace(/^\/?blog\//, "") === slug.replace(/^\/?blog\//, "")
   );
+  const recommendedBlog = blogPostResponse
+    .filter((val: any) => val.slug.replace(/^\/?blog\//, "") !== slug)
+    .sort(
+      (
+        a: { created: string | number | Date },
+        b: { created: string | number | Date }
+      ) => new Date(b.created).getTime() - new Date(a.created).getTime()
+    )[0];
 
   return (
     <div className="overflow-clip">
@@ -78,7 +85,11 @@ export default async function BlogPage({ params }: PageProps) {
         <Hero title={updatedDetails?.htmlTitle || "Blog"} />
       </div>
 
-      <BlogDetails content={updatedDetails} tags={blogPostTagResponse} />
+      <BlogDetails
+        content={updatedDetails}
+        tags={blogPostTagResponse}
+        recommendedBlog={recommendedBlog}
+      />
       <FastTrack />
       <Footer className="mt-[100px] lg:mt-[140px]" />
       <BackToTop />

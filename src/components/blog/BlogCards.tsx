@@ -5,7 +5,6 @@ import Paragraph from "../common/Paragraph";
 import Link from "next/link";
 import Badge from "../common/Badge";
 
-// ✅ Define the correct type for a single blog card
 interface BlogCardData {
   images: string;
   title: string;
@@ -23,9 +22,8 @@ interface BlogTagsData {
   updated: string;
 }
 
-// ✅ Define the missing BlogCardsProps interface
 interface BlogCardsProps {
-  content: BlogCardData[]; // `content` is an array of blog data
+  content: BlogCardData[]; 
   tags: BlogTagsData[];
 }
 
