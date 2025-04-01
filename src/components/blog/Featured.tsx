@@ -55,7 +55,7 @@ const Featured: React.FC<BlogCardsProps> = ({ content, tags }) => {
             height={358}
           />
           <div>
-            <div className="flex flex-wrap gap-x-1 sm:gap-y-2  pt-3 max-md:justify-center">
+            <div className="flex flex-wrap gap-x-1 gap-y-2 pt-3 max-md:justify-center">
               {filteredTags.map((val, index) => {
                 return (
                   <Badge

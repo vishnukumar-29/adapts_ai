@@ -66,7 +66,7 @@ const BlogCards: React.FC<BlogCardsProps> = ({ content, tags }) => {
                     className="lg:max-w-[315px] group-hover:scale-[1.02] duration-300 max-w-[400px] h-[211px] object-cover rounded-[6px] w-full"
                   />
                 )}
-                <div className="flex flex-wrap gap-x-1 gap-y-2 pt-3">
+                <div className="flex flex-wrap gap-x-1 pt-3">
                   {filteredTags.map((val, index) => (
                     <Badge
                       key={index}
