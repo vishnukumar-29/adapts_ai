@@ -8,7 +8,6 @@ import Newsletter from "@/components/blog/Newsletter";
 import BackToTop from "@/components/common/BackToTop";
 import Footer from "@/components/common/Footer";
 import Navbar from "@/components/common/Navbar";
-import Faq from "@/components/Faq";
 import FastTrack from "@/components/FastTrack";
 import { blogPostApi, blogTagsApi } from "@/utils/apis/apiLists";
 async function getData() {
@@ -46,8 +45,7 @@ export default async function Home() {
       <BlogCards content={blogPostResponse} tags={blogPostTagResponse} />
       <Newsletter />
       <FastTrack />
-      <Faq />
-      <Footer />
+      <Footer className="mt-[100px] lg:mt-[140px]" />
       <BackToTop />
     </div>
   );

@@ -46,6 +46,7 @@ export default {
       },
       fontSize: {
         "custom-xl": "62px",
+        "custom-xls": "24px",
         "custom-1xl": "28px",
         "custom-2xl": "32px",
         "custom-3xl": "40px",

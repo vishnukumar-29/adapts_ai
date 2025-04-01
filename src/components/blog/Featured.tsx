@@ -68,7 +68,7 @@ const Featured: React.FC<BlogCardsProps> = ({ content, tags }) => {
               })}
             </div>
 
-            <Paragraph className="font-semibold max-w-[685px] xl:!leading-121 lg:my-3.5 md:text-start text-center my-2.5 text-xl lg:text-2xl xl:!text-custom-2xl">
+            <Paragraph className="font-semibold max-w-[685px] !leading-121 lg:my-3.5 md:text-start text-center my-2.5 !text-xl sm:!text-custom-xls md:!text-custom-1xl lg:!text-custom-2xl xl:!text-custom-3xl">
               {latestFeaturedBlog.htmlTitle}
             </Paragraph>
             <Paragraph className="lg:mb-[23px] xl:!text-base max-w-[673px] !leading-160 mb-3 md:text-start text-center">
@@ -76,10 +76,10 @@ const Featured: React.FC<BlogCardsProps> = ({ content, tags }) => {
             </Paragraph>
             <div className="flex md:justify-start justify-center items-center gap-3">
               <div>
-                <Paragraph className="font-semibold !text-sm">
+                <Paragraph className="font-semibold !text-xs sm:!text-sm">
                   {latestFeaturedBlog.authorName}
                 </Paragraph>
-                <Paragraph className="mt-0.5 !text-sm">
+                <Paragraph className="mt-0.5 !text-xs sm:!text-sm">
                   {formatDate(latestFeaturedBlog.created)}
                 </Paragraph>
               </div>

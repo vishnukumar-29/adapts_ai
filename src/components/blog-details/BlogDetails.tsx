@@ -66,7 +66,7 @@ const filteredTags = tags?.length
   return (
     <div className="container max-w-[1164px] mx-auto pt-32 sm:pt-36 md:pt-48">
       <div className="flex lg:flex-row flex-col-reverse justify-between gap-4 max-lg:items-center">
-        <div className="md:w-9/12 lg:max-w-[500px] xl:max-w-[720px] mx-auto w-full">
+        <div className="md:w-9/12 lg:max-w-[500px] xl:max-w-[760px] mx-auto w-full">
           <div className="max-md:w-full max-lg:w-3/4 mx-auto w-full">
             <div className="flex flex-wrap gap-x-1 gap-y-2 pt-3">
               {filteredTags.map((val, index) => (
@@ -78,14 +78,15 @@ const filteredTags = tags?.length
                 </Badge>
               ))}
             </div>
-            <h1 className="text-white text-custom-2xl font-semibold mb-4 mt-3">
+            <h1 className="text-white text-custom-3xl font-semibold mb-4 mt-3">
               {content.htmlTitle}
             </h1>
 
-            <div className="text-white text-sm sm:text-base md:text-lg flex gap-4">
+            <div className="text-white text-sm sm:text-base flex gap-2 sm:gap-4">
               <p>
                 <span className="">{content?.authorName}</span>
               </p>
+              <span className="border"></span>
               <p>
                 <span className="">
                   {new Date(content?.created).toLocaleDateString("en-US", {

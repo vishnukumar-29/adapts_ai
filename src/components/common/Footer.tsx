@@ -1,3 +1,4 @@
+// components/common/Footer.tsx
 "use client";
 import Link from "next/link";
 import React from "react";
@@ -5,9 +6,15 @@ import Image from "next/image";
 import { FOOTER_LINKS_LIST, SOCIAL_MEDIA_LIST } from "@/utils/helper";
 import Icons from "./Icons";
 
-const Footer = () => {
+interface FooterProps {
+  className?: string; // Accept className prop
+}
+
+const Footer: React.FC<FooterProps> = ({ className }) => {
   return (
-    <footer className="bg-footer bg-no-repeat bg-cover bg-10 text-white xl:px-0 pt-8 md:pt-16 lg:pt-[80px] relative ">
+    <footer
+      className={`bg-footer bg-no-repeat bg-cover bg-10 text-white xl:px-0 pt-8 md:pt-16 lg:pt-[80px] relative ${className}`}
+    >
       <Image
         className="absolute right-0 bottom-[58px] pointer-events-none"
         src={"/assets/images/png/footer-right-ellipse.png"}
@@ -21,7 +28,7 @@ const Footer = () => {
             <Link href="/" className="max-sm:flex max-sm:justify-center">
               <Image
                 className=""
-                  src="/assets/images/svg/page-logo.svg"
+                src="/assets/images/svg/page-logo.svg"
                 alt="footer-logo"
                 height={42}
                 width={228}
@@ -44,8 +51,7 @@ const Footer = () => {
                   href={obj.link}
                   target="_blank"
                   aria-label="open-links"
-                  className="size-7 md:size-8 duration-300 border-[0.5px] border-light-black hover:border-orange bg-light-black flex justify-center items-center rounded-full
-      transition-all ease-in-out transform hover:scale-110"
+                  className="size-7 md:size-8 duration-300 border-[0.5px] border-light-black hover:border-orange bg-light-black flex justify-center items-center rounded-full transition-all ease-in-out transform hover:scale-110"
                 >
                   <Icons
                     icon={obj.icon}

@@ -4,18 +4,15 @@ import Hero from "@/components/blog-details/Hero";
 import BackToTop from "@/components/common/BackToTop";
 import Footer from "@/components/common/Footer";
 import Navbar from "@/components/common/Navbar";
-import Faq from "@/components/Faq";
 import FastTrack from "@/components/FastTrack";
 import { blogPostApi, blogTagsApi } from "@/utils/apis/apiLists";
 
-// ✅ Define the correct type structure for `params`
 interface PageProps {
   params: Promise<{
     slug: any;
   }>;
 }
 
-// ✅ Define the Blog Data structure
 interface BlogCardData {
   slug: string;
   authorName: string;
@@ -26,7 +23,6 @@ interface BlogCardData {
   htmlTitle: string;
 }
 
-// ✅ Fetch blog post data
 async function getData() {
   const blogPostResponse = await blogPostApi();
   return {
@@ -34,7 +30,6 @@ async function getData() {
   };
 }
 
-// ✅ Fetch tag data
 async function getTagData() {
   const blogPostTagResponse = await blogTagsApi();
   return {
@@ -42,7 +37,6 @@ async function getTagData() {
   };
 }
 
-// ✅ Generate metadata dynamically based on the slug
 export async function generateMetadata({
   params,
 }: PageProps): Promise<Metadata> {
@@ -67,7 +61,6 @@ export async function generateMetadata({
   };
 }
 
-// ✅ Render the blog page based on the slug
 export default async function BlogPage({ params }: PageProps) {
   const { slug } = await params;
   const { blogPostResponse } = await getData();
@@ -87,8 +80,7 @@ export default async function BlogPage({ params }: PageProps) {
 
       <BlogDetails content={updatedDetails} tags={blogPostTagResponse} />
       <FastTrack />
-      <Faq />
-      <Footer />
+      <Footer className="mt-[100px] lg:mt-[140px]" />
       <BackToTop />
     </div>
   );

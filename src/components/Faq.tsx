@@ -17,7 +17,7 @@ const Faq: React.FC<HeadingProps> = ({ className = "" }) => {
   };
 
   return (
-    <section className="py-[100px] md:py-[100px] lg:py-[140px] text-white relative ">
+    <section className="py-[100px] lg:py-[140px] text-white relative ">
       <Image
         width={199}
         height={199}
