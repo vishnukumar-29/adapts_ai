@@ -63,7 +63,7 @@ const Featured: React.FC<BlogCardsProps> = ({ content, tags }) => {
               {filteredTags.map((val, index) => (
                 <Badge
                   key={index}
-                  className="max-w-fit tracking-[2px] !mx-0 !text-white"
+                  className="max-w-fit tracking-[2px] !mx-0 !text-white !text-[10px] !py-[2px] !px-2"
                 >
                   {val.name}
                 </Badge>

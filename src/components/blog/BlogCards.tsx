@@ -53,7 +53,7 @@ const BlogCards: React.FC<BlogCardsProps> = ({ content, tags }) => {
               <Link
                 href={data?.slug.replace(/^\/?blog\//, "/blog/")}
                 key={index}
-                className="rounded-xl group hover:shadow-lg hover:shadow-off-blue-200 relative duration-300 lg:max-w-[353px] max-w-[450px] flex flex-col w-full min-h-[417px] h-full py-[22px] max-lg:mx-auto pl-5 pr-[18px] bg-off-blue-300 border-gradient-color-blog-card"
+                className="rounded-xl group hover:shadow-lg hover:shadow-off-blue-200 relative duration-300 lg:max-w-[353px] max-[500px]:max-w-[335px] max-w-[450px] flex flex-col w-full min-h-[365px] h-full py-[22px] max-lg:mx-auto pl-5 pr-[18px] bg-off-blue-300 border-gradient-color-blog-card"
               >
                 {data?.featuredImage && (
                   <Image
@@ -61,24 +61,24 @@ const BlogCards: React.FC<BlogCardsProps> = ({ content, tags }) => {
                     alt={data?.featuredImageAltText}
                     width={315}
                     height={211}
-                    className="lg:max-w-[315px] group-hover:scale-[1.02] duration-300 max-w-[400px] h-[211px] object-cover rounded-[6px] w-full"
+                    className="lg:max-w-[315px] group-hover:scale-[1.02] duration-300 max-w-[400px] h-auto sm:h-[211px] object-cover rounded-[6px] w-full"
                   />
                 )}
                 <div className="flex overflow-x-auto gap-x-1 pt-3 whitespace-nowrap">
                   {filteredTags.map((val, index) => (
                     <Badge
                       key={index}
-                      className="max-w-fit tracking-[2px] mt-2 !mx-0 !text-white !text-xs"
+                      className="max-w-fit tracking-[2px] mt-2 !mx-0 !text-white !text-[10px] !py-[2px] !px-2"
                     >
                       {val.name}
                     </Badge>
                   ))}
                 </div>
 
-                <p className="lg:text-xl text-base my-4 text-start font-Poppins font-semibold text-white !leading-normal">
+                <p className="lg:text-xl text-base my-3 md:my-4 text-start font-Poppins font-semibold text-white !leading-normal">
                   {data?.htmlTitle}
                 </p>
-                <div className="flex lg:mr-auto items-center gap-3">
+                <div className="flex lg:mr-auto items-center gap-3 text-white">
                   <div>
                     <Paragraph className="font-semibold !text-sm">
                       {data?.authorName}

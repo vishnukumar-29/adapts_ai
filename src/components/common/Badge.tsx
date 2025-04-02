@@ -12,7 +12,7 @@ const Badge: React.FC<BadgeProps> = ({
 }) => {
   return (
     <div
-      className={`py-1.5 px-3 rounded-[100px] relative border-gradient-heading bg-white/5 after:!rounded-[100px] mx-auto text-center text-[10px] !bg-onyx ${className}`}
+      className={`py-1.5 px-3 rounded-[100px] relative border-gradient-heading bg-white/5 after:!rounded-[100px] mx-auto text-center text-sm !bg-onyx ${className}`}
     >
       <h2 className="uppercase inline-block">{children}</h2>
     </div>
