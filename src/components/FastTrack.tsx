@@ -6,8 +6,9 @@ import Heading from "./common/Heading";
 import Paragraph from "./common/Paragraph";
 import Cta from "./common/Cta";
 import Image from "next/image";
-import leftToRight from "../../public/assets/json/Left to Right.json"
+import leftToRight from "../../public/assets/json/Left to Right.json";
 import Icons from "./common/Icons";
+import Link from "next/link";
 
 const Lottie = dynamic(() => import("lottie-react"), { ssr: false });
 
@@ -64,46 +65,20 @@ const FastTrack = () => {
 
         <div className="text-center">
           <Heading className="text-white">
-            Fast-track Your <br />
-            Modernization Plans
+            Help Your Developers <br />
+            Ramp-Up Faster
           </Heading>
 
           <Paragraph className="text-alabaster max-w-[525px] mt-5 text-sm sm:text-base">
-            Reverse engineer existing code to wiki, leading to high-confidence
-            modernization at blazing fast turnaround times.
+            Reverse engineer existing code to wiki, leading to faster ramp-up
+            and lower impact of key-people attrition.
           </Paragraph>
 
-          <form
-            onSubmit={handleSubmit}
-            className="md:mt-10 mt-8 flex flex-col sm:flex-row items-start justify-center gap-4 sm:gap-6"
-          >
-            <div className="relative w-full sm:w-[70%]">
-              <input
-                type="email"
-                placeholder="you@example.com"
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
-                className="px-4 py-[13px] w-full bg-baltic-sea placeholder-white border-white border max-sm:text-sm max-sm:placeholder:text-center max-sm:placeholder:!text-sm text-white rounded-md focus:outline-none"
-              />
-              {error && !email && (
-                <p className="text-rose-500 text-sm mt-4 text-left absolute bottom-0 left-1 z-50 translate-y-full">
-                  Email is required
-                </p>
-              )}
-              {error && !emailRegex.test(email) && email && (
-                <p className="text-rose-500 text-sm mt-4 text-left absolute bottom-0 left-1 z-50 translate-y-full">
-                  Email is not valid
-                </p>
-              )}
-            </div>
-
-            <Cta
-              type="submit"
-              className="w-full max-sm:mt-2 xl:min-w-[180px] text-nowrap max-sm:!text-sm sm:w-[194px]"
-            >
+          <Link href="/contact">
+            <Cta className="w-full mt-10 xl:min-w-[180px] text-nowrap max-sm:!text-sm sm:w-[194px]">
               Book A Demo!
             </Cta>
-          </form>
+          </Link>
         </div>
       </div>
     </div>
