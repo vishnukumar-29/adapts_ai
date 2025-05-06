@@ -5,7 +5,7 @@ import Image from 'next/image'
 
 const Hero = () => {
   return (
-    <div className="pt-10 sm:pt-12 md:pt-16 lg:pb-[117px] pb-12 relative px-10 sm:px-5">
+    <div className="pt-32 sm:pt-36 md:pt-48 lg:pb-[126px] relative z-10">
       <Image
         src="/assets/images/bootstrapper/webp/hero-top-right-ellipse.webp"
         alt="hero-top-right"
